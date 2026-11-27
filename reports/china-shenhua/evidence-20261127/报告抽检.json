@@ -1,0 +1,655 @@
+{
+  "报告": "中国神华研究报告-20261127.md",
+  "仓库版本报告_SHA256": "f4af0ff72fc62bedd157b6da592c1da6b1c270fa5d8c25eac6558415acf98b5a",
+  "资料截止日": "2026-11-27",
+  "抽样种子": 20261127,
+  "可识别数据点": 186,
+  "随机抽样比例": 0.15,
+  "披露事实、行情及计算": 24,
+  "模型假设及计算": 4,
+  "核验说明": "财务数据的两路比对为发行人原始披露与外部独立编制的数据库或分析资料。模型项采用两种算法或参数反算，核验可复现性。股价为当日收盘。按报告值计算相对偏差。",
+  "抽检工具": "tools/report_audit.py extract / verdict",
+  "工具判定": {
+    "verdict": "PASS",
+    "pass_count": 28,
+    "warn_count": 0,
+    "fail_count": 0,
+    "total": 28,
+    "fail_items": [],
+    "warn_items": []
+  },
+  "逐项记录": [
+    {
+      "id": 8,
+      "label": "CAS 基本每股盈利（人民币元） · 2025 年前三季重述",
+      "reported_value": 2.019,
+      "unit": "",
+      "line_number": 26,
+      "raw_text": "| CAS 基本每股盈利（人民币元） | 2.062 | 2.019 | +2.1% |",
+      "fetched_value": 2.019,
+      "fetched_source": "神华 A 股三季报，重述比较期基本每股收益",
+      "fetched_value2": 2.0189999999999966,
+      "fetched_source2": "东方财富，基本每股收益与未舍入同比反推",
+      "source_links": [
+        "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF"
+      ],
+      "source_links2": [
+        "https://emweb.securities.eastmoney.com/PC_HSF10/FinanceAnalysis/Index?type=web&code=SH601088"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "2.062 / (1 + 2.129767211491%)。",
+      "relative_difference_pct_1": 0.0,
+      "relative_difference_pct_2": 0.0
+    },
+    {
+      "id": 10,
+      "label": "IFRS 归母利润 · 2025 年前三季重述",
+      "reported_value": 463.36,
+      "unit": "",
+      "line_number": 27,
+      "raw_text": "| IFRS 归母利润 | 473.17 | 463.36 | +2.1% |",
+      "fetched_value": 463.36,
+      "fetched_source": "神华 H 股三季报，IFRS",
+      "fetched_value2": 463.36,
+      "fetched_source2": "东方财富港股主要指标",
+      "source_links": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1023/2026102301450_c.pdf"
+      ],
+      "source_links2": [
+        "https://emweb.securities.eastmoney.com/PC_HKF10/FinancialAnalysis/Index?code=01088"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "HOLDER_PROFIT_SQ，2026-09-30。",
+      "relative_difference_pct_1": 0.0,
+      "relative_difference_pct_2": 0.0
+    },
+    {
+      "id": 9,
+      "label": "IFRS 归母利润 · 2026 年前三季",
+      "reported_value": 473.17,
+      "unit": "",
+      "line_number": 27,
+      "raw_text": "| IFRS 归母利润 | 473.17 | 463.36 | +2.1% |",
+      "fetched_value": 473.17,
+      "fetched_source": "神华 H 股三季报，IFRS",
+      "fetched_value2": 473.17,
+      "fetched_source2": "东方财富港股主要指标",
+      "source_links": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1023/2026102301450_c.pdf"
+      ],
+      "source_links2": [
+        "https://emweb.securities.eastmoney.com/PC_HKF10/FinancialAnalysis/Index?code=01088"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "HOLDER_PROFIT，2026-09-30。",
+      "relative_difference_pct_1": 0.0,
+      "relative_difference_pct_2": 0.0
+    },
+    {
+      "id": 11,
+      "label": "IFRS 基本每股盈利（人民币元） · 2026 年前三季",
+      "reported_value": 2.198,
+      "unit": "",
+      "line_number": 28,
+      "raw_text": "| IFRS 基本每股盈利（人民币元） | 2.198 | 2.187 | +0.5% |",
+      "fetched_value": 2.198,
+      "fetched_source": "神华 H 股三季报，IFRS",
+      "fetched_value2": 2.198,
+      "fetched_source2": "东方财富港股主要指标",
+      "source_links": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1023/2026102301450_c.pdf"
+      ],
+      "source_links2": [
+        "https://emweb.securities.eastmoney.com/PC_HKF10/FinancialAnalysis/Index?code=01088"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "BASIC_EPS，2026-09-30。",
+      "relative_difference_pct_1": 0.0,
+      "relative_difference_pct_2": 0.0
+    },
+    {
+      "id": 14,
+      "label": "经营现金流 · 2025 年前三季重述",
+      "reported_value": 753.15,
+      "unit": "",
+      "line_number": 29,
+      "raw_text": "| 经营现金流 | 927.00 | 753.15 | +23.1% |",
+      "fetched_value": 753.15,
+      "fetched_source": "神华三季报，重述后的上年同期经营现金流",
+      "fetched_value2": 753.1500000001402,
+      "fetched_source2": "东方财富，按当期经营现金流和未舍入同比倒算",
+      "source_links": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1023/2026102301450_c.pdf"
+      ],
+      "source_links2": [
+        "https://emweb.securities.eastmoney.com/PC_HSF10/FinanceAnalysis/Index?type=web&code=SH601088"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "",
+      "relative_difference_pct_1": 0.0,
+      "relative_difference_pct_2": 0.0
+    },
+    {
+      "id": 23,
+      "label": "煤炭 · 2026 前三季毛利率¹",
+      "reported_value": 31.9,
+      "unit": "%",
+      "line_number": 37,
+      "raw_text": "| 煤炭 | 1,828.74 | -17.7% | 30.1% | 2,111.40 | 31.9% | 415.24 | +6.6% |",
+      "fetched_value": 31.87363834422658,
+      "fetched_source": "A 股三季报煤炭收入和成本复算",
+      "fetched_value2": 31.9,
+      "fetched_source2": "光大证券三季报点评，分部毛利率",
+      "source_links": [
+        "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF"
+      ],
+      "source_links2": [
+        "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/846433416188/index.phtml"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "抵销前口径。",
+      "relative_difference_pct_1": 0.082638,
+      "relative_difference_pct_2": 0.0
+    },
+    {
+      "id": 38,
+      "label": "铁路 · 2026 前三季税前利润¹",
+      "reported_value": 111.83,
+      "unit": "",
+      "line_number": 39,
+      "raw_text": "| 铁路 | 124.09 | +1.4% | 37.9% | 339.48 | 39.3% | 111.83 | +8.5% |",
+      "fetched_value": 111.83,
+      "fetched_source": "神华 A 股三季报运输及化工分部表",
+      "fetched_value2": 111.8,
+      "fetched_source2": "国联民生证券三季报点评",
+      "source_links": [
+        "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF"
+      ],
+      "source_links2": [
+        "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/846386239621/index.phtml"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "亿元，研报保留一位小数。",
+      "relative_difference_pct_1": 0.0,
+      "relative_difference_pct_2": 0.026826
+    },
+    {
+      "id": 39,
+      "label": "铁路 · 税前利润同比",
+      "reported_value": 8.5,
+      "unit": "%",
+      "line_number": 39,
+      "raw_text": "| 铁路 | 124.09 | +1.4% | 37.9% | 339.48 | 39.3% | 111.83 | +8.5% |",
+      "fetched_value": 8.499078296303484,
+      "fetched_source": "A 股三季报铁路利润总额及重述比较数",
+      "fetched_value2": 8.5,
+      "fetched_source2": "国联民生证券三季报点评",
+      "source_links": [
+        "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF"
+      ],
+      "source_links2": [
+        "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/846386239621/index.phtml"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "",
+      "relative_difference_pct_1": 0.010844,
+      "relative_difference_pct_2": 0.0
+    },
+    {
+      "id": 43,
+      "label": "港口 · 2026 前三季收入¹",
+      "reported_value": 52.23,
+      "unit": "",
+      "line_number": 40,
+      "raw_text": "| 港口 | 23.85 | +2.6% | 46.7% | 52.23 | 49.8% | 21.62 | -3.7% |",
+      "fetched_value": 52.23,
+      "fetched_source": "A 股三季报港口分部抵销前收入",
+      "fetched_value2": 52.23,
+      "fetched_source2": "箴研公开汇编，第 4.3 节运输分部表",
+      "source_links": [
+        "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF"
+      ],
+      "source_links2": [
+        "https://aistockmind.cn/companies/601088-sh/research"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "",
+      "relative_difference_pct_1": 0.0,
+      "relative_difference_pct_2": 0.0
+    },
+    {
+      "id": 42,
+      "label": "港口 · 2025 全年毛利率¹",
+      "reported_value": 46.7,
+      "unit": "%",
+      "line_number": 40,
+      "raw_text": "| 港口 | 23.85 | +2.6% | 46.7% | 52.23 | 49.8% | 21.62 | -3.7% |",
+      "fetched_value": 46.666666666666664,
+      "fetched_source": "A 股年报港口收入及成本复算",
+      "fetched_value2": 46.7,
+      "fetched_source2": "国联民生证券年报点评，港口业务",
+      "source_links": [
+        "https://static.cninfo.com.cn/finalpage/2026-03-31/1225064293.PDF"
+      ],
+      "source_links2": [
+        "https://finance.sina.com.cn/wm/2026-04-01/doc-inhszihk2481274.shtml"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "7020 与 3744 百万元。",
+      "relative_difference_pct_1": 0.071378,
+      "relative_difference_pct_2": 0.0
+    },
+    {
+      "id": 53,
+      "label": "航运 · 税前利润同比",
+      "reported_value": 19.2,
+      "unit": "%",
+      "line_number": 41,
+      "raw_text": "| 航运 | 26.12 | -20.2% | 11.5% | 77.77 | 10.9% | 5.72 | +19.2% |",
+      "fetched_value": 19.166666666666668,
+      "fetched_source": "A 股三季报航运利润总额及重述比较数",
+      "fetched_value2": 19.2,
+      "fetched_source2": "国联民生证券三季报点评",
+      "source_links": [
+        "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF"
+      ],
+      "source_links2": [
+        "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/846386239621/index.phtml"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "",
+      "relative_difference_pct_1": 0.173611,
+      "relative_difference_pct_2": 0.0
+    },
+    {
+      "id": 61,
+      "label": "煤炭 · 2025 四季度 · 原范围",
+      "reported_value": 621.33,
+      "unit": "",
+      "line_number": 54,
+      "raw_text": "| 煤炭 | 621.33／-7.8%／29.1% | 516.83／+0.2%／27.2% | 1,355.70／+6.1%／32.4% | 755.70／+7.7%／30.9% |",
+      "fetched_value": 621.33,
+      "fetched_source": "2025 年度与前三季分部收入差额",
+      "fetched_value2": 621.33,
+      "fetched_source2": "年报与三季报两份券商研究数据相减",
+      "source_links": [
+        "https://static.cninfo.com.cn/finalpage/2026-03-31/1225064293.PDF",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1024/2025102401293_c.pdf"
+      ],
+      "source_links2": [
+        "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/828366180389/index.phtml",
+        "https://pdf.dfcfw.com/pdf/H3_AP202511121779948608_1.pdf"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "两边均使用重组前的抵销前分部收入。",
+      "relative_difference_pct_1": 0.0,
+      "relative_difference_pct_2": 0.0
+    },
+    {
+      "id": 67,
+      "label": "发电 · 二季度所能核验 · 2026 上半年累计",
+      "reported_value": 525.06,
+      "unit": "",
+      "line_number": 55,
+      "raw_text": "| 发电 | 239.60／-1.4%／15.0% | 220.78／+5.9%／16.0% | 525.06／+4.5%／14.8% | 299.04／+2.9%／11.0% |",
+      "fetched_value": 525.06,
+      "fetched_source": "中报发电分部收入",
+      "fetched_value2": 525.06,
+      "fetched_source2": "开源证券中报点评，发电分部营收",
+      "source_links": [
+        "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531759.PDF"
+      ],
+      "source_links2": [
+        "https://pdf.dfcfw.com/pdf/H3_AP202608311828809448_1.pdf"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "半年累计。",
+      "relative_difference_pct_1": 0.0,
+      "relative_difference_pct_2": 0.0
+    },
+    {
+      "id": 69,
+      "label": "铁路 · 2025 四季度 · 原范围",
+      "reported_value": 109.45,
+      "unit": "",
+      "line_number": 56,
+      "raw_text": "| 铁路 | 109.45／+4.8%／35.9% | 107.84／+2.5%／42.4% | 227.33／+6.1%／39.7% | 112.15／-1.0%／38.4% |",
+      "fetched_value": 109.45,
+      "fetched_source": "2025 年度与前三季铁路分部收入差额",
+      "fetched_value2": 109.5,
+      "fetched_source2": "中泰证券年报点评，第四季度运输收入",
+      "source_links": [
+        "https://static.cninfo.com.cn/finalpage/2026-03-31/1225064293.PDF",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1024/2025102401293_c.pdf"
+      ],
+      "source_links2": [
+        "https://news.10jqka.com.cn/field/sr/20260401/57054731.shtml"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "",
+      "relative_difference_pct_1": 0.0,
+      "relative_difference_pct_2": 0.045683
+    },
+    {
+      "id": 73,
+      "label": "港口 · 2025 四季度 · 原范围",
+      "reported_value": 17.29,
+      "unit": "",
+      "line_number": 57,
+      "raw_text": "| 港口 | 17.29／+1.2%／36.3% | 16.92／+7.4%／52.8% | 35.75／+1.6%／52.1% | 16.48／-11.0%／44.9% |",
+      "fetched_value": 17.29,
+      "fetched_source": "2025 年度与前三季港口分部收入差额",
+      "fetched_value2": 17.3,
+      "fetched_source2": "中泰证券年报点评，第四季度运输收入",
+      "source_links": [
+        "https://static.cninfo.com.cn/finalpage/2026-03-31/1225064293.PDF",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1024/2025102401293_c.pdf"
+      ],
+      "source_links2": [
+        "https://news.10jqka.com.cn/field/sr/20260401/57054731.shtml"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "",
+      "relative_difference_pct_1": 0.0,
+      "relative_difference_pct_2": 0.057837
+    },
+    {
+      "id": 78,
+      "label": "航运 · 2026 一季度 · 原范围",
+      "reported_value": 7.76,
+      "unit": "",
+      "line_number": 58,
+      "raw_text": "| 航运 | 13.01／+6.2%／13.8% | 7.76／+8.4%／11.0% | 52.74／+33.1%／11.5% | 25.03／+1.9%／9.6% |",
+      "fetched_value": 7.76,
+      "fetched_source": "2026 年一季度报告，航运分部",
+      "fetched_value2": 7.76,
+      "fetched_source2": "老虎证券，分业务列示上一季度营收",
+      "source_links": [
+        "https://static.cninfo.com.cn/finalpage/2026-04-25/1225185746.PDF"
+      ],
+      "source_links2": [
+        "https://www.itiger.com/hans/news/1185413182"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "使用首次重组并表前的口径。",
+      "relative_difference_pct_1": 0.0,
+      "relative_difference_pct_2": 0.0
+    },
+    {
+      "id": 101,
+      "label": "售电量（十亿千瓦时） · 10 月",
+      "reported_value": 20.75,
+      "unit": "",
+      "line_number": 81,
+      "raw_text": "| 售电量（十亿千瓦时） | 20.75 | -5.6% | 224.43 | +1.4% |",
+      "fetched_value": 20.75,
+      "fetched_source": "10 月运营公告，当月总售电量",
+      "fetched_value2": 20.75,
+      "fetched_source2": "同花顺经营分析，年累计售电量十月减九月",
+      "source_links": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1113/2026111300569_c.pdf"
+      ],
+      "source_links2": [
+        "https://basic.10jqka.com.cn/144/601088/operate.html"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "单位为十亿千瓦时。月度表直接列出 20.75，累计表差分结果相同。",
+      "relative_difference_pct_1": 0.0,
+      "relative_difference_pct_2": 0.0
+    },
+    {
+      "id": 115,
+      "label": "集团自由现金流近似值 · 金额",
+      "reported_value": 455.19,
+      "unit": "",
+      "line_number": 159,
+      "raw_text": "| 集团自由现金流近似值 | 455.19 | 尚含少数股东权益 |",
+      "fetched_value": 455.19,
+      "fetched_source": "三季报经营净现金减购建支出",
+      "fetched_value2": 455.19,
+      "fetched_source2": "东方财富 A 股现金流量表复算",
+      "source_links": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1023/2026102301450_c.pdf",
+        "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF"
+      ],
+      "source_links2": [
+        "https://emweb.securities.eastmoney.com/PC_HSF10/FinanceAnalysis/Index?type=web&code=SH601088"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "",
+      "relative_difference_pct_1": 0.0,
+      "relative_difference_pct_2": 0.0
+    },
+    {
+      "id": 119,
+      "label": "收购及联营追加投入前的现金参考 · 金额",
+      "reported_value": 384.33,
+      "unit": "",
+      "line_number": 163,
+      "raw_text": "| **收购及联营追加投入前的现金参考** | **384.33** | 供衡量普通股现金能力 |",
+      "fetched_value": 384.33,
+      "fetched_source": "H 股三季报经营、投资、融资现金分项",
+      "fetched_value2": 384.33,
+      "fetched_source2": "东方财富港股与 A 股分项复算",
+      "source_links": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1023/2026102301450_c.pdf"
+      ],
+      "source_links2": [
+        "https://emweb.securities.eastmoney.com/PC_HKF10/FinancialAnalysis/Index?code=01088",
+        "https://emweb.securities.eastmoney.com/PC_HSF10/FinanceAnalysis/Index?type=web&code=SH601088"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "927.00 − 471.81 − 39.48 − 5.66 − 61.69 + 24.56 + 11.41。收购及联营追加投资前。",
+      "relative_difference_pct_1": 0.0,
+      "relative_difference_pct_2": 0.0
+    },
+    {
+      "id": 126,
+      "label": "年化归母利润／期末归母权益 · 结果",
+      "reported_value": 13.32,
+      "unit": "%",
+      "line_number": 203,
+      "raw_text": "| 年化归母利润／期末归母权益 | 13.32% | CAS 示意值，法定加权 ROE 另有分母 |",
+      "fetched_value": 13.317167863706196,
+      "fetched_source": "A 股三季报 CAS 归母及归母权益",
+      "fetched_value2": 13.317167863706196,
+      "fetched_source2": "东方财富 A 股利润表、资产负债表",
+      "source_links": [
+        "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF"
+      ],
+      "source_links2": [
+        "https://emweb.securities.eastmoney.com/PC_HSF10/FinanceAnalysis/Index?type=web&code=SH601088"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "前三季乘 4/3，净资产取期末。",
+      "relative_difference_pct_1": 0.021262,
+      "relative_difference_pct_2": 0.021262
+    },
+    {
+      "id": 133,
+      "label": "中国神华 · CAS 扣非年化 PE",
+      "reported_value": 12.72,
+      "unit": "倍",
+      "line_number": 214,
+      "raw_text": "| 中国神华 | 39.10 | 12.26 倍 | 12.72 倍 | 1.63 倍 | 5.94% |",
+      "fetched_value": 12.715504327548025,
+      "fetched_source": "交易所收盘、现有股数、CAS 扣非利润及中间价",
+      "fetched_value2": 12.715504327548025,
+      "fetched_source2": "腾讯港股现价、总股本及东方财富扣非归母，与同日汇率复算",
+      "source_links": [
+        "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261127e.htm",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700004_c.pdf",
+        "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620903.PDF",
+        "https://www.xinhuanet.com/20261127/f4a45fbc19f749c78c7fddfc862f3420/c.html"
+      ],
+      "source_links2": [
+        "https://qt.gtimg.cn/q=hk01088,sh601088,hk01898,hk01171",
+        "https://emweb.securities.eastmoney.com/PC_HSF10/FinanceAnalysis/Index?type=web&code=SH601088",
+        "https://www.xinhuanet.com/20261127/f4a45fbc19f749c78c7fddfc862f3420/c.html"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "共同汇率 0.85580 元人民币／港元。",
+      "relative_difference_pct_1": 0.035343,
+      "relative_difference_pct_2": 0.035343
+    },
+    {
+      "id": 139,
+      "label": "中煤能源 · 普通股 PB",
+      "reported_value": 0.65,
+      "unit": "倍",
+      "line_number": 215,
+      "raw_text": "| 中煤能源 | 9.630 | 6.43 倍 | 6.24 倍 | 0.65 倍 | 4.80% |",
+      "fetched_value": 0.6487409208226512,
+      "fetched_source": "中煤三季报归母权益、发行股数及港交所收盘",
+      "fetched_value2": 0.65,
+      "fetched_source2": "腾讯中煤 H 股收盘截面 PB",
+      "source_links": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1023/2026102300459_c.pdf",
+        "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261127e.htm",
+        "https://www.xinhuanet.com/20261127/f4a45fbc19f749c78c7fddfc862f3420/c.html"
+      ],
+      "source_links2": [
+        "https://qt.gtimg.cn/q=hk01088,sh601088,hk01898,hk01171"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "",
+      "relative_difference_pct_1": 0.193704,
+      "relative_difference_pct_2": 0.0
+    },
+    {
+      "id": 140,
+      "label": "中煤能源 · 近两期税前股息率",
+      "reported_value": 4.8,
+      "unit": "%",
+      "line_number": 215,
+      "raw_text": "| 中煤能源 | 9.630 | 6.43 倍 | 6.24 倍 | 0.65 倍 | 4.80% |",
+      "fetched_value": 4.7997923156801665,
+      "fetched_source": "经济通与新浪逐期派息、港交所收盘价",
+      "fetched_value2": 4.8,
+      "fetched_source2": "腾讯中煤 H 股股息率",
+      "source_links": [
+        "https://www.etnet.com.hk/www/tc/stocks/realtime/quote_dividend.php?code=1898",
+        "https://stock.finance.sina.com.cn/hkstock/dividends/01898.html",
+        "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261127e.htm"
+      ],
+      "source_links2": [
+        "https://qt.gtimg.cn/q=hk01088,sh601088,hk01898,hk01171"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "最近两个半年度的每股港元股息。",
+      "relative_difference_pct_1": 0.004327,
+      "relative_difference_pct_2": 0.0
+    },
+    {
+      "id": 148,
+      "label": "500 亿元 · 折现率 9% 的每股价值",
+      "reported_value": 31.85,
+      "unit": "",
+      "line_number": 231,
+      "raw_text": "| 500 亿元 | 31.85 港元 | 28.59 港元 |",
+      "fetched_value": 31.8453,
+      "fetched_source": "逐年股东现金与终值逐笔折现",
+      "fetched_value2": 31.845308996369734,
+      "fetched_source2": "审计独立等比级数公式",
+      "source_links": [
+        "估值与数据复核.json"
+      ],
+      "source_links2": [
+        "估值与数据复核.json"
+      ],
+      "verification_type": "模型输入或模型结果复算",
+      "verification_note": "正常年度现金 500 亿元，未来十年增 1%，第十年之后零增长，折现率 9%，满额配售后 218.66434304 亿股，汇率 0.85580。",
+      "relative_difference_pct_1": 0.014757,
+      "relative_difference_pct_2": 0.014728
+    },
+    {
+      "id": 150,
+      "label": "550 亿元 · 折现率 9% 的每股价值",
+      "reported_value": 35.03,
+      "unit": "",
+      "line_number": 232,
+      "raw_text": "| 550 亿元 | 35.03 港元 | 31.45 港元 |",
+      "fetched_value": 35.0298,
+      "fetched_source": "逐年股东现金与终值逐笔折现",
+      "fetched_value2": 35.029839896006706,
+      "fetched_source2": "审计独立等比级数公式",
+      "source_links": [
+        "估值与数据复核.json"
+      ],
+      "source_links2": [
+        "估值与数据复核.json"
+      ],
+      "verification_type": "模型输入或模型结果复算",
+      "verification_note": "正常年度现金 550 亿元，未来十年增 1%，第十年之后零增长，折现率 9%，满额配售后 218.66434304 亿股，汇率 0.85580。",
+      "relative_difference_pct_1": 0.000571,
+      "relative_difference_pct_2": 0.000457
+    },
+    {
+      "id": 152,
+      "label": "悲观 · 每股盈利年增长",
+      "reported_value": -8.0,
+      "unit": "%",
+      "line_number": 244,
+      "raw_text": "| 悲观 | -8% | 8.5 倍 | 21.25 港元 | 5.31 港元 | -32.06% | -12.86% |",
+      "fetched_value": -8.0,
+      "fetched_source": "三年压力测试的预设参数",
+      "fetched_value2": -7.9991486189625665,
+      "fetched_source2": "从第一年压力情景每股盈利反推增速",
+      "source_links": [
+        "估值与数据复核.json"
+      ],
+      "source_links2": [
+        "估值与数据复核.json"
+      ],
+      "verification_type": "模型输入或模型结果复算",
+      "verification_note": "第一年 EPS 导出保留四位小数，反推有轻微舍入偏差。此项是研究设定。",
+      "relative_difference_pct_1": 0.0,
+      "relative_difference_pct_2": 0.010642
+    },
+    {
+      "id": 167,
+      "label": "乐观 · 三年股息合计",
+      "reported_value": 7.44,
+      "unit": "",
+      "line_number": 246,
+      "raw_text": "| 乐观 | +5% | 13 倍 | 48.32 港元 | 7.44 港元 | +42.61% | +13.23% |",
+      "fetched_value": 7.44,
+      "fetched_source": "三年各期股息加总",
+      "fetched_value2": 7.440048739767232,
+      "fetched_source2": "审计根据初期 EPS 和股息等比数列独立求和",
+      "source_links": [
+        "估值与数据复核.json"
+      ],
+      "source_links2": [
+        "估值与数据复核.json"
+      ],
+      "verification_type": "模型输入或模型结果复算",
+      "verification_note": "正常归母利润 600 亿元加节息，配后 EPS，增长率 5%，派息率 70%。",
+      "relative_difference_pct_1": 0.0,
+      "relative_difference_pct_2": 0.000655
+    },
+    {
+      "id": 174,
+      "label": "H 股收盘（港元） · 独立数据源",
+      "reported_value": 39.1,
+      "unit": "",
+      "line_number": 297,
+      "raw_text": "| H 股收盘（港元） | 39.10 | 39.10 | 港交所、腾讯、经济通一致 |",
+      "fetched_value": 39.1,
+      "fetched_source": "港交所 11 月 27 日主板日表，01088 第二行的收市价",
+      "fetched_value2": 39.1,
+      "fetched_source2": "腾讯 H 股收盘截面，并以历史行情复查",
+      "source_links": [
+        "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261127e.htm"
+      ],
+      "source_links2": [
+        "https://qt.gtimg.cn/q=hk01088,sh601088,hk01898,hk01171",
+        "https://stockanalysis.com/quote/hkg/1088/history/"
+      ],
+      "verification_type": "披露、行情或基于披露的计算",
+      "verification_note": "",
+      "relative_difference_pct_1": 0.0,
+      "relative_difference_pct_2": 0.0
+    }
+  ]
+}
