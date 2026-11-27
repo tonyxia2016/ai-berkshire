@@ -1,0 +1,1766 @@
+{
+  "copyright_note": "公用统计只保留报告所需事实。日期与计量口径由各生产者提供。",
+  "market": {
+    "CoinGecko": {
+      "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=ethereum,bitcoin,solana",
+      "fields": [
+        {
+          "id": "bitcoin",
+          "last_updated": "2026-11-27T14:15:56.000Z",
+          "current_price": 61434,
+          "market_cap": 1236017691632,
+          "circulating_supply": "20117925.0",
+          "total_supply": "20117925.0",
+          "ath": 126080,
+          "ath_date": "2025-10-06T10:57:42.000Z"
+        },
+        {
+          "id": "ethereum",
+          "last_updated": "2026-11-27T14:15:56.000Z",
+          "current_price": "1723.14",
+          "market_cap": 210708705484,
+          "circulating_supply": "122256647.46018286",
+          "total_supply": "122256647.46018286",
+          "ath": "4946.05",
+          "ath_date": "2025-08-24T11:21:03.000Z"
+        },
+        {
+          "id": "solana",
+          "last_updated": "2026-11-27T14:15:56.000Z",
+          "current_price": "73.15",
+          "market_cap": 43327843964,
+          "circulating_supply": "592238272.5807798",
+          "total_supply": "638285557.3000222",
+          "ath": "293.31",
+          "ath_date": "2025-01-19T03:15:27.000Z"
+        }
+      ]
+    },
+    "CoinMarketCap": {
+      "url": "https://api.coinmarketcap.com/data-api/v3/cryptocurrency/detail?id=1027",
+      "fields": {
+        "time": "2026-11-27T14:16:48.192Z",
+        "responseTimestamp": "2026-11-27T14:17:09.203Z",
+        "price": "1721.5779627418822",
+        "marketCap": "210474350066.154122834640909264644824648",
+        "circulatingSupply": "122256647.46018286",
+        "highAllTime": "4953.732913768563000000",
+        "highAllTimeTimestamp": "2025-08-24T19:24:00.000Z"
+      }
+    },
+    "ultrasound.money": {
+      "url": "https://ultrasound.money/api/v2/fees/supply-over-time",
+      "fields": [
+        {
+          "supply": "122256100.07518607",
+          "timestamp": "2026-11-27T14:15:59Z"
+        }
+      ]
+    },
+    "Coin Metrics": {
+      "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=eth&metrics=SplyCur&frequency=1d&start_time=2026-11-26&end_time=2026-11-26",
+      "fields": [
+        {
+          "asset": "eth",
+          "time": "2026-11-26T00:00:00.000000000Z",
+          "SplyCur": "122255334.673175936479783055"
+        }
+      ]
+    },
+    "Coinbase trades": {
+      "url": "https://api.exchange.coinbase.com/products/ETH-USD/trades?after=858627942&limit=3",
+      "fields": {
+        "trade_id": 858627941,
+        "side": "buy",
+        "size": "0.00000580",
+        "price": "1721.59000000",
+        "time": "2026-11-27T14:17:20.515652Z"
+      }
+    },
+    "Coinbase ETH-USD historical candles": {
+      "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=60&start=1795788660&end=1795789020",
+      "fields": [
+        1795788900,
+        "1720.33",
+        "1722.37",
+        "1722.37",
+        "1720.44",
+        "63.21720694"
+      ]
+    },
+    "Bitstamp": {
+      "url": "https://www.bitstamp.net/api/v2/ohlc/ethusd/?step=60&limit=1&start=1795788900",
+      "fields": {
+        "pair": "ETH/USD",
+        "ohlc": [
+          {
+            "timestamp": "1795788900",
+            "open": "1722.69",
+            "high": "1722.69",
+            "low": "1721.03",
+            "close": "1721.03",
+            "volume": "0.908223"
+          }
+        ]
+      }
+    },
+    "Kraken": {
+      "url": "https://api.kraken.com/0/public/OHLC?pair=ETHUSD&interval=1&since=1795788900",
+      "fields": [
+        1795788900,
+        "1722.57",
+        "1722.57",
+        "1720.89",
+        "1720.89",
+        "1722.04",
+        "8.36352615",
+        36
+      ]
+    },
+    "CoinPaprika ETH": {
+      "url": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
+      "fields": {
+        "time": "2026-11-27T14:14:06Z",
+        "price": "1722.6851804457033",
+        "market_cap": 210609713997
+      }
+    },
+    "CoinPaprika BTC": {
+      "url": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
+      "fields": {
+        "time": "2026-11-27T14:17:05Z",
+        "price": "61384.368148774985",
+        "market_cap": 1234933971788
+      }
+    },
+    "CoinPaprika SOL": {
+      "url": "https://api.coinpaprika.com/v1/tickers/sol-solana",
+      "fields": {
+        "time": "2026-11-27T14:17:05Z",
+        "price": "73.12850008441329",
+        "market_cap": 43309495719
+      }
+    },
+    "ultrasound.money stake": {
+      "url": "https://ultrasound.money/api/v2/fees/effective-balance-sum",
+      "fields": {
+        "slot": 15747047,
+        "sum": 44364263000000000,
+        "timestamp": "2026-11-27T14:09:47Z"
+      }
+    },
+    "ethsupply.fyi live consensus node": {
+      "url": "https://ethsupply.fyi/api/live",
+      "fields": {
+        "effectiveBalanceGwei": {
+          "value": "44363595000000000",
+          "status": "exact",
+          "kind": "observed",
+          "asOf": 1795789121,
+          "sources": [
+            "prysm:metrics:validators_total_effective_balance"
+          ]
+        },
+        "supplyWei": {
+          "value": "122258305476078879457064397",
+          "status": "exact",
+          "kind": "derived",
+          "asOf": 1795789103,
+          "sources": [
+            "supply:state-checkpoint-reconciliation",
+            "supply:consensus-slot-ledger",
+            "supply:execution-block-ledger",
+            "supply:audited-execution-anchor-delta",
+            "prysm:validator_balances",
+            "prysm:pending_deposits",
+            "ethereum:deposit-contract-events"
+          ]
+        }
+      }
+    },
+    "ultrasound.money rewards": {
+      "url": "https://ultrasound.money/api/v2/fees/validator-rewards",
+      "fields": {
+        "issuance": {
+          "annualReward": "796251990.7067715",
+          "apr": "0.02488287470958661"
+        },
+        "mev": {
+          "annualReward": "12804694.155285353",
+          "apr": "0.0004001466923526672"
+        },
+        "tips": {
+          "annualReward": "13965019.511161018",
+          "apr": "0.0004364068597237818"
+        }
+      }
+    },
+    "CF Benchmarks (net-of-provider-fee index)": {
+      "url": "https://www.cfbenchmarks.com/data/indices/ETH_SRR",
+      "fields": {
+        "source_date_utc": "2026-11-26T16:00:00Z",
+        "rate_percent": "2.4054"
+      }
+    }
+  },
+  "sources": {
+    "CoinMetrics": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=eth&metrics=FeeTotNtv,IssTotNtv,PriceUSD,SplyCur,TxCnt&frequency=1d&start_time=2020-12-31&end_time=2026-11-26&page_size=10000",
+    "Definition": "https://docs.coinmetrics.io/network-data/network-data-overview/fees-and-revenue/fees",
+    "issuance_definition": "https://github.com/coinmetrics/docs-website/blob/master/asset-metrics/supply/isstotntv.md",
+    "Eita": "https://live.eita.run:2225/eth/v1/f1/daily/range?limit=10000",
+    "DefiLlama": "https://api.llama.fi/summary/fees/ethereum?dataType=dailyFees",
+    "DefiLlamaMethod": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/ethereum/index.ts",
+    "Blobscan": "https://api.blobscan.com/stats/timeseries?timeFrame=All&granularity=day",
+    "ultrasound_history": "https://ultrasound.money/api/v2/fees/supply-over-time",
+    "growthepie_L1_tx": "https://api.growthepie.com/v1/metrics/chains/ethereum/txcount.json",
+    "Blockchair": "https://api.blockchair.com/ethereum/blocks?a=sum(burned_total),sum(fee_total),sum(transaction_count)&q=time(2025-11-27..2026-11-26)",
+    "Hoodistatus": "https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-192-november-26-2026/30388",
+    "Fusaka": "https://ethereum.org/roadmap/fusaka/",
+    "EIP-7918": "https://eips.ethereum.org/EIPS/eip-7918",
+    "opendevdata": "https://data.opendevdata.org/snapshots/20261127T130716/eco_mads.parquet",
+    "Eita method": "https://eita.run/eth/",
+    "DefiLlama fees": "https://api.llama.fi/summary/fees/ethereum?dataType=dailyFees",
+    "DefiLlama burn": "https://api.llama.fi/summary/fees/ethereum?dataType=dailyRevenue",
+    "DefiLlama adapter": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/ethereum/index.ts",
+    "Coin Metrics": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=eth&metrics=FeeTotNtv,PriceUSD,SplyCur,IssTotNtv,TxCnt&frequency=1d&start_time=2020-12-31&end_time=2026-11-26&page_size=10000",
+    "Coin Metrics gross issuance definition": "https://github.com/coinmetrics/docs-website/blob/master/asset-metrics/supply/isstotntv.md",
+    "Blockchair monthly": "https://api.blockchair.com/ethereum/blocks?a=month%2Csum%28burned_total%29%2Csum%28fee_total%29%2Csum%28transaction_count%29&q=time%282021-01-01..2026-11-26%29&limit=100",
+    "Blockchair TTM": "https://api.blockchair.com/ethereum/blocks?a=sum%28burned_total%29%2Csum%28fee_total%29%2Csum%28transaction_count%29&q=time%282025-11-27..2026-11-26%29",
+    "growthepie tx": "https://api.growthepie.com/v1/metrics/chains/ethereum/txcount.json",
+    "growthepie fees": "https://api.growthepie.com/v1/metrics/chains/ethereum/fees.json",
+    "ultrasound supply": "https://ultrasound.money/api/v2/fees/supply-over-time",
+    "ultrasound components": "https://ultrasound.money/api/v2/fees/supply-parts",
+    "ultrasound effective": "https://ultrasound.money/api/v2/fees/effective-balance-sum",
+    "publicnode Lighthouse same epoch": "https://ethereum-beacon-api.publicnode.com/lighthouse/validator_inclusion/492095/global"
+  },
+  "economics": {
+    "2021": {
+      "start": "2021-01-01",
+      "end": "2021-12-31",
+      "days": 365,
+      "cm_fee_eth": "3446698.304082589819241964",
+      "replay_fee_eth": "3446698.304082589819241964",
+      "cm_txs": 461807363,
+      "replay_txs": 461807363,
+      "burn_eth": "1317700.485959019292441663",
+      "tips_eth": "2128997.818123570526800301",
+      "cm_gross_issuance": "5282730.292163497",
+      "cm_to_supply": "118041602.266486853707558337",
+      "cm_from_supply": "114079355.948265816",
+      "cm_net_supply": "3962246.318221037707558337",
+      "cm_net_growth_pct": "3.4732369281764603323471556352610274334931456071100",
+      "unreconciled_eth": "2783.487983440000000000",
+      "native_fee_diff_replay_vs_cm_pct": "0",
+      "replay_fee_usd": "9919925070.89283484799902157129714810286",
+      "replay_burn_usd": "5128996265.85405870782233481919540934685",
+      "cm_fee_usd": "9919925070.892834847999021571297148102860",
+      "dl_fee_usd": "9909658913",
+      "dl_vs_replay_usd_pct": "-0.10349027658442636548448486560769496608805421967200",
+      "burn_over_issued_pct": "24.943550268196000040269907192418141907245642714442",
+      "missing_replay_blob_days": [],
+      "replay_blob_eth_filled": "0",
+      "execution_burn_eth": "1317700.485959019292441663",
+      "growthepie_txs": 461807363,
+      "yearend_cap_cmc": "438128003490.8900000000",
+      "yearend_cap_cm": "435213696992.3496123007063333723234260457",
+      "yearend_cap_fee_mult": "44.166462988359713762548958742143235709768295130701",
+      "checks_against_secondary": {
+        "blockchairExecBurnETH": "1317742.886333",
+        "blobscanETH": 0,
+        "cmTipCheckETH": "2128955.417749589819241964",
+        "dlBurnUSD": "5144933937",
+        "ultrasoundNetETH": null
+      }
+    },
+    "2022": {
+      "start": "2022-01-01",
+      "end": "2022-12-31",
+      "days": 365,
+      "cm_fee_eth": "1766038.692993375211416443",
+      "replay_fee_eth": "1766038.692993375211416443",
+      "cm_txs": 408543268,
+      "replay_txs": 408543268,
+      "burn_eth": "1482912.148610377121937765",
+      "tips_eth": "283126.544382998089478678",
+      "cm_gross_issuance": "3961320.627282865",
+      "cm_to_supply": "120528769.150156720387420572",
+      "cm_from_supply": "118041602.266486853707558337",
+      "cm_net_supply": "2487166.883669866679862235",
+      "cm_net_growth_pct": "2.1070256891760247492803842908239198908536174867100",
+      "unreconciled_eth": "-8758.404997378801800000",
+      "native_fee_diff_replay_vs_cm_pct": "0",
+      "replay_fee_usd": "4300010048.068020663437760595821938701514",
+      "replay_burn_usd": "3657943325.869332131128341195569177077552",
+      "cm_fee_usd": "4300010048.068020663437760595821938701514",
+      "dl_fee_usd": "4303921493",
+      "dl_vs_replay_usd_pct": "0.0909636230672701558845758116634747965412641945100",
+      "burn_over_issued_pct": "37.434792286115223278987691335692819366002117518077",
+      "missing_replay_blob_days": [],
+      "replay_blob_eth_filled": "0",
+      "execution_burn_eth": "1482912.148610377121937765",
+      "ul_from_supply": "118062472.17465824",
+      "ul_to_supply": "120526019.75987636",
+      "ul_net_supply": "2463547.58521812",
+      "ul_vs_cm_net_pct": "-0.94964670874420423778009954180724729707565564531800",
+      "growthepie_txs": 408543268,
+      "yearend_cap_cmc": "146453523490.1500000000",
+      "yearend_cap_cm": "144071759610.44981378651228947647488831448",
+      "yearend_cap_fee_mult": "34.058879363770568665826911206359974392920527483433",
+      "checks_against_secondary": {
+        "blockchairExecBurnETH": "1483071.921410",
+        "blobscanETH": 0,
+        "cmTipCheckETH": "282966.771583375211416443",
+        "dlBurnUSD": "3660525568",
+        "ultrasoundNetETH": "2463547.58521812"
+      }
+    },
+    "2023": {
+      "start": "2023-01-01",
+      "end": "2023-12-31",
+      "days": 365,
+      "cm_fee_eth": "1309054.542300780333277218",
+      "replay_fee_eth": "1309054.542300780333277218",
+      "cm_txs": 383100651,
+      "replay_txs": 383100651,
+      "burn_eth": "1093504.103431518987427774",
+      "tips_eth": "215550.438869261345849444",
+      "cm_gross_issuance": "752771.459730377",
+      "cm_to_supply": "120186712.604411216163699407",
+      "cm_from_supply": "120528769.150156720387420572",
+      "cm_net_supply": "-342056.545745504223721165",
+      "cm_net_growth_pct": "-0.28379659740768161374210903935176051436099683741100",
+      "unreconciled_eth": "1323.902044362236293391",
+      "native_fee_diff_replay_vs_cm_pct": "0",
+      "replay_fee_usd": "2406636018.43508468540252333188774229121",
+      "replay_burn_usd": "2015387453.12809972178905049741698949771",
+      "cm_fee_usd": "2406636018.43508468540252333188774229121",
+      "dl_fee_usd": "2406927533",
+      "dl_vs_replay_usd_pct": "0.0121129478110641746657315967938173609724881982800",
+      "burn_over_issued_pct": "145.26375692075035452994043217237025583250856174639",
+      "missing_replay_blob_days": [],
+      "replay_blob_eth_filled": "0",
+      "execution_burn_eth": "1093504.103431518987427774",
+      "ul_from_supply": "120526019.75987636",
+      "ul_to_supply": "120182075.48930742",
+      "ul_net_supply": "-343944.27056894",
+      "ul_vs_cm_net_pct": "0.5518750764793944445695973440922268215964911134000",
+      "growthepie_txs": 383100651,
+      "yearend_cap_cmc": "274194287336.3600000000",
+      "yearend_cap_cm": "273914618990.41264715988203228548060878636",
+      "yearend_cap_fee_mult": "113.93259522254423130241139372228377644802836461499",
+      "checks_against_secondary": {
+        "blockchairExecBurnETH": "1093718.044147",
+        "blobscanETH": 0,
+        "cmTipCheckETH": "215336.498153780333277218",
+        "dlBurnUSD": "2015375323",
+        "ultrasoundNetETH": "-343944.27056894"
+      }
+    },
+    "2024": {
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "days": 366,
+      "cm_fee_eth": "793879.314895864695439843",
+      "replay_fee_eth": "795565.974432934924206563",
+      "cm_txs": 429745984,
+      "replay_txs": 429745984,
+      "burn_eth": "636971.777363370596497904",
+      "tips_eth": "158594.197069564327708659",
+      "cm_gross_issuance": "930682.669788227",
+      "cm_to_supply": "120471971.120422833839060667",
+      "cm_from_supply": "120186712.604411216163699407",
+      "cm_net_supply": "285258.516011617675361260",
+      "cm_net_growth_pct": "0.2373461340527154283209930767419256282086645365500",
+      "unreconciled_eth": "8452.376413238728140836",
+      "native_fee_diff_replay_vs_cm_pct": "0.2124579272217808668178485304485245019367911539900",
+      "replay_fee_usd": "2478941641.40369080123380686630726136788",
+      "replay_burn_usd": "1995510154.62051984540392928010048305409",
+      "cm_fee_usd": "2473101585.95402959361722329534255330260",
+      "dl_fee_usd": "2470611881",
+      "dl_vs_replay_usd_pct": "-0.33602083504370468689490243518425839127670662094900",
+      "burn_over_issued_pct": "68.441349349323426776115504609813255422209572829510",
+      "missing_replay_blob_days": [],
+      "replay_blob_eth_filled": "2706.374035923880902656",
+      "execution_burn_eth": "634265.403327446715595248",
+      "ul_from_supply": "120182075.48930742",
+      "ul_to_supply": "120470548.01964311",
+      "ul_net_supply": "288472.53033569",
+      "ul_vs_cm_net_pct": "1.1267023221636012509660728338496304238854082901700",
+      "growthepie_txs": 429745898,
+      "yearend_cap_cmc": "401463938534.1300000000",
+      "yearend_cap_cm": "401467403901.52093039460319258048414411765",
+      "yearend_cap_fee_mult": "161.94973363987812501606043030209957786940449258590",
+      "checks_against_secondary": {
+        "blockchairExecBurnETH": "634283.353070",
+        "blobscanETH": "2706.374035923880902656",
+        "cmTipCheckETH": "156889.587789940814537187",
+        "dlBurnUSD": "1990114664",
+        "ultrasoundNetETH": "288472.53033569"
+      }
+    },
+    "2025": {
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "days": 365,
+      "cm_fee_eth": "171840.800876249668679970",
+      "replay_fee_eth": "173838.882489970413697314",
+      "cm_txs": 523937952,
+      "replay_txs": 523937952,
+      "burn_eth": "93192.676040128945314302",
+      "tips_eth": "80646.206449841468383012",
+      "cm_gross_issuance": "962429.184139796",
+      "cm_to_supply": "121337037.110551901561144115",
+      "cm_from_supply": "120471971.120422833839060667",
+      "cm_net_supply": "865065.990129067722083448",
+      "cm_net_growth_pct": "0.7180641124103087589873133870307215765823042328600",
+      "unreconciled_eth": "4170.517970599332602250",
+      "native_fee_diff_replay_vs_cm_pct": "1.1627515721133387525719891504075482031590190437000",
+      "replay_fee_usd": "526148924.03428695819585890044312139482",
+      "replay_burn_usd": "286821913.5990879574746185483654829741",
+      "cm_fee_usd": "520714382.19893434974814155414156326618",
+      "dl_fee_usd": "523172315",
+      "dl_vs_replay_usd_pct": "-0.56573507961654309980333006308342279335073687343400",
+      "burn_over_issued_pct": "9.6830683831998597246739271883192225338646068806823",
+      "missing_replay_blob_days": [],
+      "replay_blob_eth_filled": "2018.135173846377431040",
+      "execution_burn_eth": "91174.540866282567883262",
+      "blobscan_fee_eth": "2018.135050402503065600",
+      "blob_count": 10501737,
+      "ul_from_supply": "120470548.01964311",
+      "ul_to_supply": "121336961.23058608",
+      "ul_net_supply": "866413.21094297",
+      "ul_vs_cm_net_pct": "0.1557361899872254559072351552320161440531725626900",
+      "growthepie_txs": 523925666,
+      "yearend_cap_cmc": "358101510324.5800000000",
+      "yearend_cap_cm": "360143859022.30657593695039892991430853765",
+      "yearend_cap_fee_mult": "680.60865273430455514142427895954827368602380643450",
+      "checks_against_secondary": {
+        "blockchairExecBurnETH": "91174.540865",
+        "blobscanETH": "2018.135050402503065600",
+        "cmTipCheckETH": "78648.124960847165614370",
+        "dlBurnUSD": "285445873",
+        "ultrasoundNetETH": "866413.21094297"
+      }
+    },
+    "25Q3": {
+      "start": "2025-07-01",
+      "end": "2025-09-30",
+      "days": 92,
+      "cm_fee_eth": "32825.170892184909163686",
+      "replay_fee_eth": "32825.187482490619735206",
+      "cm_txs": 147337159,
+      "replay_txs": 147337159,
+      "burn_eth": "14901.431341284106009004",
+      "tips_eth": "17923.756141206513726202",
+      "cm_gross_issuance": "245823.683521199",
+      "cm_to_supply": "121100636.240630452251451038",
+      "cm_from_supply": "120870773.406767838357460042",
+      "cm_net_supply": "229862.833862613893990996",
+      "cm_net_growth_pct": "0.1901723860813348070299403088487720994681513792100",
+      "unreconciled_eth": "1059.418317301000000000",
+      "native_fee_diff_replay_vs_cm_pct": "0.0000505414145902325750273084883279597501024869300",
+      "replay_fee_usd": "125386470.45855184152718681108617049505",
+      "replay_burn_usd": "56311478.78986269419956258741599891879",
+      "cm_fee_usd": "125386401.56191706788817743303737423265",
+      "dl_fee_usd": "124745294",
+      "dl_vs_replay_usd_pct": "-0.51136016207090772008674993299905873715355630345200",
+      "burn_over_issued_pct": "6.0618371378358493900585369301088886971243422463388",
+      "missing_replay_blob_days": [],
+      "replay_blob_eth_filled": "0.016590305710571520",
+      "execution_burn_eth": "14901.414750978395437484",
+      "blobscan_fee_eth": "0.016590305710571520",
+      "blob_count": 2893164,
+      "ul_from_supply": "120869827.83707948",
+      "ul_to_supply": "121099019.91507196",
+      "ul_net_supply": "229192.07799248",
+      "ul_vs_cm_net_pct": "-0.29180701327940483131855561356217753059174687872000",
+      "growthepie_txs": 147328304,
+      "checks_against_secondary": {
+        "blockchairExecBurnETH": "14901.414751",
+        "blobscanETH": "0.016590305710571520",
+        "cmTipCheckETH": "17923.739550879198592166",
+        "dlBurnUSD": "56176973",
+        "ultrasoundNetETH": "229192.07799248"
+      }
+    },
+    "25Q4": {
+      "start": "2025-10-01",
+      "end": "2025-12-31",
+      "days": 92,
+      "cm_fee_eth": "21505.804429943842525761",
+      "replay_fee_eth": "21505.835870267005063745",
+      "cm_txs": 145154396,
+      "replay_txs": 145154396,
+      "burn_eth": "7779.950085515690306923",
+      "tips_eth": "13725.885784751314756822",
+      "cm_gross_issuance": "245261.993826609",
+      "cm_to_supply": "121337037.110551901561144115",
+      "cm_from_supply": "121100636.240630452251451038",
+      "cm_net_supply": "236400.869921449309693077",
+      "cm_net_growth_pct": "0.1952102625222496537049919591888199223393668619600",
+      "unreconciled_eth": "1081.173819644000000000",
+      "native_fee_diff_replay_vs_cm_pct": "0.0001461945925573549130924288220016128992296196000",
+      "replay_fee_usd": "76672111.90034472189902843068423469417",
+      "replay_burn_usd": "28543523.59533608568522693452552940395",
+      "cm_fee_usd": "76671974.39916593055223076353272314217",
+      "dl_fee_usd": "76091098",
+      "dl_vs_replay_usd_pct": "-0.75779039593939974618710525116734971693354679396500",
+      "burn_over_issued_pct": "3.1720977083044600234022342161897974008128024969263",
+      "missing_replay_blob_days": [],
+      "replay_blob_eth_filled": "20.085000448794951680",
+      "execution_burn_eth": "7759.865085066895355243",
+      "blobscan_fee_eth": "20.085000448794951680",
+      "blob_count": 3405970,
+      "ul_from_supply": "121099019.91507196",
+      "ul_to_supply": "121336961.23058608",
+      "ul_net_supply": "237941.31551412",
+      "ul_vs_cm_net_pct": "0.6516243333548415955411302734914839923851172952800",
+      "growthepie_txs": 145153016,
+      "checks_against_secondary": {
+        "blockchairExecBurnETH": "7759.865085",
+        "blobscanETH": "20.085000448794951680",
+        "cmTipCheckETH": "13725.854344495047574081",
+        "dlBurnUSD": "28301642",
+        "ultrasoundNetETH": "237941.31551412"
+      }
+    },
+    "26Q1": {
+      "start": "2026-01-01",
+      "end": "2026-03-31",
+      "days": 90,
+      "cm_fee_eth": "17425.076951758649743780",
+      "replay_fee_eth": "17425.07695175864974378",
+      "cm_txs": 200442726,
+      "replay_txs": 200442726,
+      "burn_eth": "3545.174292084620974097",
+      "tips_eth": "13879.902659674028769683",
+      "cm_gross_issuance": "245724.128852273",
+      "cm_to_supply": "121578511.933965165962153894",
+      "cm_from_supply": "121337037.110551901561144115",
+      "cm_net_supply": "241474.823413264401009779",
+      "cm_net_growth_pct": "0.1990116366474757846345298215575906294212849435100",
+      "unreconciled_eth": "704.131146923978016124",
+      "native_fee_diff_replay_vs_cm_pct": "0",
+      "replay_fee_usd": "39951070.07793185958130483295112070318",
+      "replay_burn_usd": "8089295.65182954080208377144785081334",
+      "cm_fee_usd": "39951070.07793185958130483295112070318",
+      "dl_fee_usd": "39727936",
+      "dl_vs_replay_usd_pct": "-0.55851840137597267109181658735805360404231174887300",
+      "burn_over_issued_pct": "1.4427456956072661093232508742842909086286574773411",
+      "missing_replay_blob_days": [],
+      "replay_blob_eth_filled": "4.592485095526498304",
+      "execution_burn_eth": "3540.581806989094475793",
+      "blobscan_fee_eth": "4.592485095526498304",
+      "blob_count": 2765329,
+      "ul_from_supply": "121336961.23058608",
+      "ul_to_supply": "121579506.03995292",
+      "ul_net_supply": "242544.80936684",
+      "ul_vs_cm_net_pct": "0.4431045599086765185732802643267741800259892623400",
+      "growthepie_txs": 200440391,
+      "checks_against_secondary": {
+        "blockchairExecBurnETH": "3540.581806",
+        "blobscanETH": "4.592485095526498304",
+        "cmTipCheckETH": "13879.902660663123245476",
+        "dlBurnUSD": "8050911",
+        "ultrasoundNetETH": "242544.80936684"
+      }
+    },
+    "26Q2": {
+      "start": "2026-04-01",
+      "end": "2026-06-30",
+      "days": 91,
+      "cm_fee_eth": "24834.740948989772838000",
+      "replay_fee_eth": "24834.740948989772838",
+      "cm_txs": 203852887,
+      "replay_txs": 203852887,
+      "burn_eth": "7972.02559075470991829",
+      "tips_eth": "16862.71535823506291971",
+      "cm_gross_issuance": "256624.629442411",
+      "cm_to_supply": "121826615.56632778138019549",
+      "cm_from_supply": "121578511.933965165962153894",
+      "cm_net_supply": "248103.632362615418041596",
+      "cm_net_growth_pct": "0.2040686535934670879713588412221043974728806739000",
+      "unreconciled_eth": "548.971489040872040114",
+      "native_fee_diff_replay_vs_cm_pct": "0",
+      "replay_fee_usd": "52472425.43053642152571171696355746159",
+      "replay_burn_usd": "17122104.91917951730578107622012127886",
+      "cm_fee_usd": "52472425.43053642152571171696355746159",
+      "dl_fee_usd": "51782628",
+      "dl_vs_replay_usd_pct": "-1.3145903298287269207475455062882635088029743717650",
+      "burn_over_issued_pct": "3.1064927821137713699384025001520076683880958885702",
+      "missing_replay_blob_days": [],
+      "replay_blob_eth_filled": "6.737621843255623680",
+      "execution_burn_eth": "7965.287968911454294610",
+      "blobscan_fee_eth": "6.737621843255623680",
+      "blob_count": 2236925,
+      "ul_from_supply": "121579506.03995292",
+      "ul_to_supply": "121825164.848231",
+      "ul_net_supply": "245658.80827808",
+      "ul_vs_cm_net_pct": "-0.98540438979232266706612784247003592878481970579700",
+      "growthepie_txs": 203851224,
+      "checks_against_secondary": {
+        "blockchairExecBurnETH": "7965.322849",
+        "blobscanETH": "6.737621843255623680",
+        "cmTipCheckETH": "16862.680478146517214320",
+        "dlBurnUSD": "16995631",
+        "ultrasoundNetETH": "245658.80827808"
+      }
+    },
+    "26Q3": {
+      "start": "2026-07-01",
+      "end": "2026-09-30",
+      "days": 92,
+      "cm_fee_eth": "15695.981017471546020299",
+      "replay_fee_eth": "15695.981017471546020299",
+      "cm_txs": 199319870,
+      "replay_txs": 199319870,
+      "burn_eth": "4191.253620463015256232",
+      "tips_eth": "11504.727397008530764067",
+      "cm_gross_issuance": "268420.540839542",
+      "cm_to_supply": "122090243.449167901661571893",
+      "cm_from_supply": "121826615.56632778138019549",
+      "cm_net_supply": "263627.882840120281376403",
+      "cm_net_growth_pct": "0.2163959670180525022113162117055898402125810508800",
+      "unreconciled_eth": "601.404378958703367365",
+      "native_fee_diff_replay_vs_cm_pct": "0",
+      "replay_fee_usd": "35403107.23076738331282040530212383982",
+      "replay_burn_usd": "9693385.67510389170736643873079898378",
+      "cm_fee_usd": "35403107.23076738331282040530212383982",
+      "dl_fee_usd": "34601936",
+      "dl_vs_replay_usd_pct": "-2.2629969328542958289597673933697089999336207832420",
+      "burn_over_issued_pct": "1.5614504044116680869601832666653372351357666106314",
+      "missing_replay_blob_days": [],
+      "replay_blob_eth_filled": "5.768495269775802368",
+      "execution_burn_eth": "4185.485125193239453864",
+      "blobscan_fee_eth": "5.768495269775802368",
+      "blob_count": 3268164,
+      "ul_from_supply": "121825164.848231",
+      "ul_to_supply": "122091588.432002",
+      "ul_net_supply": "266423.583771",
+      "ul_vs_cm_net_pct": "1.0604723979728649983343864789312019560573640658400",
+      "growthepie_txs": 199318454,
+      "checks_against_secondary": {
+        "blockchairExecBurnETH": "4185.668893",
+        "blobscanETH": "5.768495269775802368",
+        "cmTipCheckETH": "11504.543629201770217931",
+        "dlBurnUSD": "9438761",
+        "ultrasoundNetETH": "266423.583771"
+      }
+    },
+    "TTM": {
+      "start": "2025-11-27",
+      "end": "2026-11-26",
+      "days": 365,
+      "cm_fee_eth": "76210.044332806528287557",
+      "replay_fee_eth": "76210.044329111167812421",
+      "cm_txs": 767672343,
+      "replay_txs": 767672343,
+      "burn_eth": "21063.044836623207431605",
+      "tips_eth": "55146.999492487960380816",
+      "cm_gross_issuance": "1034472.236858559",
+      "cm_to_supply": "122255334.673175936479783055",
+      "cm_from_supply": "121245013.3925886576011134",
+      "cm_net_supply": "1010321.280587278878669655",
+      "cm_net_growth_pct": "0.8332889347918013218670734083083725134310682830200",
+      "unreconciled_eth": "3087.911434656913898740",
+      "native_fee_diff_replay_vs_cm_pct": "-4.84891526764962035467397973977422648561100E-9",
+      "replay_fee_usd": "172000906.03818172608419548653944255255",
+      "replay_burn_usd": "47334301.71359151408197569827342669",
+      "cm_fee_usd": "172000906.04657015151804078078133089047",
+      "dl_fee_usd": "170044248",
+      "dl_vs_replay_usd_pct": "-1.1375858902437270624668511718007204254019266887620",
+      "burn_over_issued_pct": "2.0361150436077975585568378037387944861768376592202",
+      "missing_replay_blob_days": [
+        "2026-11-01"
+      ],
+      "replay_blob_eth_filled": "40.054497459403489280",
+      "execution_burn_eth": "21022.990339163803942325",
+      "blobscan_fee_eth": "40.054497459403489280",
+      "blob_count": 11729892,
+      "ul_from_supply": "121246016.2336577",
+      "ul_to_supply": "122255714.01400504",
+      "ul_net_supply": "1009697.78034734",
+      "ul_vs_cm_net_pct": "-0.06171306612253587957069542753438995485075709221500",
+      "growthepie_txs": 767664726,
+      "checks_against_secondary": {
+        "blockchairExecBurnETH": "21023.210436",
+        "blobscanETH": "40.054497459403489280",
+        "cmTipCheckETH": "55146.779399347124798277",
+        "dlBurnUSD": "46856200",
+        "ultrasoundNetETH": "1009697.78034734"
+      }
+    },
+    "prevTTM": {
+      "start": "2024-11-27",
+      "end": "2025-11-26",
+      "days": 365,
+      "cm_fee_eth": "231505.328850661027052968",
+      "replay_fee_eth": "234762.804807324063071656",
+      "cm_txs": 510788939,
+      "replay_txs": 510788939,
+      "burn_eth": "145531.581735440504798427",
+      "tips_eth": "89231.223071883558273229",
+      "cm_gross_issuance": "960432.113441822",
+      "cm_to_supply": "121245013.3925886576011134",
+      "cm_from_supply": "120434198.229540397438514077",
+      "cm_net_supply": "810815.163048260162599323",
+      "cm_net_growth_pct": "0.6732432938216558972999936160136591673624598278000",
+      "unreconciled_eth": "4085.368658121332602250",
+      "native_fee_diff_replay_vs_cm_pct": "1.4070846545240268703488355408936206222463055485300",
+      "replay_fee_usd": "753575397.64095780371283486160630338958",
+      "replay_burn_usd": "480488589.46713035470054589656717369302",
+      "cm_fee_usd": "743665699.39100323570846386491550356878",
+      "dl_fee_usd": "749304960",
+      "dl_vs_replay_usd_pct": "-0.56669016190367463618777891850194827454975591523700",
+      "burn_over_issued_pct": "15.152719249870860737687825070831726501792828884226",
+      "missing_replay_blob_days": [],
+      "replay_blob_eth_filled": "3265.137034382228848640",
+      "execution_burn_eth": "142266.444701058275949787",
+      "blobscan_fee_eth": "3265.136910938354483200",
+      "blob_count": 10042505,
+      "ul_from_supply": "120432155.84110756",
+      "ul_to_supply": "121246016.2336577",
+      "ul_net_supply": "813860.39255014",
+      "ul_vs_cm_net_pct": "0.3755762892286442937193507602858553913464726322600",
+      "growthepie_txs": 510777080,
+      "checks_against_secondary": {
+        "blockchairExecBurnETH": null,
+        "blobscanETH": "3265.136910938354483200",
+        "cmTipCheckETH": null,
+        "dlBurnUSD": "478040620",
+        "ultrasoundNetETH": "813860.39255014"
+      }
+    },
+    "last30": {
+      "start": "2026-10-28",
+      "end": "2026-11-26",
+      "days": 30,
+      "cm_fee_eth": "9579.226986069378380334",
+      "replay_fee_eth": "9579.226982374017905198",
+      "cm_txs": 58159453,
+      "replay_txs": 58159453,
+      "burn_eth": "3354.352735281946500996",
+      "tips_eth": "6224.874247092071404202",
+      "cm_gross_issuance": "90004.196620198",
+      "cm_to_supply": "122255334.673175936479783055",
+      "cm_from_supply": "122169206.599880407786759188",
+      "cm_net_supply": "86128.073295528693023867",
+      "cm_net_growth_pct": "0.0704990035480945853523476061392218977400751284300",
+      "unreconciled_eth": "521.770589387360475137",
+      "native_fee_diff_replay_vs_cm_pct": "-3.857681293605412882530152683336229256245800E-8",
+      "replay_fee_usd": "20182758.91637142851488238801979758419",
+      "replay_burn_usd": "7005918.39425308517618983521922766787",
+      "cm_fee_usd": "20182758.92475985394872768226168592211",
+      "dl_fee_usd": "20038375",
+      "dl_vs_replay_usd_pct": "-0.71538245573706074214355788349449172853701432533400",
+      "burn_over_issued_pct": "3.7268848134234557529295588501739792246996843658234",
+      "missing_replay_blob_days": [
+        "2026-11-01"
+      ],
+      "replay_blob_eth_filled": "8.664256931595681792",
+      "execution_burn_eth": "3345.688478350350819204",
+      "blobscan_fee_eth": "8.664256931595681792",
+      "blob_count": 1323691,
+      "ul_from_supply": "122167859.43730313",
+      "ul_to_supply": "122255714.01400504",
+      "ul_net_supply": "87854.57670191",
+      "ul_vs_cm_net_pct": "2.0045768357747969732337489173876805486416015338800",
+      "growthepie_txs": 58158955,
+      "checks_against_secondary": {
+        "blockchairExecBurnETH": null,
+        "blobscanETH": "8.664256931595681792",
+        "cmTipCheckETH": null,
+        "dlBurnUSD": "6960361",
+        "ultrasoundNetETH": "87854.57670191"
+      }
+    },
+    "ytd": {
+      "start": "2026-01-01",
+      "end": "2026-11-26",
+      "days": 330,
+      "cm_fee_eth": "71972.014914577598155906",
+      "replay_fee_eth": "71972.01491088223768077",
+      "cm_txs": 709873663,
+      "replay_txs": 709873663,
+      "burn_eth": "20404.47467573016746232",
+      "tips_eth": "51567.54023515207021845",
+      "cm_gross_issuance": "941308.558218036",
+      "cm_to_supply": "122255334.673175936479783055",
+      "cm_from_supply": "121337037.110551901561144115",
+      "cm_net_supply": "918297.562624034918638940",
+      "cm_net_growth_pct": "0.7568155482380544192383508786147998805902129341300",
+      "unreconciled_eth": "2606.520918270913898740",
+      "native_fee_diff_replay_vs_cm_pct": "-5.13444076773724151680829212416861346517300E-9",
+      "replay_fee_usd": "159181380.52863877229502815119064967349",
+      "replay_burn_usd": "45319794.85268002586247077412271496695",
+      "cm_fee_usd": "159181380.53702719772887344543253801141",
+      "dl_fee_usd": "157286955",
+      "dl_vs_replay_usd_pct": "-1.1901049748076162973226606840626923539797857532660",
+      "burn_over_issued_pct": "2.1676712165835704479518655707477027298167344268442",
+      "missing_replay_blob_days": [
+        "2026-11-01"
+      ],
+      "replay_blob_eth_filled": "27.662015052963905536",
+      "execution_burn_eth": "20376.812660677203556784",
+      "blobscan_fee_eth": "27.662015052963905536",
+      "blob_count": 10520820,
+      "ul_from_supply": "121336961.23058608",
+      "ul_to_supply": "122255714.01400504",
+      "ul_net_supply": "918752.78341896",
+      "ul_vs_cm_net_pct": "0.0495722534234206308109165945602728405788948865200",
+      "growthepie_txs": 709866473,
+      "checks_against_secondary": {
+        "blockchairExecBurnETH": "20377.032756",
+        "blobscanETH": "27.662015052963905536",
+        "cmTipCheckETH": "51567.320143524634250370",
+        "dlBurnUSD": "44850223",
+        "ultrasoundNetETH": "918752.78341896"
+      }
+    },
+    "previous30": {
+      "start": "2026-09-28",
+      "end": "2026-10-27",
+      "days": 30,
+      "cm_fee_eth": "5679.427069692457190468",
+      "replay_fee_eth": "5679.427069692457190468",
+      "cm_txs": 54196551,
+      "replay_txs": 54196551,
+      "burn_eth": "1901.560920993944548876",
+      "tips_eth": "3777.866148698512641592",
+      "cm_gross_issuance": "89483.028021663",
+      "cm_to_supply": "122169206.599880407786759188",
+      "cm_from_supply": "122081872.064873284731308064",
+      "cm_net_supply": "87334.535007123055451124",
+      "cm_net_growth_pct": "0.0715376767491853456534990093883704901182904495100",
+      "unreconciled_eth": "246.932093546000000000",
+      "native_fee_diff_replay_vs_cm_pct": "0",
+      "replay_fee_usd": "14507360.80844883987401116792025762171",
+      "replay_burn_usd": "4912055.97979619115725913450424273775",
+      "cm_fee_usd": "14507360.80844883987401116792025762171",
+      "dl_fee_usd": "14418295",
+      "dl_vs_replay_usd_pct": "-0.61393529550164261417002082792628965623890329400400",
+      "burn_over_issued_pct": "2.1250520495725675749116298190612119566369274560465",
+      "missing_replay_blob_days": [],
+      "replay_blob_eth_filled": "2.692984308835942400",
+      "execution_burn_eth": "1898.867936685108606476",
+      "blobscan_fee_eth": "2.692984308835942400",
+      "blob_count": 1043031,
+      "ul_from_supply": "122080426.8532327",
+      "ul_to_supply": "122167859.43730313",
+      "ul_net_supply": "87432.58407043",
+      "ul_vs_cm_net_pct": "0.1122683750465352683991040119382354729542659595300"
+    }
+  },
+  "staking_lighthouse": {
+    "url": "https://ethereum-beacon-api.publicnode.com/lighthouse/validator_inclusion/492095/global",
+    "epoch": 492095,
+    "response": {
+      "current_epoch_active_gwei": 44364263000000000,
+      "current_epoch_target_attesting_gwei": 42890805000000000,
+      "previous_epoch_target_attesting_gwei": 44284351000000000,
+      "previous_epoch_head_attesting_gwei": 44259184000000000
+    },
+    "supply_parts": {
+      "beaconBalancesSum": "44745762603942322",
+      "beaconDepositsSum": "93301170878120306",
+      "blockNumber": 26507085,
+      "executionBalancesSum": "170811508631650283783924422",
+      "slot": 15747083
+    }
+  },
+  "Aave": {
+    "address_book": "https://github.com/bgd-labs/aave-address-book/blob/main/src/AaveV3Ethereum.sol",
+    "contracts": {
+      "aEthWETH": "0x4d5F47FA6A74757f35C14fD3a6Ef8E3C9BC514E8",
+      "aEthwstETH": "0x0B925eD163218f6662a35e0f0371Ac234f9E9371"
+    },
+    "providers": {
+      "dRPC": "https://eth.drpc.org",
+      "Tenderly": "https://mainnet.gateway.tenderly.co",
+      "Blast": "https://eth-mainnet.public.blastapi.io"
+    },
+    "method": "eth_call at the last UTC block; totalSupply 0x18160ddd, scaledTotalSupply 0xb1bf962d; both use 18 decimals",
+    "history": {
+      "2026-06-30": {
+        "totalSupply": {
+          "nodes": [
+            "Tenderly",
+            "Blast"
+          ],
+          "tokens": {
+            "aEthWETH": "2032415.049674311935520915",
+            "aEthwstETH": "834007.36471635908004891"
+          },
+          "raw_uint256": {
+            "aEthWETH": "0x00000000000000000000000000000000000000000001ae6170cbfa59767cf093",
+            "aEthwstETH": "0x00000000000000000000000000000000000000000000b09ba13cd9217bb9790e"
+          }
+        },
+        "block": 25433938,
+        "block_hash": "0x82ba65044cd2af79c7e3e21dd4a87a26d257e6f9abcf585eed201f2d177f35a0",
+        "block_time": "2026-06-30T23:59:59+00:00",
+        "next_block_time": "2026-07-01T00:00:11+00:00",
+        "scaledTotalSupply": {
+          "nodes": [
+            "Tenderly",
+            "Blast"
+          ],
+          "tokens": {
+            "aEthWETH": "1903872.995218959484337148",
+            "aEthwstETH": "832783.912600635113976995"
+          },
+          "raw_uint256": {
+            "aEthWETH": "0x0000000000000000000000000000000000000000000193292970d032fdcc3bfc",
+            "aEthwstETH": "0x00000000000000000000000000000000000000000000b0594e6dc801c89fb4a3"
+          }
+        }
+      },
+      "2026-09-30": {
+        "totalSupply": {
+          "nodes": [
+            "Tenderly",
+            "Blast"
+          ],
+          "tokens": {
+            "aEthWETH": "2093474.619456049170929034",
+            "aEthwstETH": "789832.470803138854714862"
+          },
+          "raw_uint256": {
+            "aEthWETH": "0x00000000000000000000000000000000000000000001bb4f7c8cc35fb614d58a",
+            "aEthwstETH": "0x00000000000000000000000000000000000000000000a740e76efbad02b2fdee"
+          }
+        },
+        "block": 26093737,
+        "block_hash": "0xcd26204e996dceb606ccf0bc6f5bf8ea6747a471df8be73b5855f01624d5d743",
+        "block_time": "2026-09-30T23:59:59+00:00",
+        "next_block_time": "2026-10-01T00:00:11+00:00",
+        "scaledTotalSupply": {
+          "nodes": [
+            "Tenderly",
+            "Blast"
+          ],
+          "tokens": {
+            "aEthWETH": "1953950.0962134261529635",
+            "aEthwstETH": "788673.717308660920800849"
+          },
+          "raw_uint256": {
+            "aEthWETH": "0x000000000000000000000000000000000000000000019dc3d8d282d080307dac",
+            "aEthwstETH": "0x00000000000000000000000000000000000000000000a702167f97c98ae2d651"
+          }
+        }
+      },
+      "2026-11-26": {
+        "totalSupply": {
+          "nodes": [
+            "Tenderly",
+            "Blast"
+          ],
+          "tokens": {
+            "aEthWETH": "2190115.270929288025016979",
+            "aEthwstETH": "974967.618514847280698905"
+          },
+          "raw_uint256": {
+            "aEthWETH": "0x00000000000000000000000000000000000000000001cfc663012e2b32a70a93",
+            "aEthwstETH": "0x00000000000000000000000000000000000000000000ce7519baaf6c4ff49619"
+          }
+        },
+        "block": 26502817,
+        "block_hash": "0xf1646fead0300ff32968c56ebfbb7385adfeb6b2e7d337aa71243e77e5713ec2",
+        "block_time": "2026-11-26T23:59:59+00:00",
+        "next_block_time": "2026-11-27T00:00:11+00:00",
+        "scaledTotalSupply": {
+          "nodes": [
+            "Tenderly",
+            "Blast"
+          ],
+          "tokens": {
+            "aEthWETH": "2039723.158354628632261233",
+            "aEthwstETH": "973536.848617224619337091"
+          },
+          "raw_uint256": {
+            "aEthWETH": "0x00000000000000000000000000000000000000000001afed9d2da71407f63271",
+            "aEthwstETH": "0x00000000000000000000000000000000000000000000ce2789cee6143f36a583"
+          }
+        }
+      }
+    }
+  },
+  "funds": {
+    "issuer_reported": {
+      "ETHA": {
+        "2025-12-31": "3467229",
+        "2026-06-30": "2695456",
+        "2026-09-30": "3675697",
+        "Q3_purchases_incl_in_kind": "1191313",
+        "Q3_redemptions": "209402",
+        "Q3_expenses": "1670",
+        "filing": "https://www.sec.gov/Archives/edgar/data/2000638/000143774926035533/etha20260930_10q.htm"
+      },
+      "ETHB": {
+        "2026-06-30": "288417",
+        "2026-09-30": "441284",
+        "filing": "https://www.sec.gov/Archives/edgar/data/2099103/000143774926035531/ethb20260930_10q.htm"
+      }
+    },
+    "issuer_holdings": {
+      "ETHA": {
+        "as_of": "Nov 25, 2026",
+        "url": "https://www.ishares.com/us/products/337614/ishares-ethereum-trust-etf/latest-holdings.csv",
+        "positions": [
+          {
+            "Ticker": "ETH",
+            "Name": "ETHER",
+            "Quantity": "2,541,063.53850"
+          }
+        ],
+        "eth": "2541063.53850"
+      },
+      "ETHB": {
+        "as_of": "Nov 25, 2026",
+        "url": "https://www.ishares.com/us/products/348532/ishares-staked-ethereum-trust-etf/latest-holdings.csv",
+        "positions": [
+          {
+            "Ticker": "SETH",
+            "Name": "STAKED ETHER",
+            "Quantity": "317,753.83010"
+          },
+          {
+            "Ticker": "ETH",
+            "Name": "ETHER",
+            "Quantity": "42,685.05810"
+          },
+          {
+            "Ticker": "ETH",
+            "Name": "ETH CASH",
+            "Quantity": "0.01000"
+          }
+        ],
+        "eth": "360438.89820"
+      }
+    },
+    "flows": {
+      "url": "https://farside.co.uk/ethereum-etf-flow-all-data/",
+      "window": "2026-10-01 / 2026-11-25",
+      "sessions": 40,
+      "usd_millions": {
+        "etha_usd_m": "-2504.3",
+        "total_usd_m": "-2894.6"
+      }
+    }
+  },
+  "Base": {
+    "source": {
+      "base_rent": "https://api.growthepie.com/v1/metrics/chains/base/rent_paid.json",
+      "base_fees": "https://api.growthepie.com/v1/metrics/chains/base/fees.json",
+      "base_tx": "https://api.growthepie.com/v1/metrics/chains/base/txcount.json"
+    },
+    "periods": {
+      "2025Q4": {
+        "base_rent": {
+          "days_observed": 92,
+          "days_expected": 92,
+          "usd": "376522.92330295101019",
+          "eth": "108.17573211985060722"
+        },
+        "base_fees": {
+          "days_observed": 92,
+          "days_expected": 92,
+          "usd": "19483356.598517679335",
+          "eth": "5404.855778511569180"
+        },
+        "base_tx": {
+          "days_observed": 92,
+          "days_expected": 92,
+          "value": "1182982410.0"
+        },
+        "rent_pct_of_base_fees": "2.0014545540684320285609564628170796164953591645299"
+      },
+      "2026Q1": {
+        "base_rent": {
+          "days_observed": 90,
+          "days_expected": 90,
+          "usd": "39852.80176587404538",
+          "eth": "16.60777423584074655"
+        },
+        "base_fees": {
+          "days_observed": 90,
+          "days_expected": 90,
+          "usd": "17661392.971539089039",
+          "eth": "7591.199758895618075"
+        },
+        "base_tx": {
+          "days_observed": 90,
+          "days_expected": 90,
+          "value": "904219388.0"
+        },
+        "rent_pct_of_base_fees": "0.21877667250659830584249196627755057581499296353695"
+      },
+      "2026Q2": {
+        "base_rent": {
+          "days_observed": 91,
+          "days_expected": 91,
+          "usd": "33700.66709676598531",
+          "eth": "16.16288864593970961"
+        },
+        "base_fees": {
+          "days_observed": 91,
+          "days_expected": 91,
+          "usd": "11067778.232868346437",
+          "eth": "5522.857607681610049"
+        },
+        "base_tx": {
+          "days_observed": 91,
+          "days_expected": 91,
+          "value": "820542173.0"
+        },
+        "rent_pct_of_base_fees": "0.29265445162770692919767151806489360859704733688680"
+      },
+      "2026Q3": {
+        "base_rent": {
+          "days_observed": 92,
+          "days_expected": 92,
+          "usd": "28361.89766122965034",
+          "eth": "12.43817565968388284"
+        },
+        "base_fees": {
+          "days_observed": 92,
+          "days_expected": 92,
+          "usd": "9785259.809749857939",
+          "eth": "4366.469268381983481"
+        },
+        "base_tx": {
+          "days_observed": 92,
+          "days_expected": 92,
+          "value": "797409679.0"
+        },
+        "rent_pct_of_base_fees": "0.28485659454309888215858650684676119242872083947995"
+      },
+      "11月近30日": {
+        "base_rent": {
+          "days_observed": 30,
+          "days_expected": 30,
+          "usd": "14152.306585591426623",
+          "eth": "6.61670267243574466"
+        },
+        "base_fees": {
+          "days_observed": 30,
+          "days_expected": 30,
+          "usd": "3056413.975843298695",
+          "eth": "1544.339845441905601"
+        },
+        "base_tx": {
+          "days_observed": 30,
+          "days_expected": 30,
+          "value": "268616795.0"
+        },
+        "rent_pct_of_base_fees": "0.42844861459508650019305882021401819495564031175612"
+      },
+      "此前30日": {
+        "base_rent": {
+          "days_observed": 30,
+          "days_expected": 30,
+          "usd": "17405.59659797455282",
+          "eth": "6.84720753587486434"
+        },
+        "base_fees": {
+          "days_observed": 30,
+          "days_expected": 30,
+          "usd": "2580093.859319758724",
+          "eth": "1019.012923187741982"
+        },
+        "base_tx": {
+          "days_observed": 30,
+          "days_expected": 30,
+          "value": "253136116.0"
+        },
+        "rent_pct_of_base_fees": "0.67194511277197426350301156849701144090538909780612"
+      }
+    },
+    "checks": {
+      "method": "Base protocol fee vaults, delta in balances plus cumulative withdrawals totalProcessed(), including voluntarily donated value (unseparated), compared against independently indexed user gas fees",
+      "rpc": "https://mainnet.base.org",
+      "claim": "Historical Base state, inclusive UTC, use block just before window start and final block just before window end",
+      "method_url": "https://github.com/ethereum-optimism/optimism/blob/develop/packages/contracts-bedrock/src/L2/FeeVault.sol",
+      "rpc_calls": [
+        "eth_getBalance(address, block)",
+        "eth_call({to: address, data: 0x84411d65}, block)"
+      ],
+      "vaults": {
+        "seq": "0x4200000000000000000000000000000000000011",
+        "base": "0x4200000000000000000000000000000000000019",
+        "layer1": "0x420000000000000000000000000000000000001a",
+        "operator": "0x420000000000000000000000000000000000001b"
+      },
+      "reference_coding": "https://github.com/DefiLlama/dimension-adapters/blob/master/helpers/ethereum-l2.ts#L42-L65",
+      "data": {
+        "2026Q3": {
+          "rpc_states": [
+            {
+              "block": {
+                "number": "0x2dcfdce",
+                "timestamp": "0x6a44587f",
+                "hash": "0x6716d05b5deffa7e81b5d619e9d41beb9300adea8ec14de9386a247b3b0e062b",
+                "parentHash": "0x41e9a22fe65f35838f107e612b22b3597e244b6059fab6f9f7b17e01d1798c3a"
+              },
+              "seq:balance": "0x5479cbfcac58465df",
+              "seq:swept": "0x000000000000000000000000000000000000000000000a83b8173575c2d91424",
+              "base:balance": "0x107d647d2aeade62e",
+              "base:swept": "0x0000000000000000000000000000000000000000000002fa05d787d61abf2065",
+              "layer1:balance": "0xa110d556698bf90",
+              "layer1:swept": "0x0000000000000000000000000000000000000000000002085506203c37cbfd90",
+              "operator:balance": "0x0",
+              "operator:swept": "0x0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            {
+              "block": {
+                "number": "0x319a2ce",
+                "timestamp": "0x6abda27f",
+                "hash": "0xc6daf95895eb36f8855a8f2da96dde89f43090e9c2fcd8adf05eea87469ff598",
+                "parentHash": "0xff7738285d6d2605b5db6304d8d1742dc4fe6c71489774f16628143e4d2eb284"
+              },
+              "seq:balance": "0x6b2062e146e0ce4da",
+              "seq:swept": "0x000000000000000000000000000000000000000000000b35828d963650fe8485",
+              "base:balance": "0x22daa43c3b5792b69",
+              "base:swept": "0x0000000000000000000000000000000000000000000003322a8d4c8f0cce5f2b",
+              "layer1:balance": "0x20147344de6179df",
+              "layer1:swept": "0x00000000000000000000000000000000000000000000020874d549af262e1573",
+              "operator:balance": "0x0",
+              "operator:swept": "0x0000000000000000000000000000000000000000000000000000000000000000"
+            }
+          ],
+          "decoded_difference_eth": {
+            "seq": "3305.777180646562459484",
+            "base": "1056.835448068317545473",
+            "layer1": "3.878319881903067698",
+            "operator": "0",
+            "all": "4366.490948596783072655"
+          },
+          "other_archive_node": "https://base.gateway.tenderly.co",
+          "GTP_eth": "4366.469268381983481",
+          "GTP_url": "https://api.growthepie.com/v1/economics.json",
+          "ETHBEAT_eth": "12.28994559927494",
+          "ETHBEAT_url": "https://ethbeat.org/api/trpc/costs.projectChart?input=%7B%22range%22%3A%5B1782864000%2C1790812799%5D%2C%22projectId%22%3A%22base%22%7D",
+          "GTP_L1_cost_eth": "12.43817565968388284",
+          "independent_L1_state_audit": {
+            "period_open_block_exclusive": 25433938,
+            "period_last_included_block": 26093737,
+            "batcher": "0x5050F69a9786F081509234F1a7F4684b5E5b76C9",
+            "from_balance_wei": "549746396243191402832",
+            "incoming_standard_native_transactions": 203,
+            "incoming_standard_value_wei": "1346422901337587",
+            "incoming_internal_native_transfers": 17,
+            "incoming_internal_value_wei": "10245859128850392597",
+            "end_balance_wei": "548393824452243677000",
+            "batch_total_spend_eth": "11.599777342699456016",
+            "DisputeGameFactory": "0x43edB88C4B80fDD2AdFF2412A7BebF9dF42cB40e",
+            "allowed_methods": [
+              "0x82ecf2f6",
+              "0x1011f377"
+            ],
+            "matched_calls": 6624,
+            "state_proof_execution_gas_eth": "0.838398316402606543",
+            "total_eth": "12.438175659102062559",
+            "rpc": [
+              "https://mainnet.gateway.tenderly.co",
+              "https://eth-mainnet.public.blastapi.io"
+            ],
+            "state_updates_data": "https://eth.blockscout.com/api?module=account&action=txlist&address=0x43edb88c4b80fdd2adff2412a7bebf9df42cb40e&startblock=25433939&endblock=26093737&page=1&offset=10000&sort=asc",
+            "regular_inflow_url": "https://eth.blockscout.com/api/v2/addresses/0x5050F69a9786F081509234F1a7F4684b5E5b76C9/transactions?filter=to",
+            "internal_inflow_url": "https://eth.blockscout.com/api/v2/addresses/0x5050F69a9786F081509234F1a7F4684b5E5b76C9/internal-transactions?filter=to",
+            "tracked_contracts": "https://ethbeat.org/layer2s/projects/base.md",
+            "inbound_pages": "Use next_page_params until the last returned item predates the start of the window; limit by block and successful transaction; disjoint hashes checked."
+          }
+        },
+        "2026-10-28_2026-11-26": {
+          "rpc_states": [
+            {
+              "block": {
+                "number": "0x32b6f0e",
+                "timestamp": "0x6ae13aff",
+                "hash": "0xfc26cf1af39662c4e9d40d4335fa78567901387a53c283525ea9b3e543646034",
+                "parentHash": "0x5f024287539bad606cffbe467c727d682d570b4fab02432db61b7b7d6acf7622"
+              },
+              "seq:balance": "0x3207e9972fdea5f7c",
+              "seq:swept": "0x000000000000000000000000000000000000000000000b5c0919ee6e2fcfc569",
+              "base:balance": "0x14228ba01dc04991f",
+              "base:swept": "0x00000000000000000000000000000000000000000000033fd93e892678b78fe5",
+              "layer1:balance": "0x1084a17de4ca3c02",
+              "layer1:swept": "0x000000000000000000000000000000000000000000000208974ee4fc010626b6",
+              "operator:balance": "0x0",
+              "operator:swept": "0x0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            {
+              "block": {
+                "number": "0x3bd46f9",
+                "timestamp": "0x6b08c7ff",
+                "hash": "0xb7fb2c32582a8c963ab413b8bfdc03146a7f57b96b4ec21222b023cbff3c9be0"
+              },
+              "seq:balance": "0x454d9cb710b5f5d39",
+              "seq:swept": "0x000000000000000000000000000000000000000000000b9f5d28c755cadeade6",
+              "base:balance": "0x2cd8d66156b3fccb4",
+              "base:swept": "0x00000000000000000000000000000000000000000000034d3ac03b39744c9f02",
+              "layer1:balance": "0x25c97fb95bf73f67",
+              "layer1:swept": "0x000000000000000000000000000000000000000000000208c56654f9cca4a183",
+              "operator:balance": "0x0",
+              "operator:swept": "0x0000000000000000000000000000000000000000000000000000000000000000"
+            }
+          ],
+          "decoded_difference_eth": {
+            "seq": "1264.208278130430043706",
+            "base": "275.324851989158838962",
+            "layer1": "4.853840506239286834",
+            "operator": "0",
+            "all": "1544.386970625828169502"
+          },
+          "other_archive_node": null,
+          "GTP_eth": "1544.339845441905601",
+          "GTP_url": "https://api.growthepie.com/v1/economics.json",
+          "ETHBEAT_eth": "6.616712860280996",
+          "ETHBEAT_url": "https://ethbeat.org/api/trpc/costs.projectChart?input=%7B%22range%22%3A%5B1793145600%2C1795737599%5D%2C%22projectId%22%3A%22base%22%7D",
+          "GTP_L1_cost_eth": "6.61670267243574466",
+          "independent_L1_state_audit": {
+            "period_open_block_exclusive": 26287495,
+            "period_last_included_block": 26502817,
+            "batcher": "0x5050F69a9786F081509234F1a7F4684b5E5b76C9",
+            "from_balance_wei": "549457446232563270400",
+            "incoming_standard_native_transactions": 1,
+            "incoming_standard_value_wei": "9075699116461",
+            "incoming_internal_native_transfers": 2,
+            "incoming_internal_value_wei": "4427680837462183539",
+            "end_balance_wei": "547868254100107927992",
+            "batch_total_spend_eth": "6.016882045616642408",
+            "DisputeGameFactory": "0x43edB88C4B80fDD2AdFF2412A7BebF9dF42cB40e",
+            "allowed_methods": [
+              "0x82ecf2f6",
+              "0x1011f377"
+            ],
+            "matched_calls": 2161,
+            "state_proof_execution_gas_eth": "0.599830808578439795",
+            "total_eth": "6.616712854195082203",
+            "rpc": [
+              "https://mainnet.gateway.tenderly.co",
+              "https://eth-mainnet.public.blastapi.io"
+            ],
+            "state_updates_data": "https://eth.blockscout.com/api?module=account&action=txlist&address=0x43edb88c4b80fdd2adff2412a7bebf9df42cb40e&startblock=26287496&endblock=26502817&page=1&offset=6000&sort=asc",
+            "regular_inflow_url": "https://eth.blockscout.com/api/v2/addresses/0x5050F69a9786F081509234F1a7F4684b5E5b76C9/transactions?filter=to",
+            "internal_inflow_url": "https://eth.blockscout.com/api/v2/addresses/0x5050F69a9786F081509234F1a7F4684b5E5b76C9/internal-transactions?filter=to",
+            "tracked_contracts": "https://ethbeat.org/layer2s/projects/base.md",
+            "inbound_pages": "Use next_page_params until the last returned item predates the start of the window; limit by block and successful transaction; disjoint hashes checked."
+          }
+        }
+      },
+      "L1_trace_scope": "The calculation takes the designated batch submission EOA’s change in ETH balance adjusted for all successful ordinary and internal ETH inflows, then adds mined gas paid to the Base DisputeGameFactory for create/createWithInitData (includes failed mined calls). It yields an upper bound because any outgoing principal or spending on unrelated transactions by the batcher is included. Strictest results are the 30-day two-platform agreement and the independently verified Base fee-vault denominator. The two platforms independently select transactions but both use Dune Ethereum data upstream.",
+      "L1_independent_sources": [
+        "https://ethbeat.org/layer2s/projects/base.md",
+        "https://mainnet.gateway.tenderly.co",
+        "https://eth-mainnet.public.blastapi.io",
+        "https://eth.blockscout.com/address/0x5050F69a9786F081509234F1a7F4684b5E5b76C9",
+        "https://eth.blockscout.com/address/0x43edB88C4B80fDD2AdFF2412A7BebF9dF42cB40e"
+      ],
+      "main_source_difference_days": {
+        "2026-07-02": {
+          "growthepie_eth": "0.1379281830354078",
+          "ethbeat_eth": "0.010049528263380125114",
+          "direct_ledger_upper_eth": "0.137928183028329888"
+        },
+        "2026-07-03": {
+          "growthepie_eth": "0.0792267596847249",
+          "ethbeat_eth": "0.05890518803425948111",
+          "direct_ledger_upper_eth": "0.079226759681579202"
+        }
+      },
+      "source_provenance": [
+        "https://github.com/growthepie/gtp-backend/blob/main/backend/airflow/dags/backfill/backfill_economics.py",
+        "https://github.com/l2beat/l2beat/blob/main/packages/backend/src/modules/tracked-txs/TrackedTxsClient.ts"
+      ],
+      "outgoing_address_sample": {
+        "scope": "only one subrange checked transaction-by-transaction (all outgoing transactions in this subrange)",
+        "start_ethereum_block": 26312496,
+        "end_ethereum_block": 26337495,
+        "transactions": 9253,
+        "nonzero_or_off_inbox_outgoing": 0
+      }
+    }
+  },
+  "stablecoins": {
+    "data_retrieved_approx_utc": "2026-11-27T14:18Z",
+    "stablecoins": {
+      "eth": {
+        "DefiLlama_all_pegs_USD": "130350918152.36",
+        "RWAxyz_all_USD": "133033860569.24132",
+        "raw_pct_difference_relative_to_llama": "2.058245891099421762661403700",
+        "llama_30d_growth_pct": "-9.171517199533430106448997440",
+        "rwa_30d_growth_pct": "-8.6090192375489400"
+      },
+      "tron": {
+        "DefiLlama_all_pegs_USD": "93428592779.39",
+        "RWAxyz_all_USD": "90935205374.39555",
+        "raw_pct_difference_relative_to_llama": "-2.668762667636456134015403480",
+        "llama_30d_growth_pct": "-1.166113102450775558401183700",
+        "rwa_30d_growth_pct": "-0.983674040524165100"
+      },
+      "sol": {
+        "DefiLlama_all_pegs_USD": "12691811424.76",
+        "RWAxyz_all_USD": "12634594849.704872",
+        "raw_pct_difference_relative_to_llama": "-0.4508148848123147695093457100",
+        "llama_30d_growth_pct": "-14.85672987839311728136336062",
+        "rwa_30d_growth_pct": "-13.41921158525672400"
+      },
+      "g": {
+        "DefiLlama_all_pegs_USD": "283667434196.78",
+        "RWAxyz_all_USD": "272783191382.1101",
+        "raw_pct_difference_relative_to_llama": "-3.836972984047052987405036110",
+        "llama_30d_growth_pct": "-5.817379977085087110293904710",
+        "rwa_30d_growth_pct": "-5.45344186253281200"
+      }
+    },
+    "tx_7d": {
+      "Base": {
+        "ETHBEAT": "72894076",
+        "growthepie": "72885940.0",
+        "pct_difference": "0.0111614008249449516309116800"
+      },
+      "Ethereum": {
+        "ETHBEAT": "13545969",
+        "growthepie": "13545969.0",
+        "pct_difference": "0.0"
+      }
+    }
+  },
+  "treasury": {
+    "2026-11-25": "4.65",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+  },
+  "calculation": {
+    "price": "1723.14",
+    "supply": "122256647.46018286",
+    "cap": "210665319504.5394933804",
+    "reference_dt_utc": "2026-11-27T14:15:56.000Z",
+    "prior_price": "2347.5",
+    "prior_return_pct": "-26.596805111821086261980830670926517571884984025559",
+    "market_dev_vs_gecko_pct": "-0.02059050164104448919532995672608922799166182361600",
+    "fee_ref": "172000906.03818172608419548653944255255",
+    "ttm_fee_mult_low": "1224.7919174203351224168562584834365719364824292485",
+    "ttm_fee_mult_high": "1238.8853018100294305773871280844501132434659007107",
+    "ttm_gross_fee_yield_low_pct": "0.080717722499329475220212170251398408369063609073849",
+    "ttm_gross_fee_yield_high_pct": "0.081646521811329931612803180030149910476199975615700",
+    "ttm_burn_value_pct": "0.022468957788076521646241394902595245997759999495373",
+    "eth_btc_cap_pct": "17.047385883755972972935567053388333437905924978580",
+    "eth_sol_cap_mult": "4.8631246377980978458270742123650249397394640229646",
+    "25fee_mult": "400.39104877236487939514597061055662069431065037939",
+    "treasury_5y_pct": "4.65",
+    "q3_yoy_replay_fee_eth": "-52.183118448770519157369937924875856183903844010911",
+    "q3_qoq_replay_fee_eth": "-36.798289743746947100101689831199944931560777138799",
+    "q3_yoy_cm_txs": "35.281466910869375457416007322361903286054266866920",
+    "q3_qoq_cm_txs": "-2.2236707395760355358617020714550880998805771144170",
+    "q3_yoy_burn_eth": "-71.873482993199222691421405299435069155779856632922",
+    "q3_qoq_burn_eth": "-47.425487126839112503581389850561928757370906963802",
+    "q3_yoy_blob_count": "12.961588074509429814555967100378685757184867501460",
+    "q3_qoq_blob_count": "46.100740972540429384087530873855851224336980453080",
+    "month_change_cm_txs": "7.3120926089927752044590438974612978600796940011900",
+    "month_change_replay_fee_eth": "68.665375306821857633683675530054900212157731487070",
+    "month_change_burn_eth": "76.399961644596098346940274721948281996969946413660",
+    "aEthWETH_totalSupply_change": "4.6162800625855759245181080048180924475653253602500",
+    "aEthWETH_scaledTotalSupply_change": "4.3897263449779351598149175251756054029348835422200",
+    "aEthwstETH_totalSupply_change": "23.439799521467418091822671546890736678191044556210",
+    "aEthwstETH_scaledTotalSupply_change": "23.439747927622945846113836495377233732125077835830",
+    "ETHA_q3_change": "36.366425569551126043237211069295881661581565419730",
+    "ETHA_nov_change": "-30.868525384437291757182379287520162842584685299142",
+    "ETHB_q3_change": "53.002076853999590870163686606545383940613764098510",
+    "ETHB_nov_change": "-18.320424443215706891706927964757389798859691264582",
+    "farside_window_usd_m": {
+      "etha_usd_m": "-2504.3",
+      "total_usd_m": "-2894.6"
+    },
+    "burn_ttm_vs_q3": "2.0361150436077975585568378037387944861768376592202",
+    "ttm_burn_fraction": "27.638147992229181513993553270746451449467892455011",
+    "last_30_vs_quarter_daily": "87.158075985062113667850612020202929587548898428950",
+    "stake_pct": "36.287974890643936404803225134134493607133992176444",
+    "stake_illustrative_usd_return": "-28.3162200",
+    "nov_stable_eth_range_bn": [
+      "130350918152.36",
+      "133033860569.24132"
+    ],
+    "reverse_dcf": {
+      "replay_fee_usd": {
+        "growth_pct": "83.852534527750999949840700613910929039444266569890",
+        "year10_fees": "75897408528.257994049844198868547144557109774989569",
+        "terminal_share_pct": "76.438380344192901859390736474759749780113919794092"
+      },
+      "dl_fee_usd": {
+        "growth_pct": "84.071115094691046451418451200566147557788806893490",
+        "year10_fees": "75930870438.861158298583745968733548644524358416084",
+        "terminal_share_pct": "76.472080760311533156290328034638001819794043251423"
+      }
+    },
+    "scenario": {
+      "A": {
+        "terminal_cap": "150000000000",
+        "net_supply_rate_pct": "1.00",
+        "supply": "128492965.172184825443761286",
+        "price": "1167.3790841311431810463801710704350443582229490478",
+        "return_pct": "-32.252801041636594760357244851234662049617387499112",
+        "cagr_pct": "-7.4922178978252698402087412384071353070109481228550",
+        "entry_at_15": "580.39372190382926754345076814976954179513326697365",
+        "entry_at_12": "662.40224314019288416180620647447615472607970885892"
+      },
+      "B": {
+        "terminal_cap": "450000000000",
+        "net_supply_rate_pct": "0.500",
+        "supply": "125343781.01179587777995950893750",
+        "price": "3590.1262620891523082247972074118024780405293292318",
+        "return_pct": "108.34791497435799228297162200470086458677352561207",
+        "cagr_pct": "15.813138689640358056531321800558070178240250933250",
+        "entry_at_15": "1784.9272542941368081718688801572209451438019778532",
+        "entry_at_12": "2037.1340565300159769975740918864072851094493871822"
+      },
+      "C": {
+        "terminal_cap": "900000000000",
+        "net_supply_rate_pct": "-0.200",
+        "supply": "121038961.48072426148386710294848",
+        "price": "7435.6222904583257761642631222930922282758615883321",
+        "return_pct": "331.51585422300717156843106899573408012557665589169",
+        "cagr_pct": "33.967468646625767956578746015903977936762150054970",
+        "entry_at_15": "3696.8184152812618102741948325839525846404949336390",
+        "entry_at_12": "4219.1717765858979690529645881856494173603063469390"
+      }
+    },
+    "terminal_sensitivity": {
+      "2500": {
+        "terminal_cap": "250000000000",
+        "net_supply_rate_pct": "0.500",
+        "supply": "125343781.01179587777995950893750",
+        "price": "1994.5145900495290601248873374510013766891829606843",
+        "return_pct": "15.748841652421106823873123335944924770429736451150",
+        "cagr_pct": "2.9682497555864917403067724462755099299388336101100",
+        "entry_at_15": "991.62625238563156009548271119845608063544554325178",
+        "entry_at_12": "1131.7411425166755427764300510480040472830274373234"
+      },
+      "3500": {
+        "terminal_cap": "350000000000",
+        "net_supply_rate_pct": "0.500",
+        "supply": "125343781.01179587777995950893750",
+        "price": "2792.3204260693406841748422724314019273648561449581",
+        "return_pct": "62.048378313389549553422372670322894678601631031610",
+        "cagr_pct": "10.135908308825598115279512608227385162042446561580",
+        "entry_at_15": "1388.2767533398841841336757956778385128896237605525",
+        "entry_at_12": "1584.4375995233457598870020714672056661962384122528"
+      },
+      "4500": {
+        "terminal_cap": "450000000000",
+        "net_supply_rate_pct": "0.500",
+        "supply": "125343781.01179587777995950893750",
+        "price": "3590.1262620891523082247972074118024780405293292318",
+        "return_pct": "108.34791497435799228297162200470086458677352561207",
+        "cagr_pct": "15.813138689640358056531321800558070178240250933250",
+        "entry_at_15": "1784.9272542941368081718688801572209451438019778532",
+        "entry_at_12": "2037.1340565300159769975740918864072851094493871822"
+      },
+      "6000": {
+        "terminal_cap": "600000000000",
+        "net_supply_rate_pct": "0.500",
+        "supply": "125343781.01179587777995950893750",
+        "price": "4786.8350161188697442997296098824033040540391056424",
+        "return_pct": "177.79721996581065637729549600626781944903136748276",
+        "cagr_pct": "22.672037606759667229824421225328642116841855510930",
+        "entry_at_15": "2379.9030057255157442291585068762945935250693038043",
+        "entry_at_12": "2716.1787420400213026634321225152097134792658495762"
+      }
+    },
+    "terminal_caps_required": {
+      "0": "215984882812.6659488377594282305637500",
+      "12": "380639161921.82845855406203446452131685990400000",
+      "15": "434422746436.60087223133469736743480573945312500"
+    },
+    "rate_inputs": {
+      "ordinary_ETH": true,
+      "years": 5,
+      "fee_reverse_discount": "0.15",
+      "fee_reverse_perpetual_growth": "0.03",
+      "fee_growth_years": 10,
+      "prior_case_B_USD": "3593.655556497040596556805099988873332071",
+      "prior_case_B_cagr_pct": "8.889541603187926142540408271003073022900"
+    },
+    "price_alt_2500_cagr": "2.9682497555864917403067724462755099299388336101100"
+  },
+  "daily_source_sha256": {
+    "CoinMetrics": "bab1410054e8711b7976ab748c101572bdb0c7a9c77882c60d0bceffdd33bad9",
+    "Eita": "41d9bcd302ab82a4e2462db355be352c154974fde65d04f0d0f254603e8feb72",
+    "DefiLlama": "b04629a42a8245e55ca0ec5c23c4bdbece25d1526c278144964474f937ee2659",
+    "Blobscan": "475f894245024bc001467bb67ce24c0ecafe5174d574e295bb618605a9786138"
+  },
+  "annual_cap_sources": {
+    "2023": {
+      "CMC": "https://coinmarketcap.com/historical/20231231/",
+      "CoinMetrics": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=eth&metrics=FeeTotNtv,IssTotNtv,PriceUSD,SplyCur,TxCnt&frequency=1d&start_time=2020-12-31&end_time=2026-11-26&page_size=10000"
+    },
+    "2025": {
+      "CMC": "https://coinmarketcap.com/historical/20251231/",
+      "CoinMetrics": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=eth&metrics=FeeTotNtv,IssTotNtv,PriceUSD,SplyCur,TxCnt&frequency=1d&start_time=2020-12-31&end_time=2026-11-26&page_size=10000"
+    }
+  },
+  "stablecoin_sources": {
+    "Ethereum": [
+      "https://stablecoins.llama.fi/stablecoincharts/Ethereum",
+      "https://app.rwa.xyz/networks/ethereum"
+    ],
+    "Solana": [
+      "https://stablecoins.llama.fi/stablecoincharts/Solana",
+      "https://app.rwa.xyz/networks/solana"
+    ],
+    "Tron": [
+      "https://stablecoins.llama.fi/stablecoincharts/Tron",
+      "https://app.rwa.xyz/networks/tron"
+    ]
+  },
+  "method": {
+    "period": "UTC 日窗，含首尾日。日序列验证无重日、齐备和指针已读完。",
+    "units": "ETH 金额无美元换算；美元费用是每天原币额乘同时点 Coin Metrics PriceUSD 后加总；1 亿 = 100,000,000，1 万 = 10,000。",
+    "historical_net_supply": "CM 期末减上一个期末；ultrasound 取起始日 00:00 至期末后次日 00:00。毛发行另由 CM 报告，非从净增倒推。",
+    "cagr": "[期末市值 / (当前供应 × (1+供应增速)^5) / 买入价]^(1/5) − 1",
+    "reverse_fee_pv": "F0 × sum[((1+a)/(1+r))^t, t=1..10] + F0 × ((1+a)/(1+r))^10 × (1+g)/(r−g)；令现值 = 当前市值，求 a。F0 为源别滚动年总费，r=15%，g=3%。",
+    "sharing_upstream": "ETHBEAT/growthepie 的 L1 成本追踪使用部分共同底层记录；另有 Ethereum 归档节点支出复核。Aave 两节点核对同一条公共链。ETF 发行人日持仓及 SEC 申报是同一披露主体。"
+  },
+  "audit": {
+    "requested_sample_fraction": 0.15,
+    "seed": 20261127,
+    "sample": [
+      {
+        "id": 3,
+        "label": "2025 年第四季度 · 优先费（ETH）",
+        "reported_value": 13725.89,
+        "unit": "",
+        "line_number": 27,
+        "raw_text": "| 2025 年第四季度 | 7,759.87 | 20.09 | 13,725.89 | 245,262 | 23.64 |",
+        "fetched_value": 13725.885784751315,
+        "fetched_source": "Eita",
+        "fetched_value2": 13725.854344495048,
+        "fetched_source2": "CM 总费减 Blockchair 执行销毁及 Blobscan 数据费",
+        "classification": "外部双源"
+      },
+      {
+        "id": 10,
+        "label": "2026 年第一季度 · 供应净增（万 ETH，Coin Metrics）",
+        "reported_value": 24.15,
+        "unit": "",
+        "line_number": 28,
+        "raw_text": "| 2026 年第一季度 | 3,540.58 | 4.59 | 13,879.90 | 245,724 | 24.15 |",
+        "fetched_value": 24.14748234132644,
+        "fetched_source": "Coin Metrics 期初期末（万 ETH）",
+        "fetched_value2": 24.254480936684,
+        "fetched_source2": "ultrasound 同一日窗（万 ETH）",
+        "classification": "外部双源"
+      },
+      {
+        "id": 11,
+        "label": "2026 年第二季度 · 执行基础费销毁（ETH）",
+        "reported_value": 7965.29,
+        "unit": "",
+        "line_number": 29,
+        "raw_text": "| 2026 年第二季度 | 7,965.29 | 6.74 | 16,862.72 | 256,625 | 24.81 |",
+        "fetched_value": 7965.287968911454,
+        "fetched_source": "Eita",
+        "fetched_value2": 7965.322849,
+        "fetched_source2": "Blockchair 当季区块",
+        "classification": "外部双源"
+      },
+      {
+        "id": 17,
+        "label": "2026 年第三季度 · blob 费销毁（ETH）",
+        "reported_value": 5.77,
+        "unit": "",
+        "line_number": 30,
+        "raw_text": "| 2026 年第三季度 | 4,185.49 | 5.77 | 11,504.73 | 268,421 | 26.36 |",
+        "fetched_value": 5.768495269775802,
+        "fetched_source": "Eita 独立重放",
+        "fetched_value2": 5.768495269775802,
+        "fetched_source2": "Blobscan",
+        "classification": "外部双源"
+      },
+      {
+        "id": 20,
+        "label": "2026 年第三季度 · 供应净增（万 ETH，Coin Metrics）",
+        "reported_value": 26.36,
+        "unit": "",
+        "line_number": 30,
+        "raw_text": "| 2026 年第三季度 | 4,185.49 | 5.77 | 11,504.73 | 268,421 | 26.36 |",
+        "fetched_value": 26.362788284012026,
+        "fetched_source": "Coin Metrics 期初期末（万 ETH）",
+        "fetched_value2": 26.6423583771,
+        "fetched_source2": "ultrasound 同一日窗（万 ETH）",
+        "classification": "外部双源"
+      },
+      {
+        "id": 19,
+        "label": "2026 年第三季度 · 协议毛发行（ETH）",
+        "reported_value": 268421.0,
+        "unit": "",
+        "line_number": 30,
+        "raw_text": "| 2026 年第三季度 | 4,185.49 | 5.77 | 11,504.73 | 268,421 | 26.36 |",
+        "fetched_value": 268420.540839542,
+        "fetched_source": "Coin Metrics IssTotNtv 逐日加总",
+        "fetched_value2": null,
+        "fetched_source2": "",
+        "classification": "单源毛发行"
+      },
+      {
+        "id": 35,
+        "label": "BlackRock ETHA 持有 ETH，枚 · 相对 9 月底",
+        "reported_value": -30.87,
+        "unit": "%",
+        "line_number": 123,
+        "raw_text": "| BlackRock ETHA 持有 ETH，枚 | 2,695,456 | 3,675,697 | 2,541,064 | −30.87% |",
+        "fetched_value": -30.86852538443729,
+        "fetched_source": "发行人日持仓/发行人 SEC 季报减一",
+        "fetched_value2": null,
+        "fetched_source2": "",
+        "classification": "同一发行人两时点，派生"
+      },
+      {
+        "id": 38,
+        "label": "BlackRock ETHB 持有 ETH，含已质押部分，枚 · 11 月最近可核余额",
+        "reported_value": 360439.0,
+        "unit": "",
+        "line_number": 124,
+        "raw_text": "| BlackRock ETHB 持有 ETH，含已质押部分，枚 | 288,417 | 441,284 | 360,439 | −18.32% |",
+        "fetched_value": 360438.8982,
+        "fetched_source": "iShares 日持仓，现金/现货/质押逐项合计（ETH）",
+        "fetched_value2": null,
+        "fetched_source2": "",
+        "classification": "单一发行人披露"
+      },
+      {
+        "id": 53,
+        "label": "2,500 · 满足回报门槛的买入价（美元/ETH）",
+        "reported_value": 992.0,
+        "unit": "",
+        "line_number": 160,
+        "raw_text": "| 2,500 | +2.97% | 992–1,132 |",
+        "fetched_value": 991.6262523856316,
+        "fetched_source": "Decimal 照既定终值、供应量、15%门槛折现",
+        "fetched_value2": 991.6262523856324,
+        "fetched_source2": "financial_rigor.calc 同假设重新计算",
+        "classification": "模型算术，同一假设非外部事实"
+      }
+    ],
+    "tool_verdict": {
+      "verdict": "PASS",
+      "pass_count": 8,
+      "warn_count": 1,
+      "fail_count": 0,
+      "total": 9,
+      "fail_items": [],
+      "warn_items": [
+        {
+          "id": 20,
+          "label": "2026 年第三季度 · 供应净增（万 ETH，Coin Metrics）",
+          "reported": 26.36,
+          "unit": "",
+          "diff1_pct": 0.01,
+          "diff2_pct": 1.07
+        }
+      ]
+    },
+    "author_interpretation": "8 项在各自口径内通过，1 项带源间警告；其中有单源与模型算术，不能视为全部通过独立双源出版标准。按随机样本原样保留警告。"
+  }
+}
