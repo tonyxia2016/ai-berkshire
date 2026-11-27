@@ -1,0 +1,1067 @@
+{
+  "report": "比特币研究报告-20261127.md",
+  "market_cutoff": "2026-11-27T22:45:00+08:00",
+  "currency": "USD",
+  "unit_note": "用原币枚数计算补贴和手续费。中英文 trillion 均指 10^12。行情取截点前最后一个已完整成交分钟。精确十进制结果用字符串存储。",
+  "snapshot": {
+    "coinbase_minute_close_usd": "60154.09",
+    "bitstamp_minute_close_usd": "60154.79",
+    "coingecko_5min_timestamp_ms": 1795790700000,
+    "coingecko_usd": "60107.16200883046",
+    "coingecko_market_cap_usd": "1209231377256.5005",
+    "blockchair": {
+      "height": 977815,
+      "hash": "00000000000000000000f879ecdb575cdc60c7aefe55300a2eff5862a3c17235",
+      "block_time_utc": "2026-11-27T14:22:56.000Z",
+      "circulation_satoshi": 2011814604155096,
+      "response_cache_utc": "2026-11-27 14:49:39"
+    },
+    "issued_supply_crosswalk": {
+      "Blockchair": "20118146.04155096",
+      "CoinMetrics_2026_11_26_last": "20117794.84815327",
+      "CoinMetrics_rolled_85_blocks_estimate": "20118060.47315327",
+      "max_by_schedule": "20118175.000"
+    },
+    "rolling_estimate_explanation": "Coin Metrics 2026-11-26 UTC 日终 SplyCur 加此后 85 块实际领取补贴（977731 至 977815，共 265.625 BTC）。未逐项滚动不可花费输出。理论发行量包含按规则可领取的全额补贴，有别于上述账本口径及真实可售量。",
+    "block_batch_source_urls": [
+      "https://mempool.space/api/v1/blocks/977740",
+      "https://mempool.space/api/v1/blocks/977755",
+      "https://mempool.space/api/v1/blocks/977770",
+      "https://mempool.space/api/v1/blocks/977785",
+      "https://mempool.space/api/v1/blocks/977800",
+      "https://mempool.space/api/v1/blocks/977815"
+    ],
+    "sources": {
+      "cb_1445": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-11-27T14:44:00Z&end=2026-11-27T14:45:00Z&granularity=60",
+      "bs_1445": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=1&start=1795790640&end=1795790699",
+      "cg_1445": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart/range?vs_currency=usd&from=1795790100&to=1795790710",
+      "memp_1445": "https://mempool.space/api/v1/mining/blocks/timestamp/1795790700",
+      "bc_supplytime": "https://blockchain.info/blocks/1795790700000?format=json",
+      "cm_iss": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=SplyCur,BlkCnt,IssTotNtv&start_time=2026-11-25&end_time=2026-11-27",
+      "blockstream_977815": "https://blockstream.info/api/block/00000000000000000000f879ecdb575cdc60c7aefe55300a2eff5862a3c17235",
+      "blockchair": "https://api.blockchair.com/bitcoin/stats"
+    }
+  },
+  "historical_price": {
+    "window": "2021-01-01 to 2026-11-26 UTC complete days, plus a starting observation for 2020-12-31. Maximum drawdown scans every close after the initial observation.",
+    "series": {
+      "Coinbase": {
+        "period_closes": {
+          "2020-12-31": "28990.08",
+          "2021-12-31": "46211.24",
+          "2022-12-31": "16530.35",
+          "2023-12-31": "42288.06",
+          "2024-12-31": "93354.22",
+          "2025-12-31": "87497.94",
+          "2026-11-26": "60495.57"
+        },
+        "max_drawdown_close_to_close": {
+          "peak_date": "2021-11-08",
+          "peak": "67554.84",
+          "trough_date": "2022-11-21",
+          "trough": "15760.14",
+          "change_pct": "-76.67059828725817424776670332"
+        },
+        "highest_daily_close_through_2026_11_26": {
+          "date": "2025-10-06",
+          "price": "124720.09"
+        },
+        "historical_candle_requests": [
+          "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2020-12-31T00%3A00%3A00Z&end=2021-09-27T00%3A00%3A00Z",
+          "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2021-09-27T00%3A00%3A00Z&end=2022-06-24T00%3A00%3A00Z",
+          "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2022-06-24T00%3A00%3A00Z&end=2023-03-21T00%3A00%3A00Z",
+          "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2023-03-21T00%3A00%3A00Z&end=2023-12-16T00%3A00%3A00Z",
+          "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2023-12-16T00%3A00%3A00Z&end=2024-09-11T00%3A00%3A00Z",
+          "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2024-09-11T00%3A00%3A00Z&end=2025-06-08T00%3A00%3A00Z",
+          "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2025-06-08T00%3A00%3A00Z&end=2026-03-05T00%3A00%3A00Z",
+          "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-03-05T00%3A00%3A00Z&end=2026-11-27T00%3A00%3A00Z"
+        ]
+      },
+      "Bitstamp": {
+        "period_closes": {
+          "2020-12-31": "28992.79",
+          "2021-12-31": "46214.37",
+          "2022-12-31": "16528.00",
+          "2023-12-31": "42258.00",
+          "2024-12-31": "93381.00",
+          "2025-12-31": "87496.00",
+          "2026-11-26": "60492.37"
+        },
+        "max_drawdown_close_to_close": {
+          "peak_date": "2021-11-08",
+          "peak": "67559.00",
+          "trough_date": "2022-11-21",
+          "trough": "15766.00",
+          "change_pct": "-76.66336091416391598454684054"
+        },
+        "highest_daily_close_through_2026_11_26": {
+          "date": "2025-10-06",
+          "price": "124728.00"
+        },
+        "historical_candle_requests": [
+          "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&limit=650&start=1609372800&end=1665532799&exclude_current_candle=true",
+          "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&limit=650&start=1665532800&end=1721692799&exclude_current_candle=true",
+          "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&limit=650&start=1721692800&end=1777852799&exclude_current_candle=true",
+          "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&limit=207&start=1777852800&end=1795737599&exclude_current_candle=true"
+        ]
+      }
+    }
+  },
+  "onchain": {
+    "periods": {
+      "2021": {
+        "start": "2021-01-01",
+        "end": "2021-12-31",
+        "Coin Metrics": {
+          "subsidy": "329287.50",
+          "fees": "21460.55191635",
+          "fee_share_pct": "6.118509225952346263496607431",
+          "transactions": "97741463",
+          "subsidy_plus_fees": "350748.05191635"
+        },
+        "Black Almanak": {
+          "subsidy": "329287.50",
+          "fees": "21461.93414253",
+          "fee_share_pct": "6.118879192206696900143193077",
+          "subsidy_plus_fees": "350749.43414253"
+        }
+      },
+      "2022": {
+        "start": "2022-01-01",
+        "end": "2022-12-31",
+        "Coin Metrics": {
+          "subsidy": "332425.00",
+          "fees": "5374.68768725",
+          "fee_share_pct": "1.591087228069353724739646229",
+          "transactions": "93055717",
+          "subsidy_plus_fees": "337799.68768725"
+        },
+        "Black Almanak": {
+          "subsidy": "332425.00",
+          "fees": "5374.72602344",
+          "fee_share_pct": "1.591098396292673883314220699",
+          "subsidy_plus_fees": "337799.72602344"
+        }
+      },
+      "2023": {
+        "start": "2023-01-01",
+        "end": "2023-12-31",
+        "Coin Metrics": {
+          "subsidy": "337493.75",
+          "fees": "23444.98333093",
+          "fee_share_pct": "6.495557601858776189633477756",
+          "transactions": "153371604",
+          "subsidy_plus_fees": "360938.73333093"
+        },
+        "Black Almanak": {
+          "subsidy": "337493.75",
+          "fees": "23431.56748471",
+          "fee_share_pct": "6.492081976405725357349705845",
+          "subsidy_plus_fees": "360925.31748471"
+        }
+      },
+      "2024": {
+        "start": "2024-01-01",
+        "end": "2024-12-31",
+        "Coin Metrics": {
+          "subsidy": "217756.250",
+          "fees": "15178.43422162",
+          "fee_share_pct": "6.516176099897107005072731657",
+          "transactions": "192187675",
+          "subsidy_plus_fees": "232934.68422162"
+        },
+        "Black Almanak": {
+          "subsidy": "217771.875",
+          "fees": "15191.99785706",
+          "fee_share_pct": "6.521181877149414224924640008",
+          "subsidy_plus_fees": "232963.87285706"
+        }
+      },
+      "2025": {
+        "start": "2025-01-01",
+        "end": "2025-12-31",
+        "Coin Metrics": {
+          "subsidy": "165881.250",
+          "fees": "1719.97337232",
+          "fee_share_pct": "1.026229604839543405516445422",
+          "transactions": "153685518",
+          "subsidy_plus_fees": "167601.22337232"
+        },
+        "Black Almanak": {
+          "subsidy": "165881.250",
+          "fees": "1720.12302248",
+          "fee_share_pct": "1.026317977866018865236694069",
+          "subsidy_plus_fees": "167601.37302248"
+        }
+      },
+      "25Q4": {
+        "start": "2025-10-01",
+        "end": "2025-12-31",
+        "Coin Metrics": {
+          "subsidy": "41225.000",
+          "fees": "273.80081150",
+          "fee_share_pct": "0.6597800566423242126219047649",
+          "transactions": "41588213",
+          "subsidy_plus_fees": "41498.80081150"
+        },
+        "Black Almanak": {
+          "subsidy": "41225.000",
+          "fees": "273.76488078",
+          "fee_share_pct": "0.6596940452721598842121422504",
+          "subsidy_plus_fees": "41498.76488078"
+        }
+      },
+      "26Q1": {
+        "start": "2026-01-01",
+        "end": "2026-03-31",
+        "Coin Metrics": {
+          "subsidy": "39965.625",
+          "fees": "238.23557479",
+          "fee_share_pct": "0.5925689010557026455219144724",
+          "transactions": "39954282",
+          "subsidy_plus_fees": "40203.86057479"
+        },
+        "Black Almanak": {
+          "subsidy": "39965.625",
+          "fees": "238.23551457",
+          "fee_share_pct": "0.5925687521566809058318456558",
+          "subsidy_plus_fees": "40203.86051457"
+        }
+      },
+      "26Q2": {
+        "start": "2026-04-01",
+        "end": "2026-06-30",
+        "Coin Metrics": {
+          "subsidy": "40659.375",
+          "fees": "261.62112756",
+          "fee_share_pct": "0.6393322556089978228906314429",
+          "transactions": "56359869",
+          "subsidy_plus_fees": "40920.99612756"
+        },
+        "Black Almanak": {
+          "subsidy": "40659.375",
+          "fees": "261.63174203",
+          "fee_share_pct": "0.6393580286999093317453211821",
+          "subsidy_plus_fees": "40921.00674203"
+        }
+      },
+      "26Q3": {
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "Coin Metrics": {
+          "subsidy": "41340.625",
+          "fees": "280.19019568",
+          "fee_share_pct": "0.6731972796849066101001980508",
+          "transactions": "62052698",
+          "subsidy_plus_fees": "41620.81519568"
+        },
+        "Black Almanak": {
+          "subsidy": "41340.625",
+          "fees": "280.08808564",
+          "fee_share_pct": "0.6729535965990840663218441395",
+          "subsidy_plus_fees": "41620.71308564"
+        }
+      },
+      "26ytd": {
+        "start": "2026-01-01",
+        "end": "2026-11-26",
+        "Coin Metrics": {
+          "subsidy": "148093.750",
+          "fees": "939.82925068",
+          "fee_share_pct": "0.6306157682082991459632300053",
+          "transactions": "195419843",
+          "subsidy_plus_fees": "149033.57925068"
+        },
+        "Black Almanak": {
+          "subsidy": "148093.750",
+          "fees": "939.81017360",
+          "fee_share_pct": "0.6306030484041803121191917969",
+          "subsidy_plus_fees": "149033.56017360"
+        }
+      }
+    },
+    "quarter_on_quarter_year_ago": {
+      "2025": {
+        "cm_transactions": 42282332,
+        "bc_transactions": 42283956,
+        "cm_fees_btc": "378.04316718",
+        "black_fees_btc": "378.13897267"
+      },
+      "2026": {
+        "cm_transactions": 62052698,
+        "bc_transactions": 62077952,
+        "cm_fees_btc": "280.19019568",
+        "black_fees_btc": "280.08808564"
+      }
+    },
+    "MVRV": {
+      "2022-12-31": {
+        "Coin Metrics": "0.835246001939",
+        "BGeometrics": "0.8365"
+      },
+      "2025-12-31": {
+        "Coin Metrics": "1.559936864000081502",
+        "BGeometrics": "1.5618"
+      },
+      "2026-11-26": {
+        "Coin Metrics": "1.139199527747137934",
+        "BGeometrics": "1.142"
+      }
+    },
+    "fee_share_formula": "100 × fee total / (fee total + issuance), summed in BTC over all dates in each period. Cross-source daily dating/methodologies can differ. The 2025Q4 secondary fees/subsidy series is Black Almanak’s own chain index.",
+    "sources": {
+      "cm_network": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=FeeTotNtv,IssTotNtv,TxCnt,BlkCnt&start_time=2021-01-01&end_time=2026-11-26&page_size=10000",
+      "black_fee_json": "https://blackalmanak.com/data/charts/bitcoin-fees-total.json",
+      "black_subsidy_json": "https://blackalmanak.com/data/charts/bitcoin-miner-revenue-block-rewards.json",
+      "blockchain_tx": "https://api.blockchain.info/charts/n-transactions?start=2025-07-01&timespan=530days&sampled=false&format=json",
+      "MVRV_sources": [
+        "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=CapMVRVCur&start_time=2022-12-31&end_time=2026-11-26&page_size=10000",
+        "https://api.bgeometrics.com/v1/mvrv",
+        "https://bgeometrics.com/reports/daily/2026-11-26.html"
+      ]
+    }
+  },
+  "benchmark_and_bond": {
+    "wgc": {
+      "date": "2026-09-30",
+      "publication": "2026-11-03",
+      "source": "https://www.gold.org/goldhub/data/how-much-gold",
+      "bars_coins_t_rounded": 48100,
+      "physical_etfs_t_rounded": 4300,
+      "bars_coins_trillion_usd_rounded": "6.5",
+      "physical_etfs_trillion_usd_rounded": "0.5",
+      "official_physical_investment_all_t_rounded": 101700,
+      "official_physical_investment_all_trillion_usd_rounded": "14.0",
+      "note": "WGC/Metals Focus/Refinitiv GFMS jointly estimated stock. No independent like-for-like global survey for the same quarter was located. Figures rounded to 100 tonnes and $0.5 trillion."
+    },
+    "gold_11_26": [
+      {
+        "source": "https://kghm.com/sites/default/files/2026-11/2026-11-26%20EN.pdf",
+        "publication": "KGHM market risk unit; London benchmark",
+        "time": "London PM",
+        "usd_per_oz": "3578.90",
+        "revalued_stock_trillion_usd": "6.02936968126984440530455424841765601"
+      },
+      {
+        "source": "https://www.ausecure.com/gold-market-close-nov-26-2026/",
+        "publication": "Ausecure trading desk, independent bid–ask midpoint",
+        "time": "17:00 ET (last movement 14:30 ET due to Thanksgiving)",
+        "usd_per_oz": "3566.05",
+        "revalued_stock_trillion_usd": "6.00772129757532444089980320142216385"
+      }
+    ],
+    "gold_09_30": {
+      "source": "https://oig.treasury.gov/sites/default/files/100/OIG-27-031%20locked.pdf",
+      "usd_per_oz": "4176.30",
+      "revalued_stock_trillion_usd": "7.03580893567499823685305817644154818"
+    },
+    "troy_ounce_g": "31.1034768",
+    "lbma_conversion_source": "https://cdn.lbma.org.uk/downloads/Publications/Global-Precious-Metals-Code-2018.pdf",
+    "us_5_year_2026_11_25": [
+      {
+        "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
+        "value_pct": "4.65",
+        "definition": "Treasury nominal constant-maturity par curve"
+      },
+      {
+        "source": "https://cdn.cboe.com/api/global/us_indices/daily_prices/FVX_History.csv",
+        "published_FVX": "46.600000",
+        "value_pct": "4.66",
+        "definition": "Cboe 5-year treasury note yield index divided by 10"
+      }
+    ]
+  },
+  "fund_market": {
+    "date": "2026-11-25",
+    "ibit_BTC_issuer_report": "744154.17890",
+    "ibit_sponsor_fee_pct": "0.25",
+    "US_spot_net_flow_usd_Farside": "-453000000",
+    "US_spot_net_flow_usd_SoSoValue": "-453119620.9600002",
+    "Farside_net_outflow_streak_trading_days": 7,
+    "sources": {
+      "ibit": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
+      "ibitfee": "https://www.sec.gov/Archives/edgar/data/19617/000121390026108996/ea0308385-01_424b2.htm",
+      "ibithold": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf/latest-holdings.csv?asOfDate=20261125",
+      "farside": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
+      "soso": "https://www.tftc.io/bitcoin-etf-flows/data.json"
+    },
+    "independence": "基金日流量采用两组当期汇编。IBIT 的持有量为发行人披露，未独立审计托管人余额。"
+  },
+  "model": {
+    "assumptions": {
+      "base_date": "2026-11-27",
+      "terminal_date": "2031-11-27",
+      "terminal_nominal_gold_pool_usd": "6000000000000",
+      "terminal_btc_rounded": "20640000",
+      "initial_price_usd": "60154.09",
+      "terminal_btc_cap_to_gold_ratio": {
+        "bear": "0.10",
+        "base": "0.30",
+        "bull": "0.60"
+      },
+      "required_NOMINAL_annual_return": "0.12",
+      "additional_margin_under_base_present_value": "0.20",
+      "opportunity_cost_simple_annual_compound": "0.0465",
+      "tax_and_fees_included": false,
+      "relative_market_caps_not_flows_or_shares_of_gold": "黄金基准在五年内按美元固定，模型比率是规模之比，缺少可独立观察的终值或发生概率。"
+    },
+    "formulas": {
+      "snapshot_cap_usd": {
+        "expression": "60154.09*20118146.04155096",
+        "decimal": "1210188767616.6001874264",
+        "financial_rigor_calc": "1210188767616.6"
+      },
+      "marketcap_difference_pct": {
+        "expression": "(1210188767616.6001874264/1209231377256.5005-1)*100",
+        "decimal": "0.079173463251657511140829603666182105895539000",
+        "financial_rigor_calc": "0.0791734632516583"
+      },
+      "venue_price_difference_pct": {
+        "expression": "(60154.79/60154.09-1)*100",
+        "decimal": "0.001163678147238201093225747409694004181594300",
+        "financial_rigor_calc": "0.0011636781472423863"
+      },
+      "supply_estimate_difference_pct": {
+        "expression": "(1-20118060.47315327/20118146.04155096)*100",
+        "decimal": "0.0004253294389715212074945614356433131348207800",
+        "financial_rigor_calc": "0.0004253294389688911"
+      },
+      "2021_fee_share_pct": {
+        "expression": "100*21460.55191635/(21460.55191635+329287.50)",
+        "decimal": "6.118509225952346263496607430742027931723397388",
+        "financial_rigor_calc": "6.118509225952346"
+      },
+      "2022_fee_share_pct": {
+        "expression": "100*5374.68768725/(5374.68768725+332425.00)",
+        "decimal": "1.591087228069353724739646229076222113454374967",
+        "financial_rigor_calc": "1.5910872280693538"
+      },
+      "2023_fee_share_pct": {
+        "expression": "100*23444.98333093/(23444.98333093+337493.75)",
+        "decimal": "6.495557601858776189633477755806809479410602738",
+        "financial_rigor_calc": "6.495557601858777"
+      },
+      "2024_fee_share_pct": {
+        "expression": "100*15178.43422162/(15178.43422162+217756.250)",
+        "decimal": "6.516176099897107005072731656981496195644959482",
+        "financial_rigor_calc": "6.516176099897107"
+      },
+      "2025_fee_share_pct": {
+        "expression": "100*1719.97337232/(1719.97337232+165881.250)",
+        "decimal": "1.026229604839543405516445421511733483369339074",
+        "financial_rigor_calc": "1.0262296048395434"
+      },
+      "25Q4_fee_share_pct": {
+        "expression": "100*273.80081150/(273.80081150+41225.000)",
+        "decimal": "0.6597800566423242126219047648925820334484293487",
+        "financial_rigor_calc": "0.6597800566423243"
+      },
+      "26Q1_fee_share_pct": {
+        "expression": "100*238.23557479/(238.23557479+39965.625)",
+        "decimal": "0.5925689010557026455219144724028682919390161660",
+        "financial_rigor_calc": "0.5925689010557026"
+      },
+      "26Q2_fee_share_pct": {
+        "expression": "100*261.62112756/(261.62112756+40659.375)",
+        "decimal": "0.6393322556089978228906314428923248384436938829",
+        "financial_rigor_calc": "0.6393322556089978"
+      },
+      "26Q3_fee_share_pct": {
+        "expression": "100*280.19019568/(280.19019568+41340.625)",
+        "decimal": "0.6731972796849066101001980507972572238192045601",
+        "financial_rigor_calc": "0.6731972796849066"
+      },
+      "26ytd_fee_share_pct": {
+        "expression": "100*939.82925068/(939.82925068+148093.750)",
+        "decimal": "0.6306157682082991459632300052992587816171401790",
+        "financial_rigor_calc": "0.6306157682082991"
+      },
+      "gold_spot_diff_pct": {
+        "expression": "(1-3566.05/3578.90)*100",
+        "decimal": "0.3590488697644527648160049177121461901701640200",
+        "financial_rigor_calc": "0.3590488697644556"
+      },
+      "bars_plus_etf_tonnes": {
+        "expression": "48100+4300",
+        "decimal": "52400",
+        "financial_rigor_calc": "52400"
+      },
+      "model_benchmark_london_usd": {
+        "expression": "52400*1000000/31.1034768*3578.90",
+        "decimal": "6029369681269.844405304554248417655996579777861",
+        "financial_rigor_calc": "6029369681269.845"
+      },
+      "model_benchmark_aus_usd": {
+        "expression": "52400*1000000/31.1034768*3566.05",
+        "decimal": "6007721297575.324440899803201422163839895866563",
+        "financial_rigor_calc": "6007721297575.325"
+      },
+      "network_subsidy_btc_per_day": {
+        "expression": "144*3.125",
+        "decimal": "450.000",
+        "financial_rigor_calc": "450.0"
+      },
+      "network_subsidy_btc_per_year": {
+        "expression": "144*3.125*365",
+        "decimal": "164250.000",
+        "financial_rigor_calc": "164250.0"
+      },
+      "indicative_current_issuance_pct": {
+        "expression": "144*3.125*365/20118146.04155096*100",
+        "decimal": "0.8164271183873836814272327155973671989219294567",
+        "financial_rigor_calc": "0.8164271183873837"
+      },
+      "halving_static_income_change_pct": {
+        "expression": "((148093.75/2+939.82925068)/(148093.75+939.82925068)-1)*100",
+        "decimal": "-49.68469211589585042701838499735037060919142991",
+        "financial_rigor_calc": "-49.68469211589584"
+      },
+      "halving_static_price_multiple": {
+        "expression": "(148093.75+939.82925068)/(148093.75/2+939.82925068)",
+        "decimal": "1.987466721466539484956798233337870389220769736",
+        "financial_rigor_calc": "1.9874667214665391"
+      },
+      "q3_transactions_yoy_pct": {
+        "expression": "(62052698/42282332-1)*100",
+        "decimal": "46.75798392576833274002011052748935418226222720",
+        "financial_rigor_calc": "46.75798392576833"
+      },
+      "q3_fees_yoy_pct": {
+        "expression": "(280.19019568/378.04316718-1)*100",
+        "decimal": "-25.88407356491346597547569514571962855704906011",
+        "financial_rigor_calc": "-25.884073564913468"
+      },
+      "worst_daily_drawdown_pct": {
+        "expression": "(15760.14/67554.84-1)*100",
+        "decimal": "-76.67059828725817424776670331837067484727963237",
+        "financial_rigor_calc": "-76.67059828725817"
+      },
+      "current_vs_peak_close_pct": {
+        "expression": "(60154.09/124720.09-1)*100",
+        "decimal": "-51.76872466977854169284194711533643056222938903",
+        "financial_rigor_calc": "-51.76872466977854"
+      },
+      "year_to_date_pct": {
+        "expression": "(60154.09/87497.94-1)*100",
+        "decimal": "-31.25085002001189970872457111561712195738551102",
+        "financial_rigor_calc": "-31.25085002001191"
+      },
+      "days": {
+        "expression": "1826",
+        "decimal": "1826",
+        "financial_rigor_calc": "1826"
+      },
+      "future_scheduled_supply": {
+        "expression": "20118175+(1050000-977815-1)*3.125+(1826*144-(1050000-977815-1))*1.5625",
+        "decimal": "20641812.5000",
+        "financial_rigor_calc": "20641812.5"
+      },
+      "market_relative_to_gold_pct": {
+        "expression": "1210188767616.6001874264/6000000000000*100",
+        "decimal": "20.16981279361000312377333333333333333333333333",
+        "financial_rigor_calc": "20.16981279361"
+      },
+      "bear_terminal_price": {
+        "expression": "6000000000000*0.1/20640000",
+        "decimal": "29069.76744186046511627906976744186046511627907",
+        "financial_rigor_calc": "29069.767441860466"
+      },
+      "bear_cagr_pct": {
+        "expression": "((6000000000000*0.1/20640000/60154.09)**(1/5)-1)*100",
+        "decimal": "-13.53600871435032272232169596730532261775529951",
+        "financial_rigor_calc": "-13.536008714350324"
+      },
+      "bear_pv": {
+        "expression": "6000000000000*0.1/20640000/1.12**5",
+        "decimal": "16494.96673600579631133760711552910539766791522",
+        "financial_rigor_calc": "16494.96673600579"
+      },
+      "bear_terminal_mcap": {
+        "expression": "6000000000000*0.1",
+        "decimal": "600000000000.0",
+        "financial_rigor_calc": "600000000000.0"
+      },
+      "bear_cumulative_pct": {
+        "expression": "(6000000000000*0.1/20640000/60154.09-1)*100",
+        "decimal": "-51.67449554658633333780118730506627152847582090",
+        "financial_rigor_calc": "-51.67449554658633"
+      },
+      "base_terminal_price": {
+        "expression": "6000000000000*0.3/20640000",
+        "decimal": "87209.30232558139534883720930232558139534883721",
+        "financial_rigor_calc": "87209.30232558139"
+      },
+      "base_cagr_pct": {
+        "expression": "((6000000000000*0.3/20640000/60154.09)**(1/5)-1)*100",
+        "decimal": "7.710869107180274408718597870922294011998031800",
+        "financial_rigor_calc": "7.710869107180285"
+      },
+      "base_pv": {
+        "expression": "6000000000000*0.3/20640000/1.12**5",
+        "decimal": "49484.90020801738893401282134658731619300374567",
+        "financial_rigor_calc": "49484.90020801737"
+      },
+      "base_terminal_mcap": {
+        "expression": "6000000000000*0.3",
+        "decimal": "1800000000000.0",
+        "financial_rigor_calc": "1800000000000.0"
+      },
+      "base_cumulative_pct": {
+        "expression": "(6000000000000*0.3/20640000/60154.09-1)*100",
+        "decimal": "44.97651336024099998659643808480118541457253730",
+        "financial_rigor_calc": "44.976513360241"
+      },
+      "bull_terminal_price": {
+        "expression": "6000000000000*0.6/20640000",
+        "decimal": "174418.6046511627906976744186046511627906976744",
+        "financial_rigor_calc": "174418.60465116278"
+      },
+      "bull_cagr_pct": {
+        "expression": "((6000000000000*0.6/20640000/60154.09)**(1/5)-1)*100",
+        "decimal": "23.72729815871893790712687869155912325796058010",
+        "financial_rigor_calc": "23.727298158718945"
+      },
+      "bull_pv": {
+        "expression": "6000000000000*0.6/20640000/1.12**5",
+        "decimal": "98969.80041603477786802564269317463238600749133",
+        "financial_rigor_calc": "98969.80041603473"
+      },
+      "bull_terminal_mcap": {
+        "expression": "6000000000000*0.6",
+        "decimal": "3600000000000.0",
+        "financial_rigor_calc": "3600000000000.0"
+      },
+      "bull_cumulative_pct": {
+        "expression": "(6000000000000*0.6/20640000/60154.09-1)*100",
+        "decimal": "189.9530267204819999731928761696023708291450746",
+        "financial_rigor_calc": "189.953026720482"
+      },
+      "breakeven_terminal_price_required": {
+        "expression": "60154.09*1**5",
+        "decimal": "60154.09",
+        "financial_rigor_calc": "60154.09"
+      },
+      "breakeven_terminal_cap_required": {
+        "expression": "60154.09*1**5*20640000",
+        "decimal": "1241580417600.00",
+        "financial_rigor_calc": "1241580417600.0"
+      },
+      "breakeven_terminal_ratio_pct": {
+        "expression": "60154.09*1**5*20640000/6000000000000*100",
+        "decimal": "20.6930069600",
+        "financial_rigor_calc": "20.693006959999998"
+      },
+      "treasury_terminal_price_required": {
+        "expression": "60154.09*1.0465**5",
+        "decimal": "75502.4987175171002860740625",
+        "financial_rigor_calc": "75502.4987175171"
+      },
+      "treasury_terminal_cap_required": {
+        "expression": "60154.09*1.0465**5*20640000",
+        "decimal": "1558371573529.5529499045686500000000",
+        "financial_rigor_calc": "1558371573529.553"
+      },
+      "treasury_terminal_ratio_pct": {
+        "expression": "60154.09*1.0465**5*20640000/6000000000000*100",
+        "decimal": "25.972859558825882498409477500",
+        "financial_rigor_calc": "25.972859558825885"
+      },
+      "hurdle_terminal_price_required": {
+        "expression": "60154.09*1.12**5",
+        "decimal": "106012.060221964288",
+        "financial_rigor_calc": "106012.06022196432"
+      },
+      "hurdle_terminal_cap_required": {
+        "expression": "60154.09*1.12**5*20640000",
+        "decimal": "2188088922981.342904320000",
+        "financial_rigor_calc": "2188088922981.3435"
+      },
+      "hurdle_terminal_ratio_pct": {
+        "expression": "60154.09*1.12**5*20640000/6000000000000*100",
+        "decimal": "36.46814871635571507200",
+        "financial_rigor_calc": "36.46814871635573"
+      },
+      "base_entry_with_20pct_margin": {
+        "expression": "6000000000000*0.30/20640000/1.12**5*0.80",
+        "decimal": "39587.92016641391114721025707726985295440299654",
+        "financial_rigor_calc": "39587.9201664139"
+      },
+      "treasury_price_ceiling": {
+        "expression": "6000000000000*0.30/20640000/1.0465**5",
+        "decimal": "69481.09413646631093766572260251433293069833438",
+        "financial_rigor_calc": "69481.09413646632"
+      },
+      "benchmark_fall_base_pv": {
+        "expression": "6000000000000*0.8*0.30/20640000/1.12**5",
+        "decimal": "39587.92016641391114721025707726985295440299654",
+        "financial_rigor_calc": "39587.9201664139"
+      },
+      "benchmark_fall_req_ratio_pct": {
+        "expression": "60154.09*1.12**5*20640000/(6000000000000*0.8)*100",
+        "decimal": "45.5851858954446438400",
+        "financial_rigor_calc": "45.58518589544466"
+      },
+      "benchmark_rise_base_pv": {
+        "expression": "6000000000000*1.2*0.30/20640000/1.12**5",
+        "decimal": "59381.88024962086672081538561590477943160449483",
+        "financial_rigor_calc": "59381.880249620845"
+      },
+      "benchmark_rise_req_ratio_pct": {
+        "expression": "60154.09*1.12**5*20640000/(6000000000000*1.2)*100",
+        "decimal": "30.39012393029642922666666666666666666666666667",
+        "financial_rigor_calc": "30.390123930296436"
+      },
+      "base_over_treasury_pp": {
+        "expression": "((6000000000000*0.30/20640000/60154.09)**(1/5)-1)*100-4.65",
+        "decimal": "3.060869107180274408718597870922294011998031800",
+        "financial_rigor_calc": "3.0608691071802845"
+      }
+    }
+  },
+  "financial_rigor_excerpt": {
+    "市值": [
+      "============================================================",
+      "市值验算 (Market Cap Verification)",
+      "============================================================",
+      "  股价 (Price):       60154.09 USD",
+      "  总股本 (Shares):    20.12M",
+      "  计算市值:           1.21T USD",
+      "  报告市值:           1.21T USD",
+      "  偏差:               0.08%",
+      "",
+      "  ✅ 验证通过, 偏差仅 0.08%"
+    ],
+    "BTC现货同刻美元": [
+      "============================================================",
+      "交叉验证: BTC现货同刻美元 (Cross-Validation)",
+      "============================================================",
+      "  数据来源数: 3",
+      "  参考中位数: 60,154.09 USD",
+      "",
+      "  ✅ Coinbase            : 60,154.09 USD  (偏差 0.00%)",
+      "  ✅ Bitstamp            : 60,154.79 USD  (偏差 0.00%)",
+      "  ✅ CoinGecko           : 60,107.16 USD  (偏差 0.08%)",
+      "",
+      "  ✅ 所有来源偏差 ≤ 1.0%, 数据一致",
+      "",
+      "  共识值 (加权中位数): 60,154.09 USD"
+    ],
+    "BTC供应": [
+      "============================================================",
+      "交叉验证: BTC供应 (Cross-Validation)",
+      "============================================================",
+      "  数据来源数: 3",
+      "  参考中位数: 20.12M BTC",
+      "",
+      "  ✅ Blockchair          : 20.12M BTC  (偏差 0.00%)",
+      "  ✅ Coin Metrics逐块滚动    : 20.12M BTC  (偏差 0.00%)",
+      "  ✅ 规则累计上限              : 20.12M BTC  (偏差 0.00%)",
+      "",
+      "  ✅ 所有来源偏差 ≤ 1.0%, 数据一致",
+      "",
+      "  共识值 (加权中位数): 20.12M BTC"
+    ],
+    "美元金价": [
+      "============================================================",
+      "交叉验证: 美元金价 (Cross-Validation)",
+      "============================================================",
+      "  数据来源数: 2",
+      "  参考中位数: 3,572.48 USD/oz",
+      "",
+      "  ✅ 伦敦下午定盘              : 3,578.90 USD/oz  (偏差 0.18%)",
+      "  ✅ Ausecure纽约收盘        : 3,566.05 USD/oz  (偏差 0.18%)",
+      "",
+      "  ✅ 所有来源偏差 ≤ 1.0%, 数据一致",
+      "",
+      "  共识值 (加权中位数): 3,572.48 USD/oz"
+    ],
+    "五年期美国国债收益率": [
+      "============================================================",
+      "交叉验证: 五年期美国国债收益率 (Cross-Validation)",
+      "============================================================",
+      "  数据来源数: 2",
+      "  参考中位数: 4.66 %",
+      "",
+      "  ✅ 美国财政部               : 4.65 %  (偏差 0.11%)",
+      "  ✅ Cboe FVX            : 4.66 %  (偏差 0.11%)",
+      "",
+      "  ✅ 所有来源偏差 ≤ 1.0%, 数据一致",
+      "",
+      "  共识值 (加权中位数): 4.66 %"
+    ],
+    "26ytd fee_share_pct": [
+      "============================================================",
+      "交叉验证: 26ytd fee_share_pct (Cross-Validation)",
+      "============================================================",
+      "  数据来源数: 2",
+      "  参考中位数: 0.63 %",
+      "",
+      "  ✅ Coin Metrics        : 0.63 %  (偏差 0.00%)",
+      "  ✅ Black Almanak       : 0.63 %  (偏差 0.00%)",
+      "",
+      "  ✅ 所有来源偏差 ≤ 1.0%, 数据一致",
+      "",
+      "  共识值 (加权中位数): 0.63 %"
+    ],
+    "MVRV 2026-11-26": [
+      "============================================================",
+      "交叉验证: MVRV 2026-11-26 (Cross-Validation)",
+      "============================================================",
+      "  数据来源数: 2",
+      "  参考中位数: 1.14 倍",
+      "",
+      "  ✅ Coin Metrics        : 1.14 倍  (偏差 0.12%)",
+      "  ✅ BGeometrics         : 1.14 倍  (偏差 0.12%)",
+      "",
+      "  ✅ 所有来源偏差 ≤ 1.0%, 数据一致",
+      "",
+      "  共识值 (加权中位数): 1.14 倍"
+    ]
+  },
+  "audit": {
+    "tool": "tools/report_audit.py extract / verdict",
+    "seed": 20261127,
+    "sample_ratio": "0.15",
+    "extracted_candidates": 59,
+    "sample": [
+      {
+        "id": 3,
+        "label": "CoinGecko 综合现货 · 数值",
+        "reported_value": 60107.16,
+        "unit": "",
+        "line_number": 17,
+        "raw_text": "| CoinGecko 综合现货 | 60,107.16 | 同刻五分钟综合报价 |",
+        "fetched_value": "60107.16200883046",
+        "fetched_source": "CoinGecko 五分钟截点",
+        "fetched_value2": "60154.09",
+        "fetched_source2": "Coinbase 独立美元现货订单簿，同刻的市场交叉参照",
+        "category": "外部观测",
+        "references": [
+          "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart/range?vs_currency=usd&from=1795790100&to=1795790710",
+          "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-11-27T14:44:00Z&end=2026-11-27T14:45:00Z&granularity=60"
+        ]
+      },
+      {
+        "id": 10,
+        "label": "2021 全年 · 交易手续费（BTC）",
+        "reported_value": 21460.55,
+        "unit": "",
+        "line_number": 30,
+        "raw_text": "| 2021 全年 | 46,211.24 | 329,287.50 | 21,460.55 | 6.12% |",
+        "fetched_value": "21460.55191635",
+        "fetched_source": "Coin Metrics，按 UTC 逐日重新加总",
+        "fetched_value2": "21461.93414253",
+        "fetched_source2": "Black Almanak，按其自建区块索引逐日重新加总",
+        "category": "外部观测",
+        "references": [
+          "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=FeeTotNtv,IssTotNtv&start_time=2021-01-01&end_time=2023-12-31&page_size=10000",
+          "https://blackalmanak.com/data/charts/bitcoin-fees-total.json"
+        ]
+      },
+      {
+        "id": 11,
+        "label": "2021 全年 · 手续费占矿工收入",
+        "reported_value": 6.12,
+        "unit": "%",
+        "line_number": 30,
+        "raw_text": "| 2021 全年 | 46,211.24 | 329,287.50 | 21,460.55 | 6.12% |",
+        "fetched_value": "6.118509225952346263496607430742027931723397388",
+        "fetched_source": "Coin Metrics，按 UTC 逐日重新加总",
+        "fetched_value2": "6.118879192206696900143193077319664871332702324",
+        "fetched_source2": "Black Almanak，按其自建区块索引逐日重新加总",
+        "category": "外部观测",
+        "references": [
+          "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=FeeTotNtv,IssTotNtv&start_time=2021-01-01&end_time=2023-12-31&page_size=10000",
+          "https://blackalmanak.com/data/charts/bitcoin-fees-total.json",
+          "https://blackalmanak.com/data/charts/bitcoin-miner-revenue-block-rewards.json"
+        ]
+      },
+      {
+        "id": 17,
+        "label": "2023 全年 · 新币补贴（BTC）",
+        "reported_value": 337493.75,
+        "unit": "",
+        "line_number": 32,
+        "raw_text": "| 2023 全年 | 42,288.06 | 337,493.75 | 23,444.98 | 6.50% |",
+        "fetched_value": "337493.75",
+        "fetched_source": "Coin Metrics，按 UTC 逐日重新加总",
+        "fetched_value2": "337493.75",
+        "fetched_source2": "Black Almanak，按其自建区块索引逐日重新加总",
+        "category": "外部观测",
+        "references": [
+          "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=FeeTotNtv,IssTotNtv&start_time=2021-01-01&end_time=2023-12-31&page_size=10000",
+          "https://blackalmanak.com/data/charts/bitcoin-miner-revenue-block-rewards.json"
+        ]
+      },
+      {
+        "id": 19,
+        "label": "2023 全年 · 手续费占矿工收入",
+        "reported_value": 6.5,
+        "unit": "%",
+        "line_number": 32,
+        "raw_text": "| 2023 全年 | 42,288.06 | 337,493.75 | 23,444.98 | 6.50% |",
+        "fetched_value": "6.495557601858776189633477755806809479410602738",
+        "fetched_source": "Coin Metrics，按 UTC 逐日重新加总",
+        "fetched_value2": "6.492081976405725357349705845209589660811906402",
+        "fetched_source2": "Black Almanak，按其自建区块索引逐日重新加总",
+        "category": "外部观测",
+        "references": [
+          "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=FeeTotNtv,IssTotNtv&start_time=2021-01-01&end_time=2023-12-31&page_size=10000",
+          "https://blackalmanak.com/data/charts/bitcoin-fees-total.json",
+          "https://blackalmanak.com/data/charts/bitcoin-miner-revenue-block-rewards.json"
+        ]
+      },
+      {
+        "id": 20,
+        "label": "2024 全年 · 期末现货价（美元）",
+        "reported_value": 93354.22,
+        "unit": "",
+        "line_number": 33,
+        "raw_text": "| 2024 全年 | 93,354.22 | 217,756.25 | 15,178.43 | 6.52% |",
+        "fetched_value": "93354.22",
+        "fetched_source": "Coinbase UTC 日收盘",
+        "fetched_value2": "93381.00",
+        "fetched_source2": "Bitstamp UTC 日收盘",
+        "category": "外部观测",
+        "references": [
+          "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2024-12-31T00:00:00Z&end=2024-12-31T23:59:59Z&granularity=86400",
+          "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&limit=1&start=1735603200&end=1735689599"
+        ]
+      },
+      {
+        "id": 35,
+        "label": "悲观，边际储户撤出 · 2031 年每币价格（美元）",
+        "reported_value": 29070.0,
+        "unit": "",
+        "line_number": 120,
+        "raw_text": "| 悲观，边际储户撤出 | 10% | 0.60 | 29,070 | −13.54% | 16,495 |",
+        "fetched_value": "29069.767441860466",
+        "fetched_source": "financial_rigor.calc，参照规模乘悲观比例再除以供应量",
+        "fetched_value2": "29069.76744186046511627906976744186046511627907",
+        "fetched_source2": "Decimal，悲观期末总市值除以期末币数",
+        "category": "模型复算",
+        "references": [
+          "model.assumptions",
+          "model.formulas.bear_terminal_price"
+        ]
+      },
+      {
+        "id": 38,
+        "label": "中性，更多账户长期配置 · 期末 BTC 市值相对黄金",
+        "reported_value": 30.0,
+        "unit": "%",
+        "line_number": 121,
+        "raw_text": "| 中性，更多账户长期配置 | 30% | 1.80 | 87,209 | +7.71% | 49,485 |",
+        "fetched_value": "30.00",
+        "fetched_source": "报告输入的中性相对规模比例，同一参数登记",
+        "fetched_value2": "30.0",
+        "fetched_source2": "从中性期末市值反算，仅核对参数录入，不验证未来概率",
+        "category": "研究假设登记",
+        "references": [
+          "model.assumptions",
+          "model.formulas.base_terminal_mcap"
+        ]
+      },
+      {
+        "id": 53,
+        "label": "达到本文要求的年化回报 · 期末 BTC 市值需相当于黄金参照的比例",
+        "reported_value": 36.47,
+        "unit": "%",
+        "line_number": 132,
+        "raw_text": "| 达到本文要求的年化回报 | 106,012 | 36.47% |",
+        "fetched_value": "36.46814871635573",
+        "fetched_source": "financial_rigor.calc，Coinbase 价 × 五年回报系数 × 期末币数 ÷ 参照规模",
+        "fetched_value2": "36.46857308823302963200",
+        "fetched_source2": "Decimal，同参数独立计算并使用 Bitstamp 同刻价格",
+        "category": "模型复算",
+        "references": [
+          "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-11-27T14:44:00Z&end=2026-11-27T14:45:00Z&granularity=60",
+          "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=1&start=1795790640&end=1795790699",
+          "model.formulas.hurdle_terminal_ratio_pct"
+        ]
+      }
+    ],
+    "verdicts": {
+      "全部": {
+        "verdict": "PASS",
+        "pass_count": 9,
+        "warn_count": 0,
+        "fail_count": 0,
+        "total": 9,
+        "fail_items": [],
+        "warn_items": []
+      },
+      "外部观测": {
+        "verdict": "PASS",
+        "pass_count": 6,
+        "warn_count": 0,
+        "fail_count": 0,
+        "total": 6,
+        "fail_items": [],
+        "warn_items": []
+      },
+      "模型复算": {
+        "verdict": "PASS",
+        "pass_count": 2,
+        "warn_count": 0,
+        "fail_count": 0,
+        "total": 2,
+        "fail_items": [],
+        "warn_items": []
+      },
+      "研究假设登记": {
+        "verdict": "PASS",
+        "pass_count": 1,
+        "warn_count": 0,
+        "fail_count": 0,
+        "total": 1,
+        "fail_items": [],
+        "warn_items": []
+      }
+    },
+    "scope": "6个来源事实、2个公式结果、1个自定情景输入。模型复算和参数登记不验证未来市场事实。4.65% 是11月25日美债平价曲线参照。"
+  },
+  "report_sources": {
+    "cb": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-11-27T14:44:00Z&end=2026-11-27T14:45:00Z&granularity=60",
+    "bs": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=60&limit=1&start=1795790640&end=1795790699",
+    "cg": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart/range?vs_currency=usd&from=1795790100&to=1795790710",
+    "bcchair": "https://api.blockchair.com/bitcoin/stats",
+    "cmsupply": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=SplyCur,BlkCnt,IssTotNtv&start_time=2026-11-25&end_time=2026-11-27",
+    "block": "https://mempool.space/block/00000000000000000000f879ecdb575cdc60c7aefe55300a2eff5862a3c17235",
+    "cbhist": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2024-12-31&end=2025-01-01&granularity=86400",
+    "bshist": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&limit=1&start=1735603200&end=1735689599",
+    "cmnetwork": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=FeeTotNtv,IssTotNtv,TxCnt,BlkCnt&start_time=2021-01-01&end_time=2026-11-26&page_size=10000",
+    "fees": "https://blackalmanak.com/bitcoin/fees-total/",
+    "subsidy": "https://blackalmanak.com/bitcoin/miner-revenue-block-rewards/",
+    "paper": "https://bitcoin.org/bitcoin.pdf",
+    "guide": "https://developer.bitcoin.org/devguide/block_chain.html",
+    "faq": "https://bitcoin.org/en/faq#how-are-bitcoins-created",
+    "ibit": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
+    "ibitfee": "https://www.sec.gov/Archives/edgar/data/19617/000121390026108996/ea0308385-01_424b2.htm",
+    "bctx": "https://www.blockchain.com/explorer/charts/n-transactions",
+    "sec": "https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023",
+    "fork": "https://www.irs.gov/pub/irs-wd/202114020.pdf",
+    "cam": "https://www.jbs.cam.ac.uk/wp-content/uploads/2026/10/ccaf-2026-funding-bitcoins-future.pdf",
+    "peak": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2025-10-06T00:00:00Z&end=2025-10-06T23:59:59Z&granularity=86400",
+    "trough": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2022-11-21&end=2022-11-22&granularity=86400",
+    "ftx": "https://www.justice.gov/usao-sdny/pr/samuel-bankman-fried-sentenced-25-years-prison",
+    "cn": "https://www.csrc.gov.cn/csrc/c100028/c7614318/content.shtml",
+    "code": "https://github.com/bitcoin/bitcoin/blob/v28.1/src/validation.cpp#L1919-L1929",
+    "params": "https://github.com/bitcoin/bitcoin/blob/v28.1/src/kernel/chainparams.cpp#L87",
+    "seg": "https://bitcoincore.org/en/segwit_wallet_dev/",
+    "tap": "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki",
+    "half": "https://mempool.space/block/840000",
+    "imf": "https://www.imf.org/en/-/media/files/publications/dp/2025/english/usea.pdf",
+    "wgc": "https://www.gold.org/goldhub/data/how-much-gold",
+    "ibithold": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf/latest-holdings.csv?asOfDate=20261125",
+    "farside": "https://farside.co.uk/bitcoin-etf-flow-all-data/",
+    "soso": "https://www.tftc.io/bitcoin-etf-flows/data.json",
+    "goldpm": "https://kghm.com/sites/default/files/2026-11/2026-11-26%20EN.pdf",
+    "goldny": "https://www.ausecure.com/gold-market-close-nov-26-2026/",
+    "ust": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
+    "cboe": "https://cdn.cboe.com/api/global/us_indices/daily_prices/FVX_History.csv",
+    "mvrv": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=CapMVRVCur&start_time=2022-12-31&end_time=2026-11-26&page_size=10000",
+    "bgapi": "https://api.bgeometrics.com/v1/mvrv",
+    "bgday": "https://bgeometrics.com/reports/daily/2026-11-26.html"
+  }
+}
