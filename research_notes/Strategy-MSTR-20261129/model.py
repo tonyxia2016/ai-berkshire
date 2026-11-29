@@ -13,6 +13,8 @@ from financial_rigor import exact as D  # repository's Decimal engine
 
 M, B = D('1e6'), D('1e9')
 SPOT, CLOSE, COINS = map(D, ('59847.10', '81.62', '851305'))
+# Close of the last complete minute at 18:50 Shanghai on Sun, Nov 29 (Coinbase).
+SUNDAY_SPOT = D('58343.59')
 BASIC, FDSO = D('429.621') * M, D('433.580') * M
 RESERVE, FLEX, PREF = D('3.732') * B, D('1.086') * B, D('12.486') * B
 # 10-Q Note 6: all holder puts taken + other secured debt at principal.
@@ -24,7 +26,7 @@ def static(btc=SPOT, shares=FDSO):
     return (btc * COINS + CASH - DEBT - PREF) / shares
 
 
-def run(years, end_btc, exit_ratio=1, custom_path=None):
+def run(years, end_btc, exit_ratio=1, custom_path=None, annual_software_cash=0):
     end_btc, exit_ratio = D(end_btc), D(exit_ratio)
     path = ([D(x) for x in custom_path] if custom_path is not None else
             [SPOT + (end_btc-SPOT) * t / years for t in range(1, years+1)])
@@ -32,7 +34,7 @@ def run(years, end_btc, exit_ratio=1, custom_path=None):
     cash, coins, outstanding = CASH, COINS, DEBT
     for i, btc in enumerate(path):
         principal = PRINCIPAL[i] if i < len(PRINCIPAL) else D(0)
-        cash -= BUDGET + principal
+        cash += annual_software_cash - BUDGET - principal
         outstanding -= principal
         if cash < BUDGET:  # keep a twelve-month earmarked liquidity floor
             coins -= (BUDGET-cash)/btc
@@ -58,12 +60,55 @@ def required_spot(years, hurdle):
     return (hi+lo)/2
 
 
+def fund_with_common(issue_ratio, end_btc='65000'):
+    """Three-year alternative: restore the same liquidity floor by issuing equity."""
+    ratio, end_btc = D(issue_ratio), D(end_btc)
+    cash, debt, shares = CASH, DEBT, FDSO
+    proceeds = D(0)
+    for year, principal in enumerate(PRINCIPAL, start=1):
+        btc_price = SPOT + (end_btc - SPOT) * year / 3
+        cash -= BUDGET + principal
+        debt -= principal
+        shortfall = max(D(0), BUDGET - cash)
+        if shortfall:
+            # Price against pro-forma NAV after recognizing the year's cash charges.
+            pre_money_nav = (COINS * btc_price + cash - debt - PREF) / shares
+            if pre_money_nav <= 0:
+                raise ValueError("Positive common NAV is required to price this issue")
+            shares += shortfall / (pre_money_nav * ratio)
+            cash += shortfall
+            proceeds += shortfall
+    nav = (COINS * end_btc + cash - debt - PREF) / shares
+    return dict(proceeds=proceeds, new_shares=shares-FDSO, end_nav=nav)
+
+
+def software_sensitivity():
+    """Treat the operating business separately from BTC, which has no cash yield."""
+    # Nine-month pretax software income; illustrative cash tax and cash conversion.
+    annual_cash = D('26.445') * M * 12 / 9 * D('.75')
+    paths = [run(10, spot, annual_software_cash=annual_cash)
+             for spot in ('35000', '90000', '180000')]
+    weights = tuple(map(D, ('.25', '.50', '.25')))
+    rows = {}
+    for r in map(D, ('.08', '.09', '.10', '.11', '.12')):
+        # Zero nominal terminal growth, no reinvestment; capitalize only software.
+        software_exit_per_share = annual_cash / r / FDSO
+        prices = [path['end_nav'] + software_exit_per_share for path in paths]
+        irrs = [(price / CLOSE) ** (D(1) / 10) - 1 for price in prices]
+        mean_price = sum(w * price for w, price in zip(weights, prices))
+        rows[str(r)] = dict(software_exit_per_share=software_exit_per_share,
+                            end_prices=prices, irrs_pct=[irr * 100 for irr in irrs],
+                            weighted_irr_pct=sum(w * irr for w, irr in zip(weights, irrs)) * 100,
+                            mean_wealth_cagr_pct=((mean_price / CLOSE) ** (D(1) / 10) - 1) * 100)
+    return dict(annual_cash=annual_cash, by_rate=rows)
+
+
 def build():
     nav=static(); revenue=D('495.083')*M; cap=CLOSE*BASIC; fcf=D('-21.127')*M
     current = dict(gross_btc=SPOT*COINS, total_usd=CASH, gross_per_basic=COINS*SPOT/BASIC,
                    net_claim=DEBT+PREF-CASH, common_reserve=nav*FDSO, basic_nav=static(shares=BASIC), nav=nav,
                    company_basis_nav=(SPOT*COINS+CASH-D('6.714')*B-PREF)/FDSO, nav_multiple=CLOSE/nav,
-                   weekend_nav=static(D('59462.41')), pct_discount=(1-CLOSE/nav)*100,
+                   weekend_nav=static(SUNDAY_SPOT), pct_discount=(1-CLOSE/nav)*100,
                    implied_btc=(CLOSE*FDSO+DEBT+PREF-CASH)/COINS, nav_zero=(DEBT+PREF-CASH)/COINS,
                    nav_delta_1000=COINS*1000/FDSO, amplification=SPOT*COINS/(nav*FDSO),
                    cap=cap, capdev_sa=(cap/(D('34.47')*B)-1)*100, sharesdev_sa=(BASIC/(D('422.35')*M)-1)*100,
@@ -95,7 +140,8 @@ def build():
                 early_dip=run(3,'65000',custom_path=['45000','35000','65000']),ten=ten,
                 weighted_irr_pct=w_irr,mean_wealth_cagr_pct=mean_wealth_irr,
                 hurdle_btc={r:required_spot(10,r) for r in rates}, breakeven_three=required_spot(3,0),
-                hurdle_three=required_spot(3,'.10'))
+                hurdle_three=required_spot(3,'.10'), software_sensitivity=software_sensitivity(),
+                equity_funding={str(r):fund_with_common(r) for r in ('.8', '1', '1.2')})
 
 if __name__=='__main__':
     print(json.dumps(build(), ensure_ascii=False, indent=2, default=str))
