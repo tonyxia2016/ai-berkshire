@@ -1,0 +1,1579 @@
+{
+  "研究日": "2026-11-30 22:06 Asia/Shanghai",
+  "行情": "2026-11-27 13:00 US/Eastern regular close",
+  "财务截止": "2026-09-30",
+  "金额单位": "报表为百万美元，三年及十年经营模型为十亿美元，股价为美元/股。",
+  "出处": {
+    "px": "https://stockanalysis.com/stocks/tsla/history/",
+    "yahoo": "https://finance.yahoo.com/quote/TSLA/history/",
+    "q": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+    "q2": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026049270/tsla-20260630.htm",
+    "k": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+    "fydeck": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+    "deck": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+    "tax23": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/tsla-20231231.htm",
+    "macrooi": "https://www.macrotrends.net/stocks/charts/TSLA/tesla/operating-income",
+    "macroni": "https://www.macrotrends.net/stocks/charts/TSLA/tesla/net-income",
+    "sa": "https://stockanalysis.com/stocks/tsla/financials/",
+    "cash": "https://stockanalysis.com/stocks/tsla/financials/cash-flow/",
+    "cashq": "https://stockanalysis.com/stocks/tsla/financials/cash-flow/?p=quarterly",
+    "seggp": "https://www.stocknear.com/stocks/TSLA/metrics/gross-profit-by-product",
+    "bs": "https://stockanalysis.com/stocks/tsla/financials/balance-sheet/?p=quarterly",
+    "delivery": "https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments",
+    "safety": "https://www.tesla.com/robotaxi/safety",
+    "nhtsa": "https://www.nhtsa.gov/press-releases/investigation-tesla-cybercab-self-certification",
+    "bydannual": "https://static.cninfo.com.cn/finalpage/2026-03-27/1225046995.PDF",
+    "cruise": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/dec/1210-gm.html",
+    "proxy": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm",
+    "musk13": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926075203/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "buy": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925089693/xslF345X05/tm2526050-1_4seq1.xml",
+    "sell": "https://www.sec.gov/Archives/edgar/data/1318605/000089924322038522/xslF345X03/doc4.xml",
+    "filings": "https://www.sec.gov/edgar/browse/?CIK=1318605&owner=exclude",
+    "ieaev": "https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars",
+    "ieaout": "https://www.iea.org/reports/global-ev-outlook-2026/executive-summary",
+    "byd10": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1101/2026110100043.pdf",
+    "bydvol": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0101/2026010100423.pdf",
+    "fyvol": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments",
+    "cox": "https://www.coxautoinc.com/insights/ev-market-monitor-october-2026/",
+    "ieabatt": "https://www.iea.org/commentaries/battery-storage-is-scaling-up-and-taking-on-a-larger-system-role",
+    "cities": "https://www.tesla.com/support/robotaxi",
+    "dmv": "https://www.dmv.ca.gov/portal/vehicle-industry-services/autonomous-vehicles/autonomous-vehicle-testing-permit-holders/",
+    "waymo": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/",
+    "shares": "https://ycharts.com/companies/TSLA/shares_outstanding",
+    "stats": "https://stockanalysis.com/stocks/tsla/statistics/",
+    "ratios": "https://stockanalysis.com/stocks/tsla/financials/ratios/",
+    "gm": "https://stockanalysis.com/stocks/gm/statistics/",
+    "tm": "https://stockanalysis.com/stocks/tm/statistics/",
+    "treasury": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+    "duan1": "https://xueqiu.com/1247347556/362407734",
+    "duan2": "https://xueqiu.com/1247347556/371086698",
+    "hh2": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000007/0001759760-26-000007.txt",
+    "hh3": "https://www.sec.gov/Archives/edgar/data/1759760/000175976026000008/0001759760-26-000008.txt",
+    "buffett": "https://www.berkshirehathaway.com/letters/2007ltr.pdf",
+    "munger": "https://www.youtube.com/watch?v=rcszE4xf_QI",
+    "mungertext": "https://www.good-investing.net/berkshire-hathaway-annual-meeting/transcripts/2023-transcript/",
+    "lilu": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/36th%20Annual%20Graham%20%26%20Dodd%20Luncheon%20Transcript%20%2820261005%29%20CBS.pdf",
+    "him": "https://www.himcap.com/publications",
+    "std": "https://stockanalysis.com/stocks/tsla/financials/income-statement/?p=quarterly",
+    "quarterly_revenue": "https://stockanalysis.com/stocks/tsla/financials/?p=quarterly&type=as-reported",
+    "quarterly_gross_profit": "https://www.stocknear.com/stocks/TSLA/metrics/gross-profit-by-product",
+    "trailing_gross_margin": "https://stockanalysis.com/stocks/tsla/metrics/gross-margin-by-segment/",
+    "annual": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+    "quarter": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+    "GAAP_Q3": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+    "GAAP_FY25": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+    "annual_std": "https://stockanalysis.com/stocks/tsla/financials/income-statement/",
+    "margin_segment": "https://stockanalysis.com/stocks/tsla/metrics/gross-margin-by-segment/"
+  },
+  "原始报表和据此计算的比率": {
+    "unit": "USD millions except where stated",
+    "annual": {
+      "2021": {
+        "auto": 47232,
+        "energy": 2789,
+        "services": 3802,
+        "revenue": 53823,
+        "gp": 13606,
+        "oi": 6523,
+        "net_common": 5519,
+        "eps_dil": "1.63",
+        "cfo": 11497,
+        "capex": 6514,
+        "fcf": 4983,
+        "cash_sti": 17707,
+        "deliveries": 936222,
+        "energy_gwh": 4,
+        "supercharger_connectors": 31498,
+        "rd": 2593,
+        "sbc": 2121,
+        "gm_pct": "25.279156",
+        "om_pct": "12.119354"
+      },
+      "2022": {
+        "auto": 71462,
+        "energy": 3909,
+        "services": 6091,
+        "revenue": 81462,
+        "gp": 20853,
+        "oi": 13656,
+        "net_common": 12556,
+        "eps_dil": "3.62",
+        "cfo": 14724,
+        "capex": 7163,
+        "fcf": 7561,
+        "cash_sti": 22185,
+        "deliveries": 1313851,
+        "energy_gwh": "6.5",
+        "supercharger_connectors": 42419,
+        "rd": 3075,
+        "sbc": 1560,
+        "gm_pct": "25.598439",
+        "om_pct": "16.763644"
+      },
+      "2023": {
+        "auto": 82419,
+        "energy": 6035,
+        "services": 8319,
+        "revenue": 96773,
+        "gp": 17660,
+        "oi": 8891,
+        "net_common": 14997,
+        "eps_dil": "4.3",
+        "cfo": 13256,
+        "capex": 8899,
+        "fcf": 4357,
+        "cash_sti": 29094,
+        "deliveries": 1808581,
+        "energy_gwh": "14.7",
+        "supercharger_connectors": 54892,
+        "rd": 3969,
+        "sbc": 1812,
+        "gm_pct": "18.248892",
+        "om_pct": "9.18748"
+      },
+      "2024": {
+        "auto": 77070,
+        "energy": 10086,
+        "services": 10534,
+        "revenue": 97690,
+        "gp": 17450,
+        "oi": 7076,
+        "net_common": 7091,
+        "eps_dil": "2.04",
+        "cfo": 14923,
+        "capex": 11342,
+        "fcf": 3581,
+        "cash_sti": 36563,
+        "deliveries": 1789226,
+        "energy_gwh": "31.4",
+        "supercharger_connectors": 65495,
+        "rd": 4540,
+        "sbc": 1999,
+        "gm_pct": "17.862627",
+        "om_pct": "7.243321"
+      },
+      "2025": {
+        "auto": 69526,
+        "energy": 12771,
+        "services": 12530,
+        "revenue": 94827,
+        "gp": 17094,
+        "oi": 4355,
+        "net_common": 3794,
+        "eps_dil": "1.08",
+        "cfo": 14747,
+        "capex": 8527,
+        "fcf": 6220,
+        "cash_sti": 44059,
+        "deliveries": 1636129,
+        "energy_gwh": "46.7",
+        "supercharger_connectors": 77682,
+        "rd": 6411,
+        "sbc": 2825,
+        "auto_cost": 57165,
+        "energy_cost": 8969,
+        "services_cost": 11599,
+        "regulatory_credits": 1993,
+        "gm_pct": "18.026511",
+        "om_pct": "4.592574",
+        "auto_gm_pct": "17.77896",
+        "auto_gp": 12361,
+        "auto_share_pct": "73.318781",
+        "auto_yoy_pct": "-9.788504",
+        "energy_gm_pct": "29.770574",
+        "energy_gp": 3802,
+        "energy_share_pct": "13.467683",
+        "energy_yoy_pct": "26.621059",
+        "services_gm_pct": "7.430168",
+        "services_gp": 931,
+        "services_share_pct": "13.213536",
+        "services_yoy_pct": "18.948168",
+        "auto_gm_ex_credits_pct": "15.352494"
+      }
+    },
+    "quarter": {
+      "25Q3": {
+        "auto": 21205,
+        "energy": 3415,
+        "services": 3475,
+        "revenue": 28095,
+        "gp": 5054,
+        "oi": 1624,
+        "net_common": 1373,
+        "eps_dil": "0.39",
+        "cfo": 6238,
+        "capex": 2248,
+        "fcf": 3990,
+        "auto_cost": 17590,
+        "energy_cost": 2342,
+        "services_cost": 3109,
+        "rd": 1630,
+        "regulatory_credits": 417,
+        "sbc": 663,
+        "deliveries": 497099,
+        "energy_gwh": "12.5",
+        "supercharger_connectors": 73817,
+        "cash_sti": 41647,
+        "active_fsd_millions": "1.04",
+        "gm_pct": "17.988966",
+        "om_pct": "5.780388",
+        "auto_gm_pct": "17.047866",
+        "auto_gp": 3615,
+        "auto_share_pct": "75.476063",
+        "energy_gm_pct": "31.420205",
+        "energy_gp": 1073,
+        "energy_share_pct": "12.155188",
+        "services_gm_pct": "10.532374",
+        "services_gp": 366,
+        "services_share_pct": "12.368749",
+        "auto_gm_ex_credits_pct": "15.383875"
+      },
+      "25Q4": {
+        "auto": 17693,
+        "energy": 3837,
+        "services": 3371,
+        "revenue": 24901,
+        "gp": 5009,
+        "oi": 1409,
+        "net_common": 840,
+        "eps_dil": "0.24",
+        "cfo": 3813,
+        "capex": 2393,
+        "fcf": 1420,
+        "auto_cost": 14080,
+        "energy_cost": 2739,
+        "services_cost": 3073,
+        "rd": 1783,
+        "regulatory_credits": 542,
+        "sbc": 954,
+        "deliveries": 418227,
+        "energy_gwh": "14.2",
+        "supercharger_connectors": 77682,
+        "cash_sti": 44059,
+        "active_fsd_millions": "1.1",
+        "gm_pct": "20.115658",
+        "om_pct": "5.658407",
+        "auto_gm_pct": "20.420505",
+        "auto_gp": 3613,
+        "auto_share_pct": "71.053371",
+        "auto_yoy_pct": "-10.632387",
+        "energy_gm_pct": "28.616106",
+        "energy_gp": 1098,
+        "energy_share_pct": "15.40902",
+        "energy_yoy_pct": "25.351192",
+        "services_gm_pct": "8.840107",
+        "services_gp": 298,
+        "services_share_pct": "13.537609",
+        "services_yoy_pct": "18.363764",
+        "auto_gm_ex_credits_pct": "17.905661"
+      },
+      "26Q1": {
+        "auto": 16234,
+        "energy": 2408,
+        "services": 3745,
+        "revenue": 22387,
+        "gp": 4720,
+        "oi": 941,
+        "net_common": 477,
+        "eps_dil": "0.13",
+        "cfo": 3937,
+        "capex": 2493,
+        "fcf": 1444,
+        "auto_cost": 12812,
+        "energy_cost": 1456,
+        "services_cost": 3399,
+        "rd": 1946,
+        "regulatory_credits": 380,
+        "sbc": 1030,
+        "deliveries": 358023,
+        "energy_gwh": "8.8",
+        "supercharger_connectors": 79918,
+        "cash_sti": 44743,
+        "active_fsd_millions": "1.28",
+        "gm_pct": "21.083665",
+        "om_pct": "4.203332",
+        "auto_gm_pct": "21.079216",
+        "auto_gp": 3422,
+        "auto_share_pct": "72.515299",
+        "auto_yoy_pct": "16.231116",
+        "energy_gm_pct": "39.534884",
+        "energy_gp": 952,
+        "energy_share_pct": "10.756242",
+        "energy_yoy_pct": "-11.794872",
+        "services_gm_pct": "9.238985",
+        "services_gp": 346,
+        "services_share_pct": "16.728458",
+        "services_yoy_pct": "41.963609",
+        "auto_gm_ex_credits_pct": "19.187587"
+      },
+      "26Q2": {
+        "auto": 20516,
+        "energy": 3139,
+        "services": 4581,
+        "revenue": 28236,
+        "gp": 4751,
+        "oi": 398,
+        "net_common": 1114,
+        "eps_dil": "0.32",
+        "cfo": 4697,
+        "capex": 5789,
+        "fcf": -1092,
+        "auto_cost": 17053,
+        "energy_cost": 2499,
+        "services_cost": 3933,
+        "rd": 2371,
+        "regulatory_credits": 146,
+        "sbc": 1151,
+        "deliveries": 480126,
+        "energy_gwh": "13.5",
+        "supercharger_connectors": 82357,
+        "cash_sti": 43524,
+        "active_fsd_millions": "1.48",
+        "gm_pct": "16.826038",
+        "om_pct": "1.409548",
+        "auto_gm_pct": "16.879509",
+        "auto_gp": 3463,
+        "auto_share_pct": "72.659017",
+        "auto_yoy_pct": "23.137867",
+        "energy_gm_pct": "20.388659",
+        "energy_gp": 640,
+        "energy_share_pct": "11.117014",
+        "energy_yoy_pct": "12.549301",
+        "services_gm_pct": "14.145383",
+        "services_gp": 648,
+        "services_share_pct": "16.223969",
+        "services_yoy_pct": "50.393959",
+        "auto_gm_ex_credits_pct": "16.283751"
+      },
+      "26Q3": {
+        "auto": 20560,
+        "energy": 2881,
+        "services": 4605,
+        "revenue": 28046,
+        "gp": 5494,
+        "oi": 718,
+        "net_common": 787,
+        "eps_dil": "0.22",
+        "cfo": 6263,
+        "capex": 4732,
+        "fcf": 1531,
+        "auto_cost": 16754,
+        "energy_cost": 1927,
+        "services_cost": 3871,
+        "rd": 2761,
+        "regulatory_credits": 113,
+        "sbc": 1165,
+        "deliveries": 486532,
+        "energy_gwh": "13.7",
+        "supercharger_connectors": 84465,
+        "cash_sti": 45447,
+        "active_fsd_millions": "1.74",
+        "gm_pct": "19.589246",
+        "om_pct": "2.56008",
+        "auto_gm_pct": "18.511673",
+        "auto_gp": 3806,
+        "auto_share_pct": "73.308137",
+        "auto_yoy_pct": "-3.041735",
+        "energy_gm_pct": "33.113502",
+        "energy_gp": 954,
+        "energy_share_pct": "10.27241",
+        "energy_yoy_pct": "-15.636896",
+        "services_gm_pct": "15.939197",
+        "services_gp": 734,
+        "services_share_pct": "16.419454",
+        "services_yoy_pct": "32.517986",
+        "auto_gm_ex_credits_pct": "18.061329"
+      }
+    },
+    "quarter_prior": {
+      "24Q4": {
+        "auto": 19798,
+        "energy": 3061,
+        "services": 2848,
+        "revenue": 25707,
+        "gp": 4179,
+        "oi": 1583,
+        "net_common": 2128,
+        "eps_dil": "0.6",
+        "cfo": 4814,
+        "capex": 2780,
+        "fcf": 2034,
+        "auto_cost": 16510,
+        "energy_cost": 2289,
+        "services_cost": 2729,
+        "rd": 1276,
+        "regulatory_credits": 692,
+        "sbc": 579,
+        "deliveries": 495570,
+        "energy_gwh": 11,
+        "supercharger_connectors": 65495
+      },
+      "25Q1": {
+        "auto": 13967,
+        "energy": 2730,
+        "services": 2638,
+        "revenue": 19335,
+        "gp": 3153,
+        "oi": 399,
+        "net_common": 409,
+        "eps_dil": "0.12",
+        "cfo": 2156,
+        "capex": 1492,
+        "fcf": 664,
+        "auto_cost": 11700,
+        "energy_cost": 1945,
+        "services_cost": 2537,
+        "rd": 1409,
+        "regulatory_credits": 595,
+        "sbc": 573,
+        "deliveries": 336681,
+        "energy_gwh": "10.4",
+        "supercharger_connectors": 67316
+      },
+      "25Q2": {
+        "auto": 16661,
+        "energy": 2789,
+        "services": 3046,
+        "revenue": 22496,
+        "gp": 3878,
+        "oi": 923,
+        "net_common": 1172,
+        "eps_dil": "0.33",
+        "cfo": 2540,
+        "capex": 2394,
+        "fcf": 146,
+        "auto_cost": 13795,
+        "energy_cost": 1943,
+        "services_cost": 2880,
+        "rd": 1589,
+        "regulatory_credits": 439,
+        "sbc": 635,
+        "deliveries": 384122,
+        "energy_gwh": "9.6",
+        "supercharger_connectors": 70228
+      },
+      "25Q3": {
+        "auto": 21205,
+        "energy": 3415,
+        "services": 3475,
+        "revenue": 28095,
+        "gp": 5054,
+        "oi": 1624,
+        "net_common": 1373,
+        "eps_dil": "0.39",
+        "cfo": 6238,
+        "capex": 2248,
+        "fcf": 3990,
+        "auto_cost": 17590,
+        "energy_cost": 2342,
+        "services_cost": 3109,
+        "rd": 1630,
+        "regulatory_credits": 417,
+        "sbc": 663,
+        "deliveries": 497099,
+        "energy_gwh": "12.5",
+        "supercharger_connectors": 73817
+      },
+      "25Q4": {
+        "auto": 17693,
+        "energy": 3837,
+        "services": 3371,
+        "revenue": 24901,
+        "gp": 5009,
+        "oi": 1409,
+        "net_common": 840,
+        "eps_dil": "0.24",
+        "cfo": 3813,
+        "capex": 2393,
+        "fcf": 1420,
+        "auto_cost": 14080,
+        "energy_cost": 2739,
+        "services_cost": 3073,
+        "rd": 1783,
+        "regulatory_credits": 542,
+        "sbc": 954,
+        "deliveries": 418227,
+        "energy_gwh": "14.2",
+        "supercharger_connectors": 77682
+      }
+    },
+    "TTM": {
+      "auto": 75003,
+      "energy": 12265,
+      "services": 16302,
+      "revenue": 103570,
+      "gp": 19974,
+      "oi": 3466,
+      "net_common": 3218,
+      "eps_dil": "0.91",
+      "cfo": 18710,
+      "capex": 15407,
+      "fcf": 3303,
+      "rd": 8861,
+      "sbc": 4300,
+      "regulatory_credits": 1181,
+      "auto_cost": 60699,
+      "energy_cost": 8621,
+      "services_cost": 14276,
+      "auto_gp": 14304,
+      "energy_gp": 3644,
+      "services_gp": 2026,
+      "deliveries": 1742908,
+      "energy_gwh": "50.2",
+      "auto_gm_pct": "19.071237",
+      "auto_share_pct": "72.417689",
+      "energy_gm_pct": "29.710558",
+      "energy_share_pct": "11.842232",
+      "services_gm_pct": "12.427923",
+      "services_share_pct": "15.740079",
+      "gm_pct": "19.285507",
+      "om_pct": "3.346529"
+    },
+    "9M26": {
+      "auto": 57310,
+      "energy": 8428,
+      "services": 12931,
+      "revenue": 78669,
+      "gp": 14965,
+      "oi": 2057,
+      "net_common": 2378,
+      "eps_dil": "0.67",
+      "cfo": 14897,
+      "capex": 13014,
+      "fcf": 1883,
+      "rd": 7078,
+      "sbc": 3346,
+      "regulatory_credits": 639,
+      "auto_cost": 46619,
+      "energy_cost": 5882,
+      "services_cost": 11203,
+      "auto_gp": 10691,
+      "energy_gp": 2546,
+      "services_gp": 1728,
+      "deliveries": 1324681,
+      "energy_gwh": 36
+    },
+    "9M25": {
+      "auto": 51833,
+      "energy": 8934,
+      "services": 9159,
+      "revenue": 69926,
+      "gp": 12085,
+      "oi": 2946,
+      "net_common": 2954,
+      "eps_dil": "0.84",
+      "cfo": 10934,
+      "capex": 6134,
+      "fcf": 4800,
+      "rd": 4628,
+      "sbc": 1871,
+      "regulatory_credits": 1451,
+      "deliveries": 1217902,
+      "energy_gwh": "32.5"
+    },
+    "Q3_26_bs": {
+      "cash": 17853,
+      "short_term_investments": 27594,
+      "cash_and_short_term_investments": 45447,
+      "debt_finlease_current": 1387,
+      "debt_finlease_noncurrent": 8136,
+      "operating_lease_current": 1075,
+      "operating_lease_noncurrent": 5847,
+      "stockholders_equity": 89289,
+      "noncontrolling_interests": 546,
+      "redeemable_noncontrolling_interests": 54,
+      "total_assets": 157517,
+      "total_liabilities": 67628,
+      "current_assets": 70402,
+      "current_liabilities": 40492,
+      "accounts_payable": 17239,
+      "inventory": 14092,
+      "property_plant_equipment_net": 50591,
+      "shares_compa_20261015": 3952757946,
+      "shares_basic_q3_millions": 3240,
+      "shares_diluted_q3_millions": 3541,
+      "debt_finance_leases": 9523,
+      "gross_debt_including_operating_leases": 16445,
+      "netcash_ex_operating_leases": 35924,
+      "netcash_including_operating_leases": 29002
+    },
+    "Q3_tariff_adjustment": {
+      "energy_cost_reduction": 526,
+      "automotive_cost_reduction": 260,
+      "energy_revenue_reduction": 339,
+      "net_gross_profit_benefit": 447,
+      "energy_reversed_revenue": 3220,
+      "energy_reversed_gp": 767,
+      "energy_reversed_gm_pct": "23.819876",
+      "auto_reversed_revenue": 20560,
+      "auto_reversed_gp": 3546,
+      "auto_reversed_gm_pct": "17.247082",
+      "auto_ex_credits_reversed_revenue": 20447,
+      "auto_ex_credits_reversed_gp": 3433,
+      "auto_ex_credits_reversed_gm_pct": "16.789749",
+      "group_reversed_revenue": 28385,
+      "group_reversed_gp": 5047,
+      "group_reversed_gm_pct": "17.780518",
+      "group_reversed_operating_profit": 271,
+      "group_reversed_om_pct": "0.95473"
+    }
+  },
+  "外部交叉核对的季度序列": {
+    "sources": {
+      "quarterly_revenue": "https://stockanalysis.com/stocks/tsla/financials/?p=quarterly&type=as-reported",
+      "quarterly_gross_profit": "https://www.stocknear.com/stocks/TSLA/metrics/gross-profit-by-product",
+      "trailing_gross_margin": "https://stockanalysis.com/stocks/tsla/metrics/gross-margin-by-segment/",
+      "annual": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+      "quarter": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+      "GAAP_Q3": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+      "GAAP_FY25": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm"
+    },
+    "quarters": [
+      "26Q3",
+      "26Q2",
+      "26Q1",
+      "25Q4",
+      "25Q3",
+      "25Q2",
+      "25Q1",
+      "24Q4"
+    ],
+    "stockanalysis": {
+      "auto_sales": [
+        20094,
+        20006,
+        15473,
+        16750,
+        20359,
+        15787,
+        12925,
+        18659
+      ],
+      "auto_lease": [
+        353,
+        364,
+        381,
+        401,
+        429,
+        435,
+        447,
+        447
+      ],
+      "reg_credits": [
+        113,
+        146,
+        380,
+        542,
+        417,
+        439,
+        595,
+        692
+      ],
+      "energy": [
+        2881,
+        3139,
+        2408,
+        3837,
+        3415,
+        2789,
+        2730,
+        3061
+      ],
+      "service": [
+        4605,
+        4581,
+        3745,
+        3371,
+        3475,
+        3046,
+        2638,
+        2848
+      ]
+    },
+    "stocknear": {
+      "auto_sales_gp": [
+        3520,
+        3140,
+        2860,
+        2880
+      ],
+      "auto_lease_gp": [
+        169,
+        177,
+        185,
+        195
+      ],
+      "energy_gp": [
+        954,
+        640,
+        952,
+        1100
+      ],
+      "services_gp": [
+        734,
+        648,
+        346,
+        298
+      ]
+    }
+  },
+  "历史财务工具输出": "============================================================\n交叉验证: FY2025收入 (Cross-Validation)\n============================================================\n  数据来源数: 3\n  参考中位数: 94,827.00 百万美元\n\n  ✅ Tesla 10-K          : 94,827.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis/S&P   : 94,827.00 百万美元  (偏差 0.00%)\n  ✅ Macrotrends(四舍五入)   : 94,830.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 94,827.00 百万美元\n\n============================================================\n交叉验证: FY2025归母净利 (Cross-Validation)\n============================================================\n  数据来源数: 3\n  参考中位数: 3,794.00 百万美元\n\n  ✅ Tesla 10-K          : 3,794.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis/S&P   : 3,794.00 百万美元  (偏差 0.00%)\n  ✅ Macrotrends         : 3,794.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 3,794.00 百万美元\n\n============================================================\n交叉验证: FY2025经营利润原报 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 4,355.00 百万美元\n\n  ✅ Tesla 10-K          : 4,355.00 百万美元  (偏差 0.00%)\n  ✅ Macrotrends         : 4,355.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 4,355.00 百万美元\n\n============================================================\n交叉验证: FY2026Q3归母净利 (Cross-Validation)\n============================================================\n  数据来源数: 3\n  参考中位数: 787.00 百万美元\n\n  ✅ Tesla 10-Q          : 787.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis/S&P   : 787.00 百万美元  (偏差 0.00%)\n  ✅ Macrotrends         : 787.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 787.00 百万美元\n\n============================================================\n交叉验证: TTM归母净利 (Cross-Validation)\n============================================================\n  数据来源数: 3\n  参考中位数: 3,218.00 百万美元\n\n  ✅ Tesla IR            : 3,218.00 百万美元  (偏差 0.00%)\n  ✅ Macrotrends         : 3,218.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis季度Net Income加总: 3,218.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 3,218.00 百万美元\n\n============================================================\n交叉验证: TTM营业利润原报 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 3,466.00 百万美元\n\n  ✅ Tesla官方季度表加总        : 3,466.00 百万美元  (偏差 0.00%)\n  ✅ Macrotrends         : 3,466.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 3,466.00 百万美元\n\n============================================================\n交叉验证: TTM营业收入 (Cross-Validation)\n============================================================\n  数据来源数: 3\n  参考中位数: 103,570.00 百万美元\n\n  ✅ Tesla官方季度表加总        : 103,570.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis/S&P   : 103,570.00 百万美元  (偏差 0.00%)\n  ✅ Macrotrends(四舍五入)   : 103,600.00 百万美元  (偏差 0.03%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 103,570.00 百万美元\n\n============================================================\n交叉验证: TTM自由现金流(含能源设备资本开支) (Cross-Validation)\n============================================================\n  数据来源数: 3\n  参考中位数: 3,303.00 百万美元\n\n  ✅ Tesla IR            : 3,303.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis/S&P   : 3,303.00 百万美元  (偏差 0.00%)\n  ✅ Macrotrends         : 3,303.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 3,303.00 百万美元\n\n============================================================\n交叉验证: 季度末现金+短期投资 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 45,447.00 百万美元\n\n  ✅ Tesla 10-Q          : 45,447.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis/S&P   : 45,447.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 45,447.00 百万美元\n\n============================================================\n交叉验证: 季度末有息负债及全部租赁 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 16,445.00 百万美元\n\n  ✅ Tesla 10-Q附注6-8     : 16,445.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis/S&P   : 16,445.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 16,445.00 百万美元\n\n============================================================\n交叉验证: 季度末净现金(含经营租赁) (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 29,002.00 百万美元\n\n  ✅ Tesla 10-Q附注6-8     : 29,002.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis/S&P   : 29,002.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 29,002.00 百万美元\n\n============================================================\n交叉验证: 当期普通股权益 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 89,289.00 百万美元\n\n  ✅ Tesla 10-Q          : 89,289.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis/S&P   : 89,289.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 89,289.00 百万美元\n\n============================================================\n交叉验证: Q3每股稀释加权股数(百万股) (Cross-Validation)\n============================================================\n  数据来源数: 3\n  参考中位数: 3,541.00 百万股\n\n  ✅ Tesla 10-Q          : 3,541.00 百万股  (偏差 0.00%)\n  ✅ StockAnalysis/S&P   : 3,541.00 百万股  (偏差 0.00%)\n  ✅ Macrotrends         : 3,541.00 百万股  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 3,541.00 百万股\n\n============================================================\n交叉验证: 近期发行普通股数(百万股) (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 3,951.38 百万股\n\n  ✅ Tesla 10-Q封面        : 3,952.76 百万股  (偏差 0.03%)\n  ✅ StockAnalysis(四舍五入) : 3,950.00 百万股  (偏差 0.03%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 3,951.38 百万股\n\n============================================================\n交叉验证: 11月27日正常收盘(美元) (Cross-Validation)\n============================================================\n  数据来源数: 3\n  参考中位数: 400.00 美元\n\n  ✅ StockAnalysis       : 400.00 美元  (偏差 0.00%)\n  ✅ Yahoo Finance       : 400.00 美元  (偏差 0.00%)\n  ✅ ChartExchange       : 400.00 美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 400.00 美元\n\n============================================================\n交叉验证: Q3三季度能源毛利 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 954.00 百万美元\n\n  ✅ Tesla 10-Q          : 954.00 百万美元  (偏差 0.00%)\n  ✅ Stocknear           : 954.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 954.00 百万美元\n\n============================================================\n交叉验证: Q3三季度服务毛利 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 734.00 百万美元\n\n  ✅ Tesla 10-Q收入减成本     : 734.00 百万美元  (偏差 0.00%)\n  ✅ Stocknear           : 734.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 734.00 百万美元\n\n============================================================\n交叉验证: TTM能源毛利率(%) (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 29.71 %\n\n  ✅ Tesla季报季度加总         : 29.71 %  (偏差 0.00%)\n  ✅ StockAnalysis/TipRanks: 29.71 %  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 29.71 %\n\n============================================================\n交叉验证: TTM汽车毛利率(%) (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 19.07 %\n\n  ✅ Tesla季报季度加总         : 19.07 %  (偏差 0.00%)\n  ✅ StockAnalysis/TipRanks: 19.07 %  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 19.07 %\n\n============================================================\n交叉验证: TTM服务毛利率(%) (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 12.43 %\n\n  ✅ Tesla季报季度加总         : 12.43 %  (偏差 0.01%)\n  ✅ StockAnalysis/TipRanks: 12.43 %  (偏差 0.01%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 12.43 %\n\n============================================================\n市值验算 (Market Cap Verification)\n============================================================\n  股价 (Price):       400.0 USD\n  总股本 (Shares):    3.95B\n  计算市值:           1.58T USD\n  报告市值:           1.58T USD\n  偏差:               0.01%\n\n  ✅ 验证通过, 偏差仅 0.01%\n\n============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: (526+260-339)/718*100\n  结果:   62.26\n  精确值: 62.25626740947076\n\n============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: (954-(526-339))/(2881+339)*100\n  结果:   23.82\n  精确值: 23.819875776397513\n\n============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: (718-(526+260-339))/(28046+339)*100\n  结果:   0.95\n  精确值: 0.9547296107098819\n\n============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: (20560-113-16754-260)/(20560-113)*100\n  结果:   16.79\n  精确值: 16.789749107448525\n\n============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: (20000-13014)\n  结果:   6,986.00\n  精确值: 6986\n\n============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: (1883/4800-1)*100\n  结果:   -60.77\n  精确值: -60.77083333333333\n\n============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: 400*3952757946/3218000000\n  结果:   491.33\n  精确值: 491.33100633934123\n",
+  "季度收入毛利工具输出": "============================================================\n交叉验证: 26Q3 auto (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 20,560.00 百万美元\n\n  ✅ Tesla IR            : 20,560.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis       : 20,560.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 20,560.00 百万美元\n\n============================================================\n交叉验证: 26Q3 auto_gp (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 3,804.00 百万美元\n\n  ✅ Tesla IR            : 3,806.00 百万美元  (偏差 0.05%)\n  ✅ Stocknear+积分        : 3,802.00 百万美元  (偏差 0.05%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 3,804.00 百万美元\n\n============================================================\n交叉验证: 26Q3 auto_gm_pct (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 18.50 %\n\n  ✅ Tesla IR            : 18.51 %  (偏差 0.05%)\n  ✅ Stocknear+StockAnalysis: 18.49 %  (偏差 0.05%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 18.50 %\n\n============================================================\n交叉验证: 26Q3 energy (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 2,881.00 百万美元\n\n  ✅ Tesla IR            : 2,881.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis       : 2,881.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 2,881.00 百万美元\n\n============================================================\n交叉验证: 26Q3 energy_gp (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 954.00 百万美元\n\n  ✅ Tesla IR            : 954.00 百万美元  (偏差 0.00%)\n  ✅ Stocknear           : 954.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 954.00 百万美元\n\n============================================================\n交叉验证: 26Q3 energy_gm_pct (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 33.11 %\n\n  ✅ Tesla IR            : 33.11 %  (偏差 0.00%)\n  ✅ Stocknear+StockAnalysis: 33.11 %  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 33.11 %\n\n============================================================\n交叉验证: 26Q3 services (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 4,605.00 百万美元\n\n  ✅ Tesla IR            : 4,605.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis       : 4,605.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 4,605.00 百万美元\n\n============================================================\n交叉验证: 26Q3 services_gp (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 734.00 百万美元\n\n  ✅ Tesla IR            : 734.00 百万美元  (偏差 0.00%)\n  ✅ Stocknear           : 734.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 734.00 百万美元\n\n============================================================\n交叉验证: 26Q3 services_gm_pct (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 15.94 %\n\n  ✅ Tesla IR            : 15.94 %  (偏差 0.00%)\n  ✅ Stocknear+StockAnalysis: 15.94 %  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 15.94 %\n\n============================================================\n交叉验证: 26Q2 auto (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 20,516.00 百万美元\n\n  ✅ Tesla IR            : 20,516.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis       : 20,516.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 20,516.00 百万美元\n\n============================================================\n交叉验证: 26Q2 auto_gp (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 3,463.00 百万美元\n\n  ✅ Tesla IR            : 3,463.00 百万美元  (偏差 0.00%)\n  ✅ Stocknear+积分        : 3,463.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 3,463.00 百万美元\n\n============================================================\n交叉验证: 26Q2 auto_gm_pct (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 16.88 %\n\n  ✅ Tesla IR            : 16.88 %  (偏差 0.00%)\n  ✅ Stocknear+StockAnalysis: 16.88 %  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 16.88 %\n\n============================================================\n交叉验证: 26Q2 energy (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 3,139.00 百万美元\n\n  ✅ Tesla IR            : 3,139.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis       : 3,139.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 3,139.00 百万美元\n\n============================================================\n交叉验证: 26Q2 energy_gp (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 640.00 百万美元\n\n  ✅ Tesla IR            : 640.00 百万美元  (偏差 0.00%)\n  ✅ Stocknear           : 640.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 640.00 百万美元\n\n============================================================\n交叉验证: 26Q2 energy_gm_pct (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 20.39 %\n\n  ✅ Tesla IR            : 20.39 %  (偏差 0.00%)\n  ✅ Stocknear+StockAnalysis: 20.39 %  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 20.39 %\n\n============================================================\n交叉验证: 26Q2 services (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 4,581.00 百万美元\n\n  ✅ Tesla IR            : 4,581.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis       : 4,581.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 4,581.00 百万美元\n\n============================================================\n交叉验证: 26Q2 services_gp (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 648.00 百万美元\n\n  ✅ Tesla IR            : 648.00 百万美元  (偏差 0.00%)\n  ✅ Stocknear           : 648.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 648.00 百万美元\n\n============================================================\n交叉验证: 26Q2 services_gm_pct (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 14.15 %\n\n  ✅ Tesla IR            : 14.15 %  (偏差 0.00%)\n  ✅ Stocknear+StockAnalysis: 14.15 %  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 14.15 %\n\n============================================================\n交叉验证: 26Q1 auto (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 16,234.00 百万美元\n\n  ✅ Tesla IR            : 16,234.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis       : 16,234.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 16,234.00 百万美元\n\n============================================================\n交叉验证: 26Q1 auto_gp (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 3,423.50 百万美元\n\n  ✅ Tesla IR            : 3,422.00 百万美元  (偏差 0.04%)\n  ✅ Stocknear+积分        : 3,425.00 百万美元  (偏差 0.04%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 3,423.50 百万美元\n\n============================================================\n交叉验证: 26Q1 auto_gm_pct (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 21.09 %\n\n  ✅ Tesla IR            : 21.08 %  (偏差 0.04%)\n  ✅ Stocknear+StockAnalysis: 21.10 %  (偏差 0.04%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 21.09 %\n\n============================================================\n交叉验证: 26Q1 energy (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 2,408.00 百万美元\n\n  ✅ Tesla IR            : 2,408.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis       : 2,408.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 2,408.00 百万美元\n\n============================================================\n交叉验证: 26Q1 energy_gp (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 952.00 百万美元\n\n  ✅ Tesla IR            : 952.00 百万美元  (偏差 0.00%)\n  ✅ Stocknear           : 952.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 952.00 百万美元\n\n============================================================\n交叉验证: 26Q1 energy_gm_pct (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 39.53 %\n\n  ✅ Tesla IR            : 39.53 %  (偏差 0.00%)\n  ✅ Stocknear+StockAnalysis: 39.53 %  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 39.53 %\n\n============================================================\n交叉验证: 26Q1 services (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 3,745.00 百万美元\n\n  ✅ Tesla IR            : 3,745.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis       : 3,745.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 3,745.00 百万美元\n\n============================================================\n交叉验证: 26Q1 services_gp (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 346.00 百万美元\n\n  ✅ Tesla IR            : 346.00 百万美元  (偏差 0.00%)\n  ✅ Stocknear           : 346.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 346.00 百万美元\n\n============================================================\n交叉验证: 26Q1 services_gm_pct (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 9.24 %\n\n  ✅ Tesla IR            : 9.24 %  (偏差 0.00%)\n  ✅ Stocknear+StockAnalysis: 9.24 %  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 9.24 %\n\n============================================================\n交叉验证: 25Q4 auto (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 17,693.00 百万美元\n\n  ✅ Tesla IR            : 17,693.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis       : 17,693.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 17,693.00 百万美元\n\n============================================================\n交叉验证: 25Q4 auto_gp (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 3,615.00 百万美元\n\n  ✅ Tesla IR            : 3,613.00 百万美元  (偏差 0.06%)\n  ✅ Stocknear+积分        : 3,617.00 百万美元  (偏差 0.06%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 3,615.00 百万美元\n\n============================================================\n交叉验证: 25Q4 auto_gm_pct (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 20.43 %\n\n  ✅ Tesla IR            : 20.42 %  (偏差 0.06%)\n  ✅ Stocknear+StockAnalysis: 20.44 %  (偏差 0.06%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 20.43 %\n\n============================================================\n交叉验证: 25Q4 energy (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 3,837.00 百万美元\n\n  ✅ Tesla IR            : 3,837.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis       : 3,837.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 3,837.00 百万美元\n\n============================================================\n交叉验证: 25Q4 energy_gp (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 1,099.00 百万美元\n\n  ✅ Tesla IR            : 1,098.00 百万美元  (偏差 0.09%)\n  ✅ Stocknear           : 1,100.00 百万美元  (偏差 0.09%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 1,099.00 百万美元\n\n============================================================\n交叉验证: 25Q4 energy_gm_pct (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 28.64 %\n\n  ✅ Tesla IR            : 28.62 %  (偏差 0.09%)\n  ✅ Stocknear+StockAnalysis: 28.67 %  (偏差 0.09%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 28.64 %\n\n============================================================\n交叉验证: 25Q4 services (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 3,371.00 百万美元\n\n  ✅ Tesla IR            : 3,371.00 百万美元  (偏差 0.00%)\n  ✅ StockAnalysis       : 3,371.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 3,371.00 百万美元\n\n============================================================\n交叉验证: 25Q4 services_gp (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 298.00 百万美元\n\n  ✅ Tesla IR            : 298.00 百万美元  (偏差 0.00%)\n  ✅ Stocknear           : 298.00 百万美元  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 298.00 百万美元\n\n============================================================\n交叉验证: 25Q4 services_gm_pct (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 8.84 %\n\n  ✅ Tesla IR            : 8.84 %  (偏差 0.00%)\n  ✅ Stocknear+StockAnalysis: 8.84 %  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 8.84 %\n",
+  "估值模型": {
+    "units": "USD billions and USD per share; probabilities, growth rates and returns in decimals; multiples in times",
+    "share_count": "3952757946",
+    "reference_price": "400",
+    "equity_discount_rate": "0.10",
+    "steady_state_incremental_roic": "0.15",
+    "treasury_10y": "0.0494",
+    "terminal_growth_rates": [
+      "0.01",
+      "0.025",
+      "0.04"
+    ],
+    "scenario_weights": [
+      "0.35",
+      "0.45",
+      "0.20"
+    ],
+    "three_year_exit_pe": [
+      "25",
+      "45",
+      "70"
+    ],
+    "incremental_dilution": "0.01",
+    "three_year_earnings_lines": [
+      "auto and services including existing software",
+      "energy",
+      "incremental software and mobility",
+      "net corporate and other"
+    ],
+    "ten_year_earnings_lines": [
+      "auto and services including existing software",
+      "energy",
+      "incremental software and mobility",
+      "Optimus",
+      "net corporate and other"
+    ],
+    "case_order": [
+      "bear",
+      "base",
+      "bull"
+    ],
+    "cap_bn": "1581.1031784",
+    "earnings29_bn": [
+      "4.44",
+      "13.10",
+      "34.00"
+    ],
+    "EPS29": [
+      "1.09023125515683710390703681876372556165053",
+      "3.21667329787265001377977079410018127423918",
+      "8.34861771966947331820703870224474529191849"
+    ],
+    "eps_growth_3": [
+      "0.10224364354344783875751875010732859263522",
+      "0.58090962966927163986164205189109218980842",
+      "1.17258237480614118653411431932571605853346"
+    ],
+    "p29": [
+      "27.2557813789209275976759204690931390412632",
+      "144.750298404269250620089685734508157340763",
+      "584.403240376863132274492709157132170434294"
+    ],
+    "PV": [
+      "20.4776719601209072860074533952615620144727",
+      "108.753041626047521127039583572132349617403",
+      "439.070804189979813880159811538040699049056"
+    ],
+    "CAGR3": [
+      "-0.591555660291445760345691225147173623023883",
+      "-0.287387954989285864467511566521744569239076",
+      "0.13470823836852545306851671174911209560131"
+    ],
+    "earnings36_bn": [
+      "6.00",
+      "35.00",
+      "120.00"
+    ],
+    "terminal_pe": [
+      "10.3703703703703703703703703703703703703704",
+      "11.1111111111111111111111111111111111111111",
+      "12.2222222222222222222222222222222222222222"
+    ],
+    "IRR10": [
+      "-0.286400045988914983932022529320693250791817",
+      "-0.140866414809445839121528736211679010765696",
+      "-0.017484904070756285933967542549251195179341"
+    ],
+    "flip": {
+      ".08": "-0.140146889042299257201712565678760154524348",
+      ".09": "-0.154836886637211399514829314215265537096727",
+      ".10": "-0.167126883574522129167689325067348431657567",
+      ".11": "-0.177682458984905850890730453393950447354223",
+      ".12": "-0.186924617588870771424312469010311678216447"
+    },
+    "reverse": {
+      "3.303": {
+        "growth": "0.53525007830625777484579483987490468263543",
+        "cash10_bn": "240.270170047325346420026230022695453670655",
+        "terminal_pv_share": "0.800710261896338026142541726170203899085040",
+        "reconstruction": "1581.10317839999999999999999999999999999999"
+      },
+      "6.220": {
+        "growth": "0.436342072769329153321900419465625263588286",
+        "cash10_bn": "232.471224477633127713235361558801865787354",
+        "terminal_pv_share": "0.774719953784459047269064622672575812087198",
+        "reconstruction": "1581.10317840000000000000000000000000000007"
+      }
+    },
+    "multiples": {
+      "pe_eps": "439.560439560439560439560439560439560439560",
+      "pe_common": "491.331006339341205717837165941578620261032",
+      "fcf_yield_pct": "0.208904772637449022283237983022196421637400",
+      "pb": "17.7077039545744716594429325000839969089138",
+      "ps": "15.2660343574394129574201023462392584725307",
+      "pfcf": "478.687005267938237965485921889191643960036",
+      "ev_no_min": "14.9860111847059959447716520227865211933958",
+      "ev_inc_min": "14.9918043680602491068842328859708409771169",
+      "netcash_nolease": "35.924"
+    },
+    "other": {
+      "required29_45": "48.1825604291417237866666666666666666666667",
+      "required29_70": "30.9745031330196795771428571428571428571429",
+      "bull_premium": "0.09767701047494953470039952884510174762264",
+      "bull_total": "0.46100810094215783068623177289283042608574",
+      "buy_price": "81.5647812195356408452796876790992622130522",
+      "pv_weighted": "143.920214755759664833302383603409243842708",
+      "normalized_eps": "0.814115117586813144059896856633882028252079",
+      "economic_base_value_legs": [
+        "62.2631917706378937750226623504574520710322",
+        "24.9052767082551575100090649401829808284128",
+        "29.8863320499061890120108779282195769940954",
+        "-8.30175890275171917000302164672766027613764"
+      ],
+      "shares3_bn": "4.072530464521746",
+      "req_profit36_at_base": "404.047579130044449792909485596560000000000",
+      "software_subs_m": "12",
+      "rides_m_per_day": "3.28767123287671232876712328767123287671233",
+      "Q3_net_refund_pct": "62.2562674094707520891364902506963788300836",
+      "inv_q4_floor_m": "6986",
+      "standardized_oi_diff": "109.470752089136490250696378830083565459610",
+      "spacex_september_fair_value_per_share": "0.724810382811131030991797543274105659087074"
+    },
+    "assumptions29": [
+      [
+        [
+          "100",
+          ".04"
+        ],
+        [
+          "18",
+          ".08"
+        ],
+        [
+          "1",
+          "0"
+        ],
+        [
+          "-1",
+          "1"
+        ]
+      ],
+      [
+        [
+          "125",
+          ".06"
+        ],
+        [
+          "25",
+          ".12"
+        ],
+        [
+          "12",
+          ".30"
+        ],
+        [
+          "-1",
+          "1"
+        ]
+      ],
+      [
+        [
+          "150",
+          ".08"
+        ],
+        [
+          "40",
+          ".15"
+        ],
+        [
+          "50",
+          ".35"
+        ],
+        [
+          "-1.5",
+          "1"
+        ]
+      ]
+    ],
+    "assumptions36": [
+      [
+        [
+          "100",
+          ".03"
+        ],
+        [
+          "40",
+          ".10"
+        ],
+        [
+          "3",
+          ".30"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "-1.9",
+          "1"
+        ]
+      ],
+      [
+        [
+          "180",
+          ".06"
+        ],
+        [
+          "100",
+          ".12"
+        ],
+        [
+          "40",
+          ".35"
+        ],
+        [
+          "10",
+          ".20"
+        ],
+        [
+          "-3.8",
+          "1"
+        ]
+      ],
+      [
+        [
+          "300",
+          ".08"
+        ],
+        [
+          "180",
+          ".15"
+        ],
+        [
+          "150",
+          ".40"
+        ],
+        [
+          "80",
+          ".20"
+        ],
+        [
+          "-7",
+          "1"
+        ]
+      ]
+    ]
+  },
+  "估值工具逐项输出": {
+    "终值检查": "========================================================================\n估值口径准出检查   币种=USD   r=10.00%   ROIC=15%   g=1.0%/2.5%/4.0%\n========================================================================\n\n【C1】币种一致性 — r 与 g 必须用同一个币种\n     USD 口径基准：美国10年期国债 4.70% + 中国总ERP 5.18%（含1.01%国别溢价）\n     r 合理区间 [9.0%, 11.5%]   g 上限 4.0%   Rf 4.70%\n     → ✓ 通过\n\n【C2】分母宽度 — r-g 至少 5 个百分点\n     悲观  g= 1.0%  r-g= 9.0pct  PE=     10.4x  g+0.5pct → 10.6x (+2%)  \n     基准  g= 2.5%  r-g= 7.5pct  PE=     11.1x  g+0.5pct → 11.4x (+3%)  \n     乐观  g= 4.0%  r-g= 6.0pct  PE=     12.2x  g+0.5pct → 12.7x (+4%)  \n     → ✓ 通过\n\n【C3】离散风险归属 — 退市/VIE/地缘/监管必须归情景，不得进 r 或 β\n     ✓ 自动驾驶停运 → 情景\n     ✓ 电池与贸易限制 → 情景\n     ⚠ 关联交易换股条款 → 未建模\n     β = 1.0（默认值，无需理由）\n     → ✓ 通过\n\n========================================================================\n⚠ C3: 「关联交易换股条款」未建模，必须写进报告的「限制」章节\n\n【准出】三条硬约束全部通过，可以把估值写进报告。\n       但上述 1 条警告必须在报告里显式写出。",
+    "市值核验": "============================================================\n市值验算 (Market Cap Verification)\n============================================================\n  股价 (Price):       400.0 USD\n  总股本 (Shares):    3.95B\n  计算市值:           1.58T USD\n  报告市值:           1.58T USD\n  偏差:               0.00%\n\n  ✅ 验证通过, 偏差仅 0.00%",
+    "收盘价": "============================================================\n交叉验证: 收盘价 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 400.00 USD\n\n  ✅ Yahoo Finance       : 400.00 USD  (偏差 0.00%)\n  ✅ StockAnalysis       : 400.00 USD  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 400.00 USD",
+    "普通股本": "============================================================\n交叉验证: 普通股本 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 3.95B 股\n\n  ✅ SEC 10-Q            : 3.95B 股  (偏差 0.00%)\n  ✅ YCharts（取整）         : 3.95B 股  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 3.95B 股",
+    "马斯克受益普通股数量": "============================================================\n交叉验证: 马斯克受益普通股数量 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 699.58M 股\n\n  ✅ Tesla 2026委托书 9月末   : 699.58M 股  (偏差 0.00%)\n  ✅ Musk 6月本人13G/A      : 699.58M 股  (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 699.58M 股",
+    "9月末马斯克实益持股比例": "============================================================\n交叉验证: 9月末马斯克实益持股比例 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 19.81 %\n\n  ✅ SEC 2026委托书         : 19.80 %  (偏差 0.06%)\n  ✅ 9月底分子分母复算           : 19.82 %  (偏差 0.06%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 19.81 %",
+    "每股估值": "============================================================\n估值指标验算 (Valuation Verification)\n============================================================\n  当前股价: 400.0\n\n  PE (TTM):  400.0 / 0.91 = 439.56x\n  盈利收益率: 0.23%\n  PB:        400.0 / 22.589038139903344 = 17.71x\n  ROE:       0.91 / 22.589038139903344 = 4.03%\n  P/FCF:     400.0 / 0.8356190905497961 = 478.69x\n  FCF Yield: 0.21%\n  股息率:    0.0 / 400.0 = 0.00%\n  PS:        400.0 / 26.20195858560169 = 15.27x\n\n  ✅ 以上指标均使用精确十进制计算, 无浮点误差",
+    "三年情景": "============================================================\n三情景估值模型 (Three-Scenario Valuation)\n============================================================\n  当前股价: 400.0 USD\n  当前EPS:  0.8141151175868131\n  预测期:   3年\n\n  情景                年增速     目标PE      目标EPS       目标股价      涨跌幅\n  ------------ -------- -------- ---------- ---------- --------\n  乐观 (Bull)        117%      70x       8.35     584.4   +46.1%\n  中性 (Base)         58%      45x       3.22     144.8   -63.8%\n  悲观 (Bear)         10%      25x       1.09      27.3   -93.2%\n\n  ✅ 所有计算使用精确十进制, 结果可审计复现",
+    "终值倍数0": "PE(终值) = (1 - g/ROIC) / (r - g)\n\n  ROIC = 15.0%   g = 1.00%   r = 10.00%\n\n  留存率 g/ROIC   = 0.0100 / 0.15 = 0.0667  (6.7%)\n  分子 1 - 留存率 = 0.9333                    （即派息率 93.3%）\n  分母 r - g      = 0.1000 - 0.0100 = 0.0900  (9.0pct)\n\n  退出 PE = 0.9333 / 0.0900 = 10.4x",
+    "十年年化0": "IRR = (2036市值 / 今日市值)^(1/10) - 1 + 股息率 - 稀释率\n\n  2036 市值 = 6 x 10.4x = 62\n  今日市值 = 1,581\n  总倍数   = 0.0394\n  几何年化 = -27.64%\n  股息-稀释 = -1.00%\n\n  IRR = -28.64%",
+    "终值倍数1": "PE(终值) = (1 - g/ROIC) / (r - g)\n\n  ROIC = 15.0%   g = 2.50%   r = 10.00%\n\n  留存率 g/ROIC   = 0.0250 / 0.15 = 0.1667  (16.7%)\n  分子 1 - 留存率 = 0.8333                    （即派息率 83.3%）\n  分母 r - g      = 0.1000 - 0.0250 = 0.0750  (7.5pct)\n\n  退出 PE = 0.8333 / 0.0750 = 11.1x",
+    "十年年化1": "IRR = (2036市值 / 今日市值)^(1/10) - 1 + 股息率 - 稀释率\n\n  2036 市值 = 35 x 11.1x = 389\n  今日市值 = 1,581\n  总倍数   = 0.2460\n  几何年化 = -13.09%\n  股息-稀释 = -1.00%\n\n  IRR = -14.09%",
+    "终值倍数2": "PE(终值) = (1 - g/ROIC) / (r - g)\n\n  ROIC = 15.0%   g = 4.00%   r = 10.00%\n\n  留存率 g/ROIC   = 0.0400 / 0.15 = 0.2667  (26.7%)\n  分子 1 - 留存率 = 0.7333                    （即派息率 73.3%）\n  分母 r - g      = 0.1000 - 0.0400 = 0.0600  (6.0pct)\n\n  退出 PE = 0.7333 / 0.0600 = 12.2x",
+    "十年年化2": "IRR = (2036市值 / 今日市值)^(1/10) - 1 + 股息率 - 稀释率\n\n  2036 市值 = 120 x 12.2x = 1,467\n  今日市值 = 1,581\n  总倍数   = 0.9276\n  几何年化 = -0.75%\n  股息-稀释 = -1.00%\n\n  IRR = -1.75%",
+    "敏感性.02": "Tesla  |  基准 r = 10.00%   Δr = ±2pp   币种 USD   g平移 +0.0%   Rf = 4.94%   持有期 10 年\n币种合理区间：r ∈ [9.0%, 11.5%]（同 audit C1）；区间外档位仅供参考，不参与翻转判定。\n判定规则：期望 IRR ≥ r → 通过仓位压力测试；否则未通过。\n角色：十年模型 = 仓位压力测试，不是买入/持有/回避的唯一否决票。\n\n档位               r       期望IRR        相对 r      压力测试\n------------------------------------------------------\nr−2pp        8.00%     -14.01%    -22.01pp  未通过（区间外，仅供参考）\n基准 r        10.00%     -16.71%    -26.71pp  未通过\nr+2pp       12.00%     -18.69%    -30.69pp  未通过（区间外，仅供参考）\n------------------------------------------------------\n\n【稳定】Δr±2pp 区间内压力测试始终未通过——相对折现率扰动更稳健。\n        注意：两侧档位都在区间外，区间内只有基准一档参与判定；可用更小的 --delta 在区间内复核。\n        未通过仍只约束仓位，不自动等于回避；须与其他五个维度并列决策。\n\n提醒：禁止为迎合买入结论而把 r 调出币种合理区间；敏感性是为了一致性审计，不是为了「调低 r 去买」。",
+    "敏感性.01": "Tesla  |  基准 r = 10.00%   Δr = ±1pp   币种 USD   g平移 +0.0%   Rf = 4.94%   持有期 10 年\n币种合理区间：r ∈ [9.0%, 11.5%]（同 audit C1）；区间外档位仅供参考，不参与翻转判定。\n判定规则：期望 IRR ≥ r → 通过仓位压力测试；否则未通过。\n角色：十年模型 = 仓位压力测试，不是买入/持有/回避的唯一否决票。\n\n档位               r       期望IRR        相对 r      压力测试\n------------------------------------------------------\nr−1pp        9.00%     -15.48%    -24.48pp  未通过\n基准 r        10.00%     -16.71%    -26.71pp  未通过\nr+1pp       11.00%     -17.77%    -28.77pp  未通过\n------------------------------------------------------\n\n【稳定】Δr±1pp 区间内压力测试始终未通过——相对折现率扰动更稳健。\n        未通过仍只约束仓位，不自动等于回避；须与其他五个维度并列决策。\n\n提醒：禁止为迎合买入结论而把 r 调出币种合理区间；敏感性是为了一致性审计，不是为了「调低 r 去买」。",
+    "反向DCF复核3.303": "============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: 3.303*(1+0.53525007830625777484579483987490468263543)**1/(1+0.10)**1+3.303*(1+0.53525007830625777484579483987490468263543)**2/(1+0.10)**2+3.303*(1+0.53525007830625777484579483987490468263543)**3/(1+0.10)**3+3.303*(1+0.53525007830625777484579483987490468263543)**4/(1+0.10)**4+3.303*(1+0.53525007830625777484579483987490468263543)**5/(1+0.10)**5+3.303*(1+0.53525007830625777484579483987490468263543)**6/(1+0.10)**6+3.303*(1+0.53525007830625777484579483987490468263543)**7/(1+0.10)**7+3.303*(1+0.53525007830625777484579483987490468263543)**8/(1+0.10)**8+3.303*(1+0.53525007830625777484579483987490468263543)**9/(1+0.10)**9+3.303*(1+0.53525007830625777484579483987490468263543)**10/(1+0.10)**10+3.303*(1+0.53525007830625777484579483987490468263543)**10*(1+0.025)/(0.10-0.025)/(1+0.10)**10\n  结果:   1,581.10\n  精确值: 1581.1031783999997",
+    "反向DCF复核6.220": "============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: 6.220*(1+0.436342072769329153321900419465625263588286)**1/(1+0.10)**1+6.220*(1+0.436342072769329153321900419465625263588286)**2/(1+0.10)**2+6.220*(1+0.436342072769329153321900419465625263588286)**3/(1+0.10)**3+6.220*(1+0.436342072769329153321900419465625263588286)**4/(1+0.10)**4+6.220*(1+0.436342072769329153321900419465625263588286)**5/(1+0.10)**5+6.220*(1+0.436342072769329153321900419465625263588286)**6/(1+0.10)**6+6.220*(1+0.436342072769329153321900419465625263588286)**7/(1+0.10)**7+6.220*(1+0.436342072769329153321900419465625263588286)**8/(1+0.10)**8+6.220*(1+0.436342072769329153321900419465625263588286)**9/(1+0.10)**9+6.220*(1+0.436342072769329153321900419465625263588286)**10/(1+0.10)**10+6.220*(1+0.436342072769329153321900419465625263588286)**10*(1+0.025)/(0.10-0.025)/(1+0.10)**10\n  结果:   1,581.10\n  精确值: 1581.103178399997",
+    "SpaceX存量持股每股账面价值": "============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: 2865000000/3952757946\n  结果:   0.72\n  精确值: 0.7248103828111311"
+  },
+  "工具输出阅读说明": [
+    "每股估值工具自动输出的ROE混用稀释EPS及按法定股本算出的BVPS，本文取用PE、PB、PS和FCF收益率，不采用这项ROE。",
+    "terminal_value.py自带历史利率和ERP说明，本研究实际使用2026-11-27美元10年期国债4.94%与研究风险补偿5.06个百分点。",
+    "三年利润/十年利润的每项输入均为作者假设。reverse为对起始股权现金流的恒定增长率二分反解，对应公式在报告。"
+  ],
+  "数据抽检": {
+    "识别数": 206,
+    "抽样比例": 0.15,
+    "抽样上限": 30,
+    "随机种子": 20261130,
+    "事实及基于事实派生的比率": 19,
+    "模型计算": 7,
+    "模型假设": 4,
+    "判决": {
+      "verdict": "PASS",
+      "pass_count": 30,
+      "warn_count": 0,
+      "fail_count": 0,
+      "total": 30,
+      "fail_items": [],
+      "warn_items": []
+    },
+    "条目": [
+      {
+        "id": 1,
+        "label": "总收入 · 2021",
+        "reported_value": 53823.0,
+        "unit": "",
+        "line_number": 17,
+        "raw_text": "| 总收入 | 53,823 | 81,462 | 96,773 | 97,690 | 94,827 | 103,570 |",
+        "fetched_value": 53823.0,
+        "fetched_source": "Tesla 五年历史汇总",
+        "fetched_value2": 53823.0,
+        "fetched_source2": "StockAnalysis/S&P 原始网页收入及现金流",
+        "classification": "historical",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+          "https://stockanalysis.com/stocks/tsla/financials/"
+        ],
+        "interpretation": ""
+      },
+      {
+        "id": 15,
+        "label": "营业利润 · 2023",
+        "reported_value": 8891.0,
+        "unit": "",
+        "line_number": 19,
+        "raw_text": "| 营业利润 | 6,523 | 13,656 | 8,891 | 7,076 | 4,355 | 3,466 |",
+        "fetched_value": 8891.0,
+        "fetched_source": "Tesla 五年历史汇总",
+        "fetched_value2": 8891.0,
+        "fetched_source2": "StockAnalysis/S&P 损益表相同项目",
+        "classification": "historical",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+          "https://stockanalysis.com/stocks/tsla/financials/income-statement/"
+        ],
+        "interpretation": ""
+      },
+      {
+        "id": 24,
+        "label": "营业利润率 · TTM／最近季末",
+        "reported_value": 3.35,
+        "unit": "%",
+        "line_number": 20,
+        "raw_text": "| 营业利润率 | 12.12% | 16.76% | 9.19% | 7.24% | 4.59% | 3.35% |",
+        "fetched_value": 3.3465289176402435,
+        "fetched_source": "Tesla 四季度滚动及对照季报，营业利润 / 营收",
+        "fetched_value2": 3.3465289176402435,
+        "fetched_source2": "Macrotrends TTM营业利润3,466 / StockAnalysis营收",
+        "classification": "historical_derived",
+        "sources": [
+          "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+          "https://www.macrotrends.net/stocks/charts/TSLA/tesla/operating-income",
+          "https://stockanalysis.com/stocks/tsla/financials/income-statement/"
+        ],
+        "interpretation": ""
+      },
+      {
+        "id": 19,
+        "label": "营业利润率 · 2021",
+        "reported_value": 12.12,
+        "unit": "%",
+        "line_number": 20,
+        "raw_text": "| 营业利润率 | 12.12% | 16.76% | 9.19% | 7.24% | 4.59% | 3.35% |",
+        "fetched_value": 12.119354179440016,
+        "fetched_source": "Tesla 五年历史汇总",
+        "fetched_value2": 12.12,
+        "fetched_source2": "StockAnalysis/S&P 损益表相同项目",
+        "classification": "historical_derived",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+          "https://stockanalysis.com/stocks/tsla/financials/income-statement/"
+        ],
+        "interpretation": ""
+      },
+      {
+        "id": 26,
+        "label": "归母净利润 · 2022",
+        "reported_value": 12556.0,
+        "unit": "",
+        "line_number": 21,
+        "raw_text": "| 归母净利润 | 5,519 | 12,556 | 14,997 | 7,091 | 3,794 | 3,218 |",
+        "fetched_value": 12556.0,
+        "fetched_source": "Tesla 五年历史汇总",
+        "fetched_value2": 12556.0,
+        "fetched_source2": "StockAnalysis/S&P 损益表相同项目 Net Income 行",
+        "classification": "historical",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+          "https://stockanalysis.com/stocks/tsla/financials/income-statement/"
+        ],
+        "interpretation": ""
+      },
+      {
+        "id": 36,
+        "label": "经营现金流 · TTM／最近季末",
+        "reported_value": 18710.0,
+        "unit": "",
+        "line_number": 22,
+        "raw_text": "| 经营现金流 | 11,497 | 14,724 | 13,256 | 14,923 | 14,747 | 18,710 |",
+        "fetched_value": 18710.0,
+        "fetched_source": "Tesla 四季度滚动及对照季报",
+        "fetched_value2": 18710.0,
+        "fetched_source2": "StockAnalysis/S&P 原始网页收入及现金流",
+        "classification": "historical",
+        "sources": [
+          "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+          "https://stockanalysis.com/stocks/tsla/financials/cash-flow/"
+        ],
+        "interpretation": ""
+      },
+      {
+        "id": 44,
+        "label": "自由现金流 · 2022",
+        "reported_value": 7561.0,
+        "unit": "",
+        "line_number": 24,
+        "raw_text": "| 自由现金流 | 4,983 | 7,561 | 4,357 | 3,581 | 6,220 | 3,303 |",
+        "fetched_value": 7561.0,
+        "fetched_source": "Tesla 五年历史汇总",
+        "fetched_value2": 7561.0,
+        "fetched_source2": "StockAnalysis/S&P 原始网页收入及现金流",
+        "classification": "historical",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+          "https://stockanalysis.com/stocks/tsla/financials/cash-flow/"
+        ],
+        "interpretation": ""
+      },
+      {
+        "id": 53,
+        "label": "期末现金及短期投资 · 2025",
+        "reported_value": 44059.0,
+        "unit": "",
+        "line_number": 25,
+        "raw_text": "| 期末现金及短期投资 | 17,707 | 22,185 | 29,094 | 36,563 | 44,059 | 45,447 |",
+        "fetched_value": 44059.0,
+        "fetched_source": "Tesla 五年历史汇总",
+        "fetched_value2": 44059.0,
+        "fetched_source2": "StockAnalysis/S&P 原始网页收入及现金流",
+        "classification": "historical",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+          "https://stockanalysis.com/stocks/tsla/financials/"
+        ],
+        "interpretation": ""
+      },
+      {
+        "id": 61,
+        "label": "汽车收入同比 · 2025Q4",
+        "reported_value": -10.63,
+        "unit": "%",
+        "line_number": 38,
+        "raw_text": "| 汽车收入同比 | -9.79% | -10.63% | +16.23% | +23.14% | -3.04% |",
+        "fetched_value": -10.632387,
+        "fetched_source": "Tesla 五年历史汇总",
+        "fetched_value2": -10.632387109809072,
+        "fetched_source2": "StockAnalysis/Fiscal.ai 当期及上年同期收入",
+        "classification": "historical_derived",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/exhibit991.htm",
+          "https://stockanalysis.com/stocks/tsla/financials/?p=quarterly&type=as-reported"
+        ],
+        "interpretation": ""
+      },
+      {
+        "id": 68,
+        "label": "汽车毛利率 · 2026Q2",
+        "reported_value": 16.88,
+        "unit": "%",
+        "line_number": 39,
+        "raw_text": "| 汽车毛利率 | 17.78% | 20.42% | 21.08% | 16.88% | 18.51% |",
+        "fetched_value": 16.879509,
+        "fetched_source": "Tesla 四季度滚动及对照季报",
+        "fetched_value2": 16.879508676155197,
+        "fetched_source2": "Stocknear汽车销售+租赁毛利，加积分，再除分类收入",
+        "classification": "historical_derived",
+        "sources": [
+          "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+          "https://www.stocknear.com/stocks/TSLA/metrics/gross-profit-by-product",
+          "https://stockanalysis.com/stocks/tsla/financials/?p=quarterly&type=as-reported"
+        ],
+        "interpretation": "Stocknear以百万美元显示四舍五入后的行项目"
+      },
+      {
+        "id": 77,
+        "label": "能源收入同比 · 2026Q1",
+        "reported_value": -11.79,
+        "unit": "%",
+        "line_number": 41,
+        "raw_text": "| 能源收入同比 | +26.62% | +25.35% | -11.79% | +12.55% | -15.64% |",
+        "fetched_value": -11.794872,
+        "fetched_source": "Tesla 四季度滚动及对照季报",
+        "fetched_value2": -11.794871794871796,
+        "fetched_source2": "StockAnalysis/Fiscal.ai 当期及上年同期收入",
+        "classification": "historical_derived",
+        "sources": [
+          "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+          "https://stockanalysis.com/stocks/tsla/financials/?p=quarterly&type=as-reported"
+        ],
+        "interpretation": ""
+      },
+      {
+        "id": 80,
+        "label": "能源毛利率 · 2025 全年",
+        "reported_value": 29.77,
+        "unit": "%",
+        "line_number": 42,
+        "raw_text": "| 能源毛利率 | 29.77% | 28.62% | 39.53% | 20.39% | 33.11% |",
+        "fetched_value": 29.770574,
+        "fetched_source": "Tesla 五年历史汇总",
+        "fetched_value2": 29.77,
+        "fetched_source2": "StockAnalysis/TipRanks 2025-12-31",
+        "classification": "historical_derived",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+          "https://stockanalysis.com/stocks/tsla/metrics/gross-margin-by-segment/"
+        ],
+        "interpretation": ""
+      },
+      {
+        "id": 86,
+        "label": "服务及其他收入 · 2025Q4",
+        "reported_value": 3371.0,
+        "unit": "",
+        "line_number": 43,
+        "raw_text": "| 服务及其他收入 | 12,530 | 3,371 | 3,745 | 4,581 | 4,605 |",
+        "fetched_value": 3371.0,
+        "fetched_source": "Tesla 四季度滚动及对照季报",
+        "fetched_value2": 3371.0,
+        "fetched_source2": "StockAnalysis/Fiscal.ai 当期及上年同期收入",
+        "classification": "historical",
+        "sources": [
+          "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+          "https://stockanalysis.com/stocks/tsla/financials/?p=quarterly&type=as-reported"
+        ],
+        "interpretation": ""
+      },
+      {
+        "id": 88,
+        "label": "服务及其他收入 · 2026Q2",
+        "reported_value": 4581.0,
+        "unit": "",
+        "line_number": 43,
+        "raw_text": "| 服务及其他收入 | 12,530 | 3,371 | 3,745 | 4,581 | 4,605 |",
+        "fetched_value": 4581.0,
+        "fetched_source": "Tesla 四季度滚动及对照季报",
+        "fetched_value2": 4581.0,
+        "fetched_source2": "StockAnalysis/Fiscal.ai 当期及上年同期收入",
+        "classification": "historical",
+        "sources": [
+          "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+          "https://stockanalysis.com/stocks/tsla/financials/?p=quarterly&type=as-reported"
+        ],
+        "interpretation": ""
+      },
+      {
+        "id": 90,
+        "label": "服务及其他收入同比 · 2025 全年",
+        "reported_value": 18.95,
+        "unit": "%",
+        "line_number": 44,
+        "raw_text": "| 服务及其他收入同比 | +18.95% | +18.36% | +41.96% | +50.39% | +32.52% |",
+        "fetched_value": 18.948168,
+        "fetched_source": "Tesla 五年历史汇总",
+        "fetched_value2": 18.94816783747864,
+        "fetched_source2": "StockAnalysis/Fiscal.ai 年度收入序列",
+        "classification": "historical_derived",
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+          "https://stockanalysis.com/stocks/tsla/financials/"
+        ],
+        "interpretation": ""
+      },
+      {
+        "id": 97,
+        "label": "服务及其他毛利率 · 2026Q1",
+        "reported_value": 9.24,
+        "unit": "%",
+        "line_number": 45,
+        "raw_text": "| 服务及其他毛利率 | 7.43% | 8.84% | 9.24% | 14.15% | 15.94% |",
+        "fetched_value": 9.238985,
+        "fetched_source": "Tesla 四季度滚动及对照季报",
+        "fetched_value2": 9.23898531375167,
+        "fetched_source2": "Stocknear毛利346 / StockAnalysis服务收入3,745",
+        "classification": "historical_derived",
+        "sources": [
+          "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+          "https://www.stocknear.com/stocks/TSLA/metrics/gross-profit-by-product",
+          "https://stockanalysis.com/stocks/tsla/financials/?p=quarterly&type=as-reported"
+        ],
+        "interpretation": ""
+      },
+      {
+        "id": 132,
+        "label": "新增软件与无人出行 · 悲观",
+        "reported_value": 1.0,
+        "unit": "",
+        "line_number": 194,
+        "raw_text": "| 新增软件与无人出行 | 1 × 0% = 0 | 12 × 30% = 3.60 | 50 × 35% = 17.50 |",
+        "fetched_value": 1.0,
+        "fetched_source": "作者情景输入与输入台账对照，不作外部事实计数",
+        "fetched_value2": null,
+        "fetched_source2": "",
+        "classification": "model_assumption",
+        "sources": [],
+        "interpretation": "自动抽检只命中乘式第一个数字，即2029悲观年度收入假设1十亿美元，净利为0"
+      },
+      {
+        "id": 149,
+        "label": "2029 年假设市盈率 · 乐观",
+        "reported_value": 70.0,
+        "unit": "倍",
+        "line_number": 204,
+        "raw_text": "| 2029 年假设市盈率 | 25 倍 | 45 倍 | 70 倍 |",
+        "fetched_value": 70.0,
+        "fetched_source": "作者情景输入与输入台账对照，不作外部事实计数",
+        "fetched_value2": null,
+        "fetched_source2": "",
+        "classification": "model_assumption",
+        "sources": [],
+        "interpretation": "三年后仍愿支付的市盈率"
+      },
+      {
+        "id": 147,
+        "label": "2029 年假设市盈率 · 悲观",
+        "reported_value": 25.0,
+        "unit": "倍",
+        "line_number": 204,
+        "raw_text": "| 2029 年假设市盈率 | 25 倍 | 45 倍 | 70 倍 |",
+        "fetched_value": 25.0,
+        "fetched_source": "作者情景输入与输入台账对照，不作外部事实计数",
+        "fetched_value2": null,
+        "fetched_source2": "",
+        "classification": "model_assumption",
+        "sources": [],
+        "interpretation": "三年后仍愿支付的市盈率"
+      },
+      {
+        "id": 150,
+        "label": "2029 年情景股价 · 悲观",
+        "reported_value": 27.26,
+        "unit": "",
+        "line_number": 205,
+        "raw_text": "| 2029 年情景股价 | 27.26 | 144.75 | 584.40 |",
+        "fetched_value": 27.25578137892093,
+        "fetched_source": "四项目税后净利×25 / 三年后股本，再以Decimal验算",
+        "fetched_value2": 27.3,
+        "fetched_source2": "financial_rigor.py three-scenario 输出，目标价四舍五入到一位",
+        "classification": "model_calculation",
+        "sources": [],
+        "interpretation": ""
+      },
+      {
+        "id": 164,
+        "label": "能源 · 乐观",
+        "reported_value": 27.0,
+        "unit": "",
+        "line_number": 220,
+        "raw_text": "| 能源 | 4.0 | 12.0 | 27.0 |",
+        "fetched_value": 27.0,
+        "fetched_source": "情景年度收入乘假设税后利润率",
+        "fetched_value2": 27.0,
+        "fetched_source2": "按经营分项重建（十亿美元）",
+        "classification": "model_calculation",
+        "sources": [],
+        "interpretation": ""
+      },
+      {
+        "id": 162,
+        "label": "能源 · 悲观",
+        "reported_value": 4.0,
+        "unit": "",
+        "line_number": 220,
+        "raw_text": "| 能源 | 4.0 | 12.0 | 27.0 |",
+        "fetched_value": 4.0,
+        "fetched_source": "情景年度收入乘假设税后利润率",
+        "fetched_value2": 4.0,
+        "fetched_source2": "按经营分项重建（十亿美元）",
+        "classification": "model_calculation",
+        "sources": [],
+        "interpretation": ""
+      },
+      {
+        "id": 167,
+        "label": "新增软件与出行 · 乐观",
+        "reported_value": 60.0,
+        "unit": "",
+        "line_number": 221,
+        "raw_text": "| 新增软件与出行 | 0.9 | 14.0 | 60.0 |",
+        "fetched_value": 60.0,
+        "fetched_source": "情景年度收入乘假设税后利润率",
+        "fetched_value2": 60.0,
+        "fetched_source2": "按经营分项重建（十亿美元）",
+        "classification": "model_calculation",
+        "sources": [],
+        "interpretation": ""
+      },
+      {
+        "id": 169,
+        "label": "Optimus · 乐观",
+        "reported_value": 16.0,
+        "unit": "",
+        "line_number": 222,
+        "raw_text": "| Optimus | 0 | 2.0 | 16.0 |",
+        "fetched_value": 16.0,
+        "fetched_source": "情景年度收入乘假设税后利润率",
+        "fetched_value2": 16.0,
+        "fetched_source2": "按经营分项重建（十亿美元）",
+        "classification": "model_calculation",
+        "sources": [],
+        "interpretation": ""
+      },
+      {
+        "id": 170,
+        "label": "总部净费用及其他 · 悲观",
+        "reported_value": -1.9,
+        "unit": "",
+        "line_number": 223,
+        "raw_text": "| 总部净费用及其他 | −1.9 | −3.8 | −7.0 |",
+        "fetched_value": -1.9,
+        "fetched_source": "作者情景输入与输入台账对照，不作外部事实计数",
+        "fetched_value2": null,
+        "fetched_source2": "",
+        "classification": "model_assumption",
+        "sources": [],
+        "interpretation": "2036总部净费用，十亿美元"
+      },
+      {
+        "id": 173,
+        "label": "归母净利润 · 悲观",
+        "reported_value": 6.0,
+        "unit": "",
+        "line_number": 224,
+        "raw_text": "| **归母净利润** | **6.0** | **35.0** | **120.0** |",
+        "fetched_value": 6.0,
+        "fetched_source": "五项税后贡献合计",
+        "fetched_value2": 6.0,
+        "fetched_source2": "独立加总分项",
+        "classification": "model_calculation",
+        "sources": [],
+        "interpretation": ""
+      },
+      {
+        "id": 186,
+        "label": "十年近似年化回报 · 基准",
+        "reported_value": -14.09,
+        "unit": "%",
+        "line_number": 228,
+        "raw_text": "| **十年近似年化回报** | **−28.64%** | **−14.09%** | **−1.75%** |",
+        "fetched_value": -14.086641480944584,
+        "fetched_source": "Decimal 几何年化加股息减稀释",
+        "fetched_value2": -14.086641480944584,
+        "fetched_source2": "按利润 × 终值倍数 / 市值再做幂运算，与terminal_value.py irr交叉",
+        "classification": "model_calculation",
+        "sources": [],
+        "interpretation": ""
+      },
+      {
+        "id": 189,
+        "label": "空仓者 · 本报告的研究判断",
+        "reported_value": 400.0,
+        "unit": "",
+        "line_number": 255,
+        "raw_text": "| **空仓者** | 400 美元观望。约 109–144 美元进入重新估值区，对应三年基准和概率加权现值。证据无恶化且价格约 **81.56 美元或以下**，才出现较基准现值至少 25% 的安全边际，可考虑分批建研究仓。介于 81.56",
+        "fetched_value": 400.0,
+        "fetched_source": "NASDAQ常规交易日11月27日，StockAnalysis价格行",
+        "fetched_value2": 400.0,
+        "fetched_source2": "Yahoo Finance 历史收盘价",
+        "classification": "historical",
+        "sources": [
+          "https://stockanalysis.com/stocks/tsla/history/",
+          "https://finance.yahoo.com/quote/TSLA/history/"
+        ],
+        "interpretation": "提取程序命中行动规则的起始收盘价，每股美元"
+      },
+      {
+        "id": 195,
+        "label": "TTM 归母净利 · 公司或复算",
+        "reported_value": 3218.0,
+        "unit": "",
+        "line_number": 279,
+        "raw_text": "| TTM 归母净利 | 3,218 | 3,218 |",
+        "fetched_value": 3218.0,
+        "fetched_source": "Tesla 四季度滚动及对照季报",
+        "fetched_value2": 3218.0,
+        "fetched_source2": "StockAnalysis/S&P 损益表相同项目 Net Income 行",
+        "classification": "historical",
+        "sources": [
+          "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+          "https://stockanalysis.com/stocks/tsla/financials/income-statement/",
+          "https://www.macrotrends.net/stocks/charts/TSLA/tesla/net-income"
+        ],
+        "interpretation": ""
+      },
+      {
+        "id": 197,
+        "label": "TTM 营业利润 · 公司或复算",
+        "reported_value": 3466.0,
+        "unit": "",
+        "line_number": 280,
+        "raw_text": "| TTM 营业利润 | 3,466 | 3,466 |",
+        "fetched_value": 3466.0,
+        "fetched_source": "Tesla 四季度滚动及对照季报",
+        "fetched_value2": 3466.0,
+        "fetched_source2": "Macrotrends营业利润 TTM，索引为3.466B",
+        "classification": "historical",
+        "sources": [
+          "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+          "https://www.macrotrends.net/stocks/charts/TSLA/tesla/operating-income"
+        ],
+        "interpretation": ""
+      }
+    ]
+  },
+  "限制": "未公开的Robotaxi付费利用率、全成本利润及关联交易换股条件。分类为model_assumption与model_calculation的条目只验输入或算术。",
+  "估值参数定稿复检": "\n========================================================================\n估值口径准出检查   币种=USD   r=10.00%   ROIC=15%   g=1.0%/2.5%/4.0%\n========================================================================\n\n【C1】币种一致性 — r 与 g 必须用同一个币种\n     USD 口径基准：美国10年期国债 4.70% + 中国总ERP 5.18%（含1.01%国别溢价）\n     r 合理区间 [9.0%, 11.5%]   g 上限 4.0%   Rf 4.70%\n     → ✓ 通过\n\n【C2】分母宽度 — r-g 至少 5 个百分点\n     悲观  g= 1.0%  r-g= 9.0pct  PE=     10.4x  g+0.5pct → 10.6x (+2%)  \n     基准  g= 2.5%  r-g= 7.5pct  PE=     11.1x  g+0.5pct → 11.4x (+3%)  \n     乐观  g= 4.0%  r-g= 6.0pct  PE=     12.2x  g+0.5pct → 12.7x (+4%)  \n     → ✓ 通过\n\n【C3】离散风险归属 — 退市/VIE/地缘/监管必须归情景，不得进 r 或 β\n     ✓ 自动驾驶停运 → 情景\n     ✓ 电池与贸易限制 → 情景\n     ⚠ 关联交易换股条款 → 未建模\n     β = 1.0（默认值，无需理由）\n     → ✓ 通过\n\n========================================================================\n⚠ C3: 「关联交易换股条款」未建模，必须写进报告的「限制」章节\n\n【准出】三条硬约束全部通过，可以把估值写进报告。\n       但上述 1 条警告必须在报告里显式写出。\n\n",
+  "报告SHA256": "746802a347663a22be56f3edab8d9a92b2e44bc3eaf5d0973b4d8406d5e243c2",
+  "供应商营业利润与原报的已解释差异": {
+    "FY2024": {
+      "SEC与Tesla": 7076,
+      "StockAnalysis标准化": 7659,
+      "原报为分母的相对差异%": "8.239118145845110231769361221028829847400",
+      "精算": "============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: (7659/7076-1)*100\n  结果:   8.24\n  精确值: 8.239118145845104",
+      "取数": "选用公司原报，标准化表将部分项目列在营业线下。各项目的标签及对账见报告附录。"
+    },
+    "FY2025": {
+      "SEC与Tesla": 4355,
+      "StockAnalysis标准化": 4745,
+      "原报为分母的相对差异%": "8.955223880597014925373134328358208955200",
+      "精算": "============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: (4745/4355-1)*100\n  结果:   8.96\n  精确值: 8.955223880597018",
+      "取数": "选用公司原报，标准化表将部分项目列在营业线下。各项目的标签及对账见报告附录。"
+    },
+    "TTM": {
+      "SEC与Tesla": 3466,
+      "StockAnalysis标准化": 3524,
+      "原报为分母的相对差异%": "1.673398730525100980957876514714368147700",
+      "精算": "============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: (3524/3466-1)*100\n  结果:   1.67\n  精确值: 1.6733987305250997",
+      "取数": "选用公司原报，标准化表将部分项目列在营业线下。各项目的标签及对账见报告附录。"
+    },
+    "2026Q3": {
+      "SEC与Tesla": 718,
+      "StockAnalysis标准化": 1504,
+      "原报为分母的相对差异%": "109.4707520891364902506963788300835654596",
+      "精算": "============================================================\n精确计算 (Exact Calculator)\n============================================================\n  表达式: (1504/718-1)*100\n  结果:   109.47\n  精确值: 109.47075208913648",
+      "取数": "选用公司原报，标准化表将部分项目列在营业线下。各项目的标签及对账见报告附录。"
+    }
+  }
+}
