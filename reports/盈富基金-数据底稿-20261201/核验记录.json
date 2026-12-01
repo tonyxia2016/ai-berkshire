@@ -1,0 +1,728 @@
+{
+  "研究日": "2026-12-01",
+  "标的": "盈富基金 02800 港元柜台",
+  "来源": {
+    "fund": "https://rbwm-api.hsbc.com.hk/pws-hk-hase-hsvm2-papi-prod-proxy/v1/hsvm/aem/trahkEtffunddetail?trustNo=H02800",
+    "pcf": "https://rbwm-api.hsbc.com.hk/pws-hk-hase-hsvm2-papi-prod-proxy/v1/hsvm/csv/trahkfund/holdings",
+    "hold": "https://rbwm-api.hsbc.com.hk/pws-hk-hase-hsvm2-papi-prod-proxy/v1/hsvm/csv/trahkfund/holdings?mode=daily",
+    "nav": "https://rbwm-api.hsbc.com.hk/pws-hk-hase-hsvm2-papi-prod-proxy/v1/hsvm/csv/trahkfund/hisprices?trustNo=H02800&fundUnit=NA&fundClass=NA",
+    "tdte": "https://rbwm-api.hsbc.com.hk/pws-hk-hase-hsvm2-papi-prod-proxy/v1/hsvm/aem/trahkfund/tdandte?trustNo=H02800&fundUnit=NA&fundClass=NA",
+    "tri": "https://www.hsi.com.hk/api/wsit-hsi-ddoc-ea-public-website-proxy/v1/product-data/pub/indexes/metadata/v2?data=valueHistoryPub&indexCodes=10068.00&language=en-hk",
+    "index": "https://www.hsi.com.hk/api/wsit-hsi-ddoc-ea-public-website-proxy/v1/content/gcs/download?resource=/public-website/webapp/contents/en/indexes/report/hsi/idx_1Dec26.csv",
+    "ihold": "https://www.hsi.com.hk/api/wsit-hsi-ddoc-ea-public-website-proxy/v1/content/gcs/download?resource=/public-website/webapp/contents/en/indexes/report/hsi/con_1Dec26.pdf",
+    "hkex": "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261201e.htm",
+    "et": "https://seg.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=2800",
+    "kfs": "https://cms.hangsenginvestment.com/cms/ivp/hsvm/document/2800_kfs_e.pdf",
+    "d26i": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401764.pdf",
+    "d26f": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1027/2026102700316.pdf",
+    "2021": "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0419/2022041900869.pdf",
+    "2022": "https://www.trahk.com.hk/content/dam/hsvm/trahk/fund_docs/offering/annual_eng2022.pdf",
+    "2023": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0417/2024041700209.pdf",
+    "2024": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0417/2025041700829.pdf",
+    "2025": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0417/2026041700972.pdf",
+    "h1": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082100887.pdf",
+    "S&P21": "https://au.marketscreener.com/quote/stock/TRACKER-FUND-OF-HONG-KONG-1412634/news/Tracker-Fund-Of-Hong-Kong-Reports-Earnings-Results-for-the-Full-Year-Ended-December-31-2022-43601116/",
+    "S&P25": "https://www.marketscreener.com/news/tracker-fund-of-hong-kong-reports-earnings-results-for-the-full-year-ended-december-31-2025-ce7e50d3db80f225",
+    "hk0898": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0615/2026061501950.pdf",
+    "webull": "https://www.webull.com/news/15440317357442048",
+    "aa": "https://www.aastocks.com/en/stocks/market/index/hk-index-con.aspx?index=HSI",
+    "link": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0528/2026052800355.pdf",
+    "wharf": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040900744.pdf",
+    "meituan": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032600964.pdf",
+    "fx": "https://www.chinamoney.com.cn/chinese/bkccpr/index.html?tab=2",
+    "ishares": "https://www.blackrock.com/hk/en/products/284479/ishares-core-hang-seng-index-etf",
+    "adb": "https://asianbondsonline.adb.org/hongkong/",
+    "avg22": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20230103T000000.pdf",
+    "eoy22": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/reports/content/20221230e.pdf",
+    "money": "https://www.moneydj.com/etf/x/basic/basic0004.xdjhtm?etfid=2800.hk"
+  },
+  "当日行情与基金摘要": {
+    "Dealing_date": "2026-12-01",
+    "Mkt_clo_price": 22.96,
+    "Price": "22.9365",
+    "Share_OS": 5636992500,
+    "Ttl_net_asset": 129292835894.5,
+    "Ttl_mkt_cap": 129425.3478,
+    "Exchg_vol_share": 296988157,
+    "Total_expense_ratio": "0.06%"
+  },
+  "摘要口径": "Ttl_net_asset 单位为港元，Ttl_mkt_cap 为百万港元。份额与净值是管理人/受托人数据，港交所是其法定发布渠道。",
+  "正式基金摘要表关键格": {
+    "C13": "22.9365",
+    "C17": "5.6369925E+9",
+    "C20": "129292835894.5",
+    "C24": "0.1"
+  },
+  "恒指日报数据": {
+    "date": "20261201",
+    "close": "22800.89",
+    "dy_pct": "3.2",
+    "pe": "12.76"
+  },
+  "指数和基金交叉计算": {
+    "成分总数": 95,
+    "恒指公司个股PE用基金披露权重逐股重建": "12.75891671154491808895079252275210727441",
+    "恒指公司个股股息率用相同基金权重重建（%）": "3.203938088559406932478461230214385894610",
+    "AA独立重建PE": "12.48746744475837350875853498413145689904",
+    "AA独立重建PB": "1.266197054368709899922420337926671326548",
+    "AA独立重建股息率（%）": "3.208703666599879783610498898016429573232",
+    "AA估值说明": "每个 PE/PB 用总权重除以各权重/比率之和，股息率用权重加权。亏损的领展、九龙仓置业、美团用最新所列年报基本EPS补足，分别为 -2.86、-1.40 港元和 -3.84 元人民币。美团按 0.85603 元人民币/港元折算。基金权重按当日披露的小数点后两位取值，95 股合计 99.82%。",
+    "金融占股票组合盈利": "0.4726919715549754394178038539892861608190",
+    "金融占股票组合股利": "0.4455409044732129707886163685431454415664",
+    "三家内银占股票组合盈利": "0.2383885559327774338709209890746021289128",
+    "若金融盈利跌20%整体盈利用百分比变动": "-9.453839431099508788356077079785723216380"
+  },
+  "回报核算": {
+    "rolling1": {
+      "start": "2025-12-01",
+      "end": "2026-12-01",
+      "fund_pct": "-9.604341158754643353256262470006178046960",
+      "gross_pct": "-9.516075236855349018120152645924882409390",
+      "difference_pp": "-0.0882659218992943351361098240812956375700",
+      "price_nav_pct": "-12.38889376964770682852111734574998376617"
+    },
+    "rolling3": {
+      "start": "2023-12-01",
+      "end": "2026-12-01",
+      "fund_pct": "14.32378221037081358743133534709507778350",
+      "gross_pct": "14.82458406289209633884924995102333548780",
+      "difference_pp": "-0.500801852521282751417914603928257704300",
+      "price_nav_pct": "35.20292375254207315276017566093901971760"
+    },
+    "rolling5": {
+      "start": "2021-12-01",
+      "end": "2026-12-01",
+      "fund_pct": "2.835228413302383468959381454422996199900",
+      "gross_pct": "2.944816845146940575479093610202398630000",
+      "difference_pp": "-0.109588431844557106519712155779402430100",
+      "price_nav_pct": "-3.616407041194095078812124166390022313640"
+    },
+    "YTD": {
+      "start": "2025-12-31",
+      "end": "2026-12-01",
+      "fund_pct": "-8.436181022989359531837298211264252382450",
+      "gross_pct": "-8.374366969668049584109254336185432216480",
+      "difference_pp": "-0.0618140533213099477280438750788201659700",
+      "price_nav_pct": "-11.25671769990598121945840539505298712755"
+    },
+    "2021": {
+      "start": "2020-12-31",
+      "end": "2021-12-31",
+      "fund_pct": "-11.90968758524903462690733279922356137187",
+      "gross_pct": null,
+      "difference_pp": null,
+      "price_nav_pct": "-14.11513983768319028434635371051556022654"
+    },
+    "2022": {
+      "start": "2021-12-31",
+      "end": "2022-12-30",
+      "fund_pct": "-11.89013700145894122468069728221701876212",
+      "gross_pct": "-12.54462272717838378770147700234454324311",
+      "difference_pp": "0.6544857257194425630207797201275244809900",
+      "price_nav_pct": "-15.40416057649818144736394846867670553044"
+    },
+    "2023": {
+      "start": "2022-12-30",
+      "end": "2023-12-29",
+      "fund_pct": "-10.43267082558526523372986159688791482307",
+      "gross_pct": "-10.45625177995630625378688690659362713523",
+      "difference_pp": "0.0235809543710410200570253097057123121600",
+      "price_nav_pct": "-13.59431033963173914353735346412319561221"
+    },
+    "2024": {
+      "start": "2023-12-29",
+      "end": "2024-12-31",
+      "fund_pct": "22.03159170532172951846475609351675986210",
+      "gross_pct": "22.93307718647580168185315136233662855590",
+      "difference_pp": "-0.901485481154072163388395268819868693800",
+      "price_nav_pct": "17.45954241071428571428571428571428571430"
+    },
+    "2025": {
+      "start": "2024-12-31",
+      "end": "2025-12-31",
+      "fund_pct": "31.86981697092942199740226003981279145100",
+      "gross_pct": "32.51202680472248601183529901008837912660",
+      "difference_pp": "-0.642209833793064014433038970275587675600",
+      "price_nav_pct": "27.90694221747134627947027733238315814480"
+    }
+  },
+  "回报依据": {
+    "约定": "分派于除息日按净值再投资。三年、五年取几何年化，其余为期内回报。收益列 fund_pct、gross_pct 为百分点数。",
+    "关键恒指毛全收益点位": {
+      "2021-12-01": "72575.84",
+      "2023-12-01": "55425.53",
+      "2025-12-01": "92734.87",
+      "2025-12-31": "91579.34",
+      "2026-12-01": "83910.15"
+    },
+    "净值端点及分派日港元净值": {
+      "2020-12-31": "27.4032",
+      "2021-12-01": "23.7971",
+      "2021-12-31": "23.5352",
+      "2022-04-28": "20.3875",
+      "2022-10-28": "14.9461",
+      "2022-12-30": "19.9098",
+      "2023-04-28": "20.004",
+      "2023-10-30": "17.4967",
+      "2023-12-01": "16.9645",
+      "2023-12-29": "17.2032",
+      "2024-04-29": "17.8384",
+      "2024-10-30": "20.4883",
+      "2024-12-31": "20.2068",
+      "2025-04-29": "22.1203",
+      "2025-10-30": "26.4046",
+      "2025-12-01": "26.1799",
+      "2025-12-31": "25.8459",
+      "2026-04-29": "26.2312",
+      "2026-10-30": "23.3958",
+      "2026-12-01": "22.9365"
+    },
+    "2021年起的除息日与单位分派": {
+      "2021-04-29": "0.13",
+      "2021-10-29": "0.54",
+      "2022-04-28": "0.08",
+      "2022-10-28": "0.56",
+      "2023-04-28": "0.10",
+      "2023-10-30": "0.55",
+      "2024-04-29": "0.15",
+      "2024-10-30": "0.62",
+      "2025-04-29": "0.22",
+      "2025-10-30": "0.55",
+      "2026-04-29": "0.19",
+      "2026-10-30": "0.57"
+    },
+    "历史口径差异": "部分 KFS 图中 2021 年指数及 2022 年基金值与线上序列相差约 0.1 个百分点。报告逐日净值法对2022年基金复算 -11.89014%，软件页为 -11.889915%。"
+  },
+  "估值假设": {
+    "currency": "HKD",
+    "current_price": "22.96",
+    "current_nav": "22.9365",
+    "index_pe": "12.76",
+    "unit_earnings_proxy": "22.9365/12.76",
+    "annual_distribution_start": "0.76",
+    "three_year": {
+      "initial_growth": [
+        "-0.03",
+        "0.04",
+        "0.08"
+      ],
+      "exit_pe": [
+        "10.5",
+        "12",
+        "14"
+      ],
+      "calculation": "三年期末目标用盈利倍数，逐年末净分派随盈利同增，牛顿法独立复核了精确十进制现金流IRR。"
+    },
+    "ten_year": {
+      "r": "0.10",
+      "incremental_equity_return": "0.09",
+      "g_year4_to_10": [
+        "0",
+        "0.03",
+        "0.05"
+      ],
+      "g_year11_onward": [
+        "0.01",
+        "0.02",
+        "0.03"
+      ],
+      "weights": [
+        "0.30",
+        "0.50",
+        "0.20"
+      ],
+      "payout_yield_for_tool": "0.03",
+      "risk_free_for_repo_currency_audit": "0.047",
+      "adb_observed_risk_free_2026_11_30": "0.03839",
+      "calculation": "第10年末倍数应用于第11年远期盈利。工具年化用价格年化 + 3%，逐年 IRR 用实际假设的年度净分派。两项分别标示。"
+    }
+  },
+  "估值计算全精度（增长率、回报率为小数）": {
+    "three": {
+      "悲观": {
+        "eps_3": "1.640558327938871473354231974921630094044",
+        "target": "17.22586244335815047021943573667711598746",
+        "growth1to3": "-0.03",
+        "exit_pe": "10.5",
+        "price_change": "-0.2497446671011258506001987919565716033336",
+        "dividends": [
+          "0.7372",
+          "0.715084",
+          "0.69363148"
+        ],
+        "sum_div": "2.14591548",
+        "irr": "-0.0570677456359461656000656068171135889319"
+      },
+      "中性": {
+        "eps_3": "2.021978302194357366771159874608150470219",
+        "target": "24.26373962633228840125391849529780564263",
+        "growth1to3": "0.04",
+        "exit_pe": "12",
+        "price_change": "0.056783084770570052319421537251646587223",
+        "dividends": [
+          "0.7904",
+          "0.822016",
+          "0.85489664"
+        ],
+        "sum_div": "2.46731264",
+        "irr": "0.0537178772402158661099006218007093973485"
+      },
+      "乐观": {
+        "eps_3": "2.264371809404388714733542319749216300940",
+        "target": "31.70120533166144200626959247648902821316",
+        "growth1to3": "0.08",
+        "exit_pe": "14",
+        "price_change": "0.380714517929505313861916048627570915207",
+        "dividends": [
+          "0.8208",
+          "0.886464",
+          "0.95738112"
+        ],
+        "sum_div": "2.66464512",
+        "irr": "0.1482336129726735664133236424500641225966"
+      }
+    },
+    "ten": {
+      "悲观": {
+        "g": "0.01",
+        "multiple": "9.876543209876543209876543209876543209877",
+        "exit_earnings": "1.656963911218260188087774294670846394984",
+        "year10_earnings": "1.640558327938871473354231974921630094044",
+        "end_price": "16.36507566635318704284221525600835945663",
+        "sum_div": "7.001335840000000000000000000000000000000",
+        "annual_cash_irr": "0.002034479211474011757819627617451107988500",
+        "repo_irr": "-0.0032935564129483915816001116467534150783"
+      },
+      "中性": {
+        "g": "0.02",
+        "multiple": "9.722222222222222222222222222222222222222",
+        "exit_earnings": "2.536513835731490001057693291536050156740",
+        "year10_earnings": "2.486778270324990197115385579937304075235",
+        "end_price": "24.66055118072281945472757366771159874608",
+        "sum_div": "9.214444207693318049996800000000000000000",
+        "annual_cash_irr": "0.04568566425779560374066360677304172672150",
+        "repo_irr": "0.037170715054409348830267969469406305595"
+      },
+      "乐观": {
+        "g": "0.03",
+        "multiple": "9.523809523809523809523809523809523809524",
+        "exit_earnings": "3.281784485965727316947492163009404388714",
+        "year10_earnings": "3.186198530063812929075235109717868338557",
+        "end_price": "31.25509034253073635188087774294670846394",
+        "sum_div": "10.84940055049739400000000000000000000000",
+        "annual_cash_irr": "0.0717808732313956788861186931505767517815",
+        "repo_irr": "0.061323437489862665018025062976636156890"
+      }
+    },
+    "sens": {
+      "0.08": {
+        "annual_cash_irr": "0.06254551724846565123530404357236045353508",
+        "repo_irr": "0.05899871398542615441035086759437288393481"
+      },
+      "0.09": {
+        "annual_cash_irr": "0.04909080777837465895365983759883887006880",
+        "repo_irr": "0.04327178183609616879327706545821940877135"
+      },
+      "0.10": {
+        "annual_cash_irr": "0.03780935053861914117490143030187154611360",
+        "repo_irr": "0.02986197810129268994425896383600435965201"
+      },
+      "0.11": {
+        "annual_cash_irr": "0.02814667383119660624950329839275270789830",
+        "repo_irr": "0.01818987724068031794235890551843937109351"
+      },
+      "0.12": {
+        "annual_cash_irr": "0.01973384357721505783285553641449153344915",
+        "repo_irr": "0.007868423094303818352175303196873590209030"
+      }
+    },
+    "ranges": {
+      "0.04": "23.85037617554858934169278996865203761755",
+      "0.06": "22.56734306368032704955594089021289860306",
+      "0.08": "21.37658139823411097239203762074014190753",
+      "0.10": "20.26990072601975086495410856145590206058"
+    },
+    "growth_required_at_10pct": {
+      "12.76": "0.0650959406810384108450727280918145506615",
+      "12": "0.0856795967021469973222691677129267003655"
+    }
+  },
+  "营运开支可比口径": {
+    "2021 原报及扣除代理费（港元）": [
+      171895554,
+      8904000
+    ],
+    "2022 原报及扣除代理费（港元）": [
+      148339387,
+      9732000
+    ],
+    "2023 原报及2024比较栏": [
+      132204119,
+      122736119
+    ],
+    "2024原报": 111358205,
+    "2025原报": 131367471,
+    "2026H1原报": 64394642
+  },
+  "抽样方法": {
+    "工具": "tools/report_audit.py",
+    "随机种子": 20261201,
+    "采样率": "15%",
+    "总可提取数据点": 121,
+    "指标出现方法差异的处理": "抽检针对每条报告注明的来源与定义。对独立估值方法的口径偏差另列，不平均。"
+  },
+  "抽样结论": {
+    "verdict": "PASS",
+    "pass_count": 19,
+    "warn_count": 0,
+    "fail_count": 0,
+    "total": 19,
+    "fail_items": [],
+    "warn_items": []
+  },
+  "逐项取数复核": [
+    {
+      "id": 5,
+      "label": "每手 · 数值",
+      "reported_value": 500.0,
+      "unit": "",
+      "line_number": 19,
+      "raw_text": "| 每手 | 500 份 | 一手 11,480 港元，另计券商费用 |",
+      "fetched_value": 500.0,
+      "fetched_source": "基金产品概要港元栏",
+      "fetched_value2": 500.0,
+      "fetched_source2": "MoneyDJ 港元柜台交易资料",
+      "source_urls": [
+        "https://cms.hangsenginvestment.com/cms/ivp/hsvm/document/2800_kfs_e.pdf",
+        "https://www.moneydj.com/etf/x/basic/basic0004.xdjhtm?etfid=2800.hk"
+      ],
+      "relationship": "独立发布渠道"
+    },
+    {
+      "id": 9,
+      "label": "2021 全年 · 基金股息收入（亿港元）",
+      "reported_value": 24.54,
+      "unit": "",
+      "line_number": 30,
+      "raw_text": "| 2021 全年 | 24.54 | 1.63 | 1,000.71 | 0.67 |",
+      "fetched_value": 24.54282699,
+      "fetched_source": "2021 年报股息收入",
+      "fetched_value2": 24.5427787,
+      "fetched_source2": "S&P Capital IQ 总投资亏损减年报其他收支，按原报总额列报",
+      "source_urls": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0419/2022041900869.pdf",
+        "https://au.marketscreener.com/quote/stock/TRACKER-FUND-OF-HONG-KONG-1412634/news/Tracker-Fund-Of-Hong-Kong-Reports-Earnings-Results-for-the-Full-Year-Ended-December-31-2022-43601116/"
+      ],
+      "relationship": "二手总额与同源细项勾稽"
+    },
+    {
+      "id": 11,
+      "label": "2021 全年 · 期末净资产（亿港元）",
+      "reported_value": 1000.71,
+      "unit": "",
+      "line_number": 30,
+      "raw_text": "| 2021 全年 | 24.54 | 1.63 | 1,000.71 | 0.67 |",
+      "fetched_value": 1000.71496893,
+      "fetched_source": "2021 年报资产负债表",
+      "fetched_value2": 1000.71493886,
+      "fetched_source2": "历史四位净值乘年报期末登记单位",
+      "source_urls": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2022/0419/2022041900869.pdf",
+        "https://rbwm-api.hsbc.com.hk/pws-hk-hase-hsvm2-papi-prod-proxy/v1/hsvm/csv/trahkfund/hisprices?trustNo=H02800&fundUnit=NA&fundClass=NA"
+      ],
+      "relationship": "同源复算"
+    },
+    {
+      "id": 19,
+      "label": "2023 全年 · 期末净资产（亿港元）",
+      "reported_value": 1293.69,
+      "unit": "",
+      "line_number": 32,
+      "raw_text": "| 2023 全年 | 49.21 | 1.23 | 1,293.69 | 0.65 |",
+      "fetched_value": 1293.68536957,
+      "fetched_source": "2023 年报期末净资产",
+      "fetched_value2": 1293.67934976,
+      "fetched_source2": "最后交易日净值乘当年末登记单位",
+      "source_urls": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0417/2024041700209.pdf",
+        "https://rbwm-api.hsbc.com.hk/pws-hk-hase-hsvm2-papi-prod-proxy/v1/hsvm/csv/trahkfund/hisprices?trustNo=H02800&fundUnit=NA&fundClass=NA"
+      ],
+      "relationship": "同源复算"
+    },
+    {
+      "id": 20,
+      "label": "2023 全年 · 期内已付现金（港元／份）",
+      "reported_value": 0.65,
+      "unit": "",
+      "line_number": 32,
+      "raw_text": "| 2023 全年 | 49.21 | 1.23 | 1,293.69 | 0.65 |",
+      "fetched_value": 0.65,
+      "fetched_source": "基金每份分派序列",
+      "fetched_value2": 0.65,
+      "fetched_source2": "经济通两次分派相加",
+      "source_urls": [
+        "https://rbwm-api.hsbc.com.hk/pws-hk-hase-hsvm2-papi-prod-proxy/v1/hsvm/aem/trahkEtffunddetail?trustNo=H02800",
+        "https://seg.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=2800"
+      ],
+      "relationship": "独立发布渠道"
+    },
+    {
+      "id": 18,
+      "label": "2023 全年 · 可比营运开支（亿港元）",
+      "reported_value": 1.23,
+      "unit": "",
+      "line_number": 32,
+      "raw_text": "| 2023 全年 | 49.21 | 1.23 | 1,293.69 | 0.65 |",
+      "fetched_value": 1.22736119,
+      "fetched_source": "2024 年报的 2023 比较栏",
+      "fetched_value2": 1.22736119,
+      "fetched_source2": "2023 年报开支总额减转换代理费",
+      "source_urls": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0417/2025041700829.pdf",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0417/2024041700209.pdf"
+      ],
+      "relationship": "跨期重列勾稽"
+    },
+    {
+      "id": 22,
+      "label": "2024 全年 · 可比营运开支（亿港元）",
+      "reported_value": 1.11,
+      "unit": "",
+      "line_number": 33,
+      "raw_text": "| 2024 全年 | 57.22 | 1.11 | 1,387.61 | 0.77 |",
+      "fetched_value": 1.11358205,
+      "fetched_source": "2024 年报开支",
+      "fetched_value2": 1.11358205,
+      "fetched_source2": "十个支出科目加总，2025 年报比较栏重核",
+      "source_urls": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0417/2025041700829.pdf",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0417/2026041700972.pdf"
+      ],
+      "relationship": "同源分项勾稽"
+    },
+    {
+      "id": 23,
+      "label": "2024 全年 · 期末净资产（亿港元）",
+      "reported_value": 1387.61,
+      "unit": "",
+      "line_number": 33,
+      "raw_text": "| 2024 全年 | 57.22 | 1.11 | 1,387.61 | 0.77 |",
+      "fetched_value": 1387.6115069,
+      "fetched_source": "2024 年报资产负债表",
+      "fetched_value2": 1387.61,
+      "fetched_source2": "万事昌 00898 公告引述，原列百万港元",
+      "source_urls": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0417/2025041700829.pdf",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0615/2026061501950.pdf"
+      ],
+      "relationship": "独立发布渠道，同一基金账目"
+    },
+    {
+      "id": 25,
+      "label": "2025 全年 · 基金股息收入（亿港元）",
+      "reported_value": 52.99,
+      "unit": "",
+      "line_number": 34,
+      "raw_text": "| 2025 全年 | 52.99 | 1.31 | 1,365.19 | 0.77 |",
+      "fetched_value": 52.99111288,
+      "fetched_source": "2025 年报股息收入",
+      "fetched_value2": 52.99116042,
+      "fetched_source2": "S&P Capital IQ 总投资收入扣除年报其余收入项",
+      "source_urls": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0417/2026041700972.pdf",
+        "https://www.marketscreener.com/news/tracker-fund-of-hong-kong-reports-earnings-results-for-the-full-year-ended-december-31-2025-ce7e50d3db80f225"
+      ],
+      "relationship": "二手总额与同源细项勾稽"
+    },
+    {
+      "id": 32,
+      "label": "2026 上半年（未经审计） · 期内已付现金（港元／份）",
+      "reported_value": 0.19,
+      "unit": "",
+      "line_number": 35,
+      "raw_text": "| 2026 上半年（未经审计） | 22.43 | 0.64 | 1,235.06 | 0.19 |",
+      "fetched_value": 0.19,
+      "fetched_source": "4 月 24 日港交所公告及管理人分派序列",
+      "fetched_value2": 0.19,
+      "fetched_source2": "经济通除息和派付记录",
+      "source_urls": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401764.pdf",
+        "https://seg.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=2800"
+      ],
+      "relationship": "独立发布渠道"
+    },
+    {
+      "id": 30,
+      "label": "2026 上半年（未经审计） · 可比营运开支（亿港元）",
+      "reported_value": 0.64,
+      "unit": "",
+      "line_number": 35,
+      "raw_text": "| 2026 上半年（未经审计） | 22.43 | 0.64 | 1,235.06 | 0.19 |",
+      "fetched_value": 0.64394642,
+      "fetched_source": "中期财务表",
+      "fetched_value2": 0.6439,
+      "fetched_source2": "Webull 中报摘要，原列百万港元",
+      "source_urls": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082100887.pdf",
+        "https://www.webull.com/news/15440317357442048"
+      ],
+      "relationship": "独立发布渠道，同一基金账目"
+    },
+    {
+      "id": 42,
+      "label": "过去五年 · 基金含息回报",
+      "reported_value": 2.84,
+      "unit": "%",
+      "line_number": 50,
+      "raw_text": "| 过去五年 | +2.84% | +2.94% | −0.11 |",
+      "fetched_value": 2.8352284133023833,
+      "fetched_source": "净值端点与各除息日的单位累计法",
+      "fetched_value2": 2.8352284133023833,
+      "fetched_source2": "用经济通除息及分派、官方净值，逐交易日连乘日回报再取五次方根",
+      "source_urls": [
+        "https://rbwm-api.hsbc.com.hk/pws-hk-hase-hsvm2-papi-prod-proxy/v1/hsvm/csv/trahkfund/hisprices?trustNo=H02800&fundUnit=NA&fundClass=NA",
+        "https://rbwm-api.hsbc.com.hk/pws-hk-hase-hsvm2-papi-prod-proxy/v1/hsvm/aem/trahkEtffunddetail?trustNo=H02800",
+        "https://seg.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=2800"
+      ],
+      "relationship": "计算路径、分派渠道相互复核，单位净值同源"
+    },
+    {
+      "id": 59,
+      "label": "2022 年末 · 恒指市盈率",
+      "reported_value": 11.26,
+      "unit": "倍",
+      "line_number": 134,
+      "raw_text": "| 2022 年末 | 11.26 倍 | 3.31% |",
+      "fetched_value": 11.26,
+      "fetched_source": "恒指 2022 年 12 月月报",
+      "fetched_value2": 11.3,
+      "fetched_source2": "恒指 2022 年终报告，每单位数仅列一位小数",
+      "source_urls": [
+        "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20230103T000000.pdf",
+        "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/reports/content/20221230e.pdf"
+      ],
+      "relationship": "同编制方两份正式公布"
+    },
+    {
+      "id": 106,
+      "label": "市场价值（亿港元） · 来源一",
+      "reported_value": 1294.253478,
+      "unit": "",
+      "line_number": 220,
+      "raw_text": "| 市场价值（亿港元） | 基金披露 1,294.253478 | 22.96 × 5,636,992,500，得 1,294.253478 亿 | 偏差 0.00% |",
+      "fetched_value": 1294.253478,
+      "fetched_source": "管理人 HKD 柜台市场价值，百万港元换成亿港元",
+      "fetched_value2": 1294.253478,
+      "fetched_source2": "港交所不复权收盘价乘正式摘要单位数",
+      "source_urls": [
+        "https://rbwm-api.hsbc.com.hk/pws-hk-hase-hsvm2-papi-prod-proxy/v1/hsvm/aem/trahkEtffunddetail?trustNo=H02800",
+        "https://rbwm-api.hsbc.com.hk/pws-hk-hase-hsvm2-papi-prod-proxy/v1/hsvm/csv/trahkfund/holdings",
+        "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261201e.htm"
+      ],
+      "relationship": "不同来源组成的复算"
+    },
+    {
+      "id": 108,
+      "label": "基金资产净值（亿港元） · 来源一",
+      "reported_value": 1292.928359,
+      "unit": "",
+      "line_number": 221,
+      "raw_text": "| 基金资产净值（亿港元） | 基金披露 1,292.928359 | 当日净值 × 单位数得 1,292.928785 亿 | 净值只披露四位小数。官方单位表与摘要同源 |",
+      "fetched_value": 1292.928358945,
+      "fetched_source": "交易所格式基金摘要 C20 当日净资产",
+      "fetched_value2": 1292.9287847625,
+      "fetched_source2": "单位数乘历史每份净值",
+      "source_urls": [
+        "https://rbwm-api.hsbc.com.hk/pws-hk-hase-hsvm2-papi-prod-proxy/v1/hsvm/csv/trahkfund/holdings",
+        "https://rbwm-api.hsbc.com.hk/pws-hk-hase-hsvm2-papi-prod-proxy/v1/hsvm/csv/trahkfund/hisprices?trustNo=H02800&fundUnit=NA&fundClass=NA"
+      ],
+      "relationship": "同一管理人披露与乘法复核"
+    },
+    {
+      "id": 115,
+      "label": "底层股息率 · 结果与口径",
+      "reported_value": 0.27,
+      "unit": "%",
+      "line_number": 223,
+      "raw_text": "| 底层股息率 | 指数公司 3.20% | 阿思达克成分数据重建 3.2087% | 相对差约 0.27% |",
+      "fetched_value": 0.27198958124624323,
+      "fetched_source": "归一持仓后 AA 股息率相对官方 3.20% 的偏差",
+      "fetched_value2": 0.271875,
+      "fetched_source2": "按另一路独立采集的五位数加权股息率复算",
+      "source_urls": [
+        "https://www.hsi.com.hk/api/wsit-hsi-ddoc-ea-public-website-proxy/v1/content/gcs/download?resource=/public-website/webapp/contents/en/indexes/report/hsi/idx_1Dec26.csv",
+        "https://www.aastocks.com/en/stocks/market/index/hk-index-con.aspx?index=HSI",
+        "https://rbwm-api.hsbc.com.hk/pws-hk-hase-hsvm2-papi-prod-proxy/v1/hsvm/csv/trahkfund/holdings?mode=daily"
+      ],
+      "relationship": "市场数据及同一差异公式复核"
+    },
+    {
+      "id": 114,
+      "label": "底层股息率 · 来源二或复算",
+      "reported_value": 3.2087,
+      "unit": "%",
+      "line_number": 223,
+      "raw_text": "| 底层股息率 | 指数公司 3.20% | 阿思达克成分数据重建 3.2087% | 相对差约 0.27% |",
+      "fetched_value": 3.2087036665998796,
+      "fetched_source": "按官方基金权重和阿思达克 95 个收益率重算",
+      "fetched_value2": 3.203938088559407,
+      "fetched_source2": "用指数公司逐股股息率及基金权重复算，相同日期",
+      "source_urls": [
+        "https://www.aastocks.com/en/stocks/market/index/hk-index-con.aspx?index=HSI",
+        "https://www.hsi.com.hk/api/wsit-hsi-ddoc-ea-public-website-proxy/v1/content/gcs/download?resource=/public-website/webapp/contents/en/indexes/report/hsi/con_1Dec26.pdf",
+        "https://rbwm-api.hsbc.com.hk/pws-hk-hase-hsvm2-papi-prod-proxy/v1/hsvm/csv/trahkfund/holdings?mode=daily"
+      ],
+      "relationship": "两套逐股股息数据"
+    },
+    {
+      "id": 116,
+      "label": "已付分派／费率 · 来源一",
+      "reported_value": 0.76,
+      "unit": "",
+      "line_number": 224,
+      "raw_text": "| 已付分派／费率 | 正式公告 0.76 港元／0.06% | 经济通 0.76 港元、MoneyDJ 0.06% | 一致，分派采用港元柜台 |",
+      "fetched_value": 0.76,
+      "fetched_source": "2026 两期经理分派及正式公告",
+      "fetched_value2": 0.76,
+      "fetched_source2": "经济通派息记录",
+      "source_urls": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042401764.pdf",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1027/2026102700316.pdf",
+        "https://seg.etnet.com.hk/www/eng/stocks/realtime/quote_dividend.php?code=2800"
+      ],
+      "relationship": "独立发布渠道"
+    },
+    {
+      "id": 119,
+      "label": "2026 上半年股息收入、开支 · 来源二或复算",
+      "reported_value": 22.4,
+      "unit": "亿",
+      "line_number": 225,
+      "raw_text": "| 2026 上半年股息收入、开支 | 中报 22.43 亿、0.64395 亿港元 | Webull 约 22.4 亿、0.6439 亿港元 | 圆整精度内吻合 |",
+      "fetched_value": 22.4,
+      "fetched_source": "Webull 摘要 2.24 billion HKD",
+      "fetched_value2": 22.43098956,
+      "fetched_source2": "中期报告应计股息收入",
+      "source_urls": [
+        "https://www.webull.com/news/15440317357442048",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0821/2026082100887.pdf"
+      ],
+      "relationship": "独立发布渠道，同一基金账目"
+    }
+  ],
+  "最终估值口径复检": {
+    "结果": "准出",
+    "港元名义要求回报": "10.0%",
+    "C1币种、C2折现差、C3离散风险归属": "通过",
+    "保留警告": [
+      "扩大投资禁令与市场关闭未建模",
+      "联系汇率制度断裂未建模"
+    ],
+    "实测债息说明": "工具内置 4.70% 仅用于校验，市场参照为 2026-11-30 的 3.839%。两种参照下的三档加权年化回报相同。",
+    "工具输出": "========================================================================\n估值口径准出检查   币种=HKD   r=10.00%   ROIC=9%   g=1.0%/2.0%/3.0%\n========================================================================\n\n【C1】币种一致性 — r 与 g 必须用同一个币种\n     HKD 口径基准：港币与美元挂钩，口径同 USD\n     r 合理区间 [9.0%, 11.5%]   g 上限 4.0%   Rf 4.70%\n     → ✓ 通过\n\n【C2】分母宽度 — r-g 至少 5 个百分点\n     悲观  g= 1.0%  r-g= 9.0pct  PE=      9.9x  g+0.5pct → 9.8x (-1%)  \n     基准  g= 2.0%  r-g= 8.0pct  PE=      9.7x  g+0.5pct → 9.6x (-1%)  \n     乐观  g= 3.0%  r-g= 7.0pct  PE=      9.5x  g+0.5pct → 9.4x (-1%)  \n     → ✓ 通过\n\n【C3】离散风险归属 — 退市/VIE/地缘/监管必须归情景，不得进 r 或 β\n     ✓ 银行信用与平台盈利冲击 → 情景\n     ⚠ 扩大投资禁令与市场关闭 → 未建模\n     ⚠ 联系汇率制度断裂 → 未建模\n     β = 1.0（默认值，无需理由）\n     → ✓ 通过\n\n========================================================================\n⚠ C3: 「扩大投资禁令与市场关闭」未建模，必须写进报告的「限制」章节\n⚠ C3: 「联系汇率制度断裂」未建模，必须写进报告的「限制」章节\n\n【准出】三条硬约束全部通过，可以把估值写进报告。\n       但上述 2 条警告必须在报告里显式写出。"
+  },
+  "已归档的当日原始文件": {
+    "基金每日持仓.csv": "80d4105d348ca5a844e8d14ab4ee68dbda49843e6b1ad7897ff008244dc7a785",
+    "基金每日摘要.xlsx": "e6610dece122e5fa68d974c089801357ffe4a1d4a879a51070881cacdea54163"
+  }
+}
