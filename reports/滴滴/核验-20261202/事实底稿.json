@@ -1,0 +1,1637 @@
+{
+  "market": {
+    "sources": {
+      "close": "https://stockanalysis.com/quote/otc/DIDIY/history/?p=custom&start=2026-11-25&end=2026-12-01",
+      "schwab": "https://www.schwab.wallst.com/schwab/Prospect/charts/interactive/popup.asp?symbol=DIDIY",
+      "investing": "https://www.investing.com/equities/didi-global-adr-historical-data",
+      "finra": "https://cdn.finra.org/equity/regsho/daily/FORFshvol20261201.txt",
+      "finra_scope": "https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data/daily-short-sale-volume-files",
+      "20F": "https://www.sec.gov/Archives/edgar/data/1764757/000110465926042350/didi-20251231x20f.htm",
+      "edgar": "https://data.sec.gov/submissions/CIK0001764757.json",
+      "db": "https://adr.db.com/drwebrebrand/dr-universe/dr_details.html?identifier=11895",
+      "market_cap": "https://stockanalysis.com/quote/otc/DIDIY/financials/ratios/?ref=quote",
+      "stocktitan": "https://www.stocktitan.net/overview/DIDIY/",
+      "stock_quote": "https://stockanalysis.com/quote/otc/DIDIY/?ref=quote",
+      "fx": "https://guangdong.chinatax.gov.cn/gdsw/lvxx/2026-12/01/content_c24170ef32ba464cb30917566bfb538c.shtml",
+      "fx2": "https://www.chinamoney.com.cn/chinese/bkccpr/index.html",
+      "china_bond": "https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/more?workTime=2026-12-01&locale=cn_zh",
+      "china_bond_cross": "https://www.macroview.club/data?code=cn_bond_tenyear",
+      "otc": "https://www.otcmarkets.com/corporate-services/pink-market",
+      "dtc_fee": "https://www.dtcc.com/-/media/Files/pdf/2026/2/2/23474-26.pdf",
+      "ir_news": "https://ir.didiglobal.com/news-egm/news",
+      "heng_ren": "https://www.hengreninvestment.com/bring-didi-home/",
+      "uber_market": "https://stockanalysis.com/stocks/uber/financials/ratios/",
+      "uber_primary": "https://www.sec.gov/Archives/edgar/data/1543151/000154315126000041/uber-20260930.htm",
+      "uber_ttm": "https://stockanalysis.com/stocks/uber/revenue/",
+      "lyft_market": "https://stockanalysis.com/stocks/lyft/financials/ratios/",
+      "lyft_primary": "https://investor.lyft.com/financials/sec-filings/content/0001628280-26-071225/lyft-20260930.htm",
+      "lyft_ttm": "https://stockanalysis.com/stocks/lyft/revenue/",
+      "caocao_market": "https://stockanalysis.com/quote/hkg/2643/financials/ratios/",
+      "caocao_quote": "https://content.etnet.com.hk/content/cpyrevamp/tc/stock_quote.php?code=02643",
+      "caocao_2026h1": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0827/2026082700847_c.pdf",
+      "caocao_2025": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0327/2026032701787.pdf"
+    },
+    "equity": {
+      "classA_at_2026_03_20": 1050707618,
+      "classB_at_2026_03_20": 76171441,
+      "equal_ADS_per_ordinary": 4,
+      "equiv_ADS": 4507516236,
+      "market_vendor_equiv_shares_bn": 4.51,
+      "market_cap_vendor_SandP_USD_million": 13703,
+      "market_cap_vendor_StockTitan_USD_billion": 13.7,
+      "closing_date": "2026-12-01 EST",
+      "USD_per_ADS": 3.04,
+      "cashflow_currency_CNY_per_USD_1201_central_parity": 6.7069,
+      "capitalization_USD": "13702849357.44",
+      "capitalization_CNY": "91903640355.414336",
+      "2026_12_01_CGB_yield_curve_10yr_pct": 1.5626,
+      "OTC_market_tier": "Pink Limited (Schwab close 2026-12-01); Level I Sponsored ADR (Deutsche Bank)",
+      "record_date_2026_03_02_ADS_fee_USD": 0.02,
+      "FINRA_ORF_public_normal_hours_volume": 8838649,
+      "quote_source_caution": "Intraday snapshots on 12/1 provide stale 2.99 previous close and partial volume; settled StockAnalysis and Schwab post-close match."
+    },
+    "price_bars_USD_ADS": [
+      {
+        "date": "2026-11-25",
+        "open": 2.72,
+        "high": 2.85,
+        "low": 2.62,
+        "close": 2.81,
+        "adj_close": 2.81,
+        "volume": 8808080
+      },
+      {
+        "date": "2026-11-27",
+        "open": 2.79,
+        "high": 3.1,
+        "low": 2.78,
+        "close": 3.0,
+        "adj_close": 3.0,
+        "volume": 4982388
+      },
+      {
+        "date": "2026-11-30",
+        "open": 3.04,
+        "high": 3.11,
+        "low": 2.96,
+        "close": 3.0,
+        "adj_close": 3.0,
+        "volume": 6783244
+      },
+      {
+        "date": "2026-12-01",
+        "open": 2.92,
+        "high": 3.08,
+        "low": 2.91,
+        "close": 3.04,
+        "adj_close": 3.04,
+        "volume": 8858749
+      }
+    ],
+    "peers": {
+      "data_date": "2026-12-01 local close for each listed security. Market capitalization and enterprise values are millions of each listing currency, ratios are S&P/StockAnalysis reported.",
+      "UBER": {
+        "price_USD": 65.96,
+        "market_cap_m": 134684,
+        "enterprise_value_m": 138736,
+        "PS": 2.38,
+        "EV_sales": 2.45,
+        "P_FCF": 12.92,
+        "volume_multiples_comparability": "Uber 2026Q3 reports UK operating model change reduced recognized revenue by USD1.1bn"
+      },
+      "LYFT": {
+        "price_USD": 17.42,
+        "market_cap_m": 6557,
+        "enterprise_value_m": 5939,
+        "PS": 0.96,
+        "EV_sales": 0.87,
+        "P_FCF": 5.88
+      },
+      "2643.HK": {
+        "price_HKD_SandP": 7.83,
+        "price_HKD_etnet": 7.825,
+        "market_cap_m": 4488,
+        "enterprise_value_m": 11075,
+        "PS": 0.19,
+        "EV_sales": 0.46,
+        "P_FCF": null,
+        "ratio_sensitivity": "FY25 plus 2026H1 minus 2025H1 reported revenue c. CNY21.044bn, CNY/HKD0.85603 gives independently c.0.183x P/S. S&P reports 0.19."
+      },
+      "DIDIY_vendor_SandP": {
+        "market_cap_m": 13703,
+        "enterprise_value_m": 11002,
+        "PS": 0.37,
+        "PB": 1.06,
+        "EV_sales": 0.31,
+        "PE_TTM": null,
+        "P_FCF_TTM": null
+      },
+      "DIDIY_history_FY_end": {
+        "2025": {
+          "PS": 0.76,
+          "PB": 1.75,
+          "EV_sales": 0.6
+        },
+        "2024": {
+          "PS": 0.78,
+          "PB": 1.64,
+          "EV_sales": 0.62
+        },
+        "2023": {
+          "PS": 0.7,
+          "PB": 1.35,
+          "EV_sales": 0.61
+        }
+      }
+    },
+    "latest_public_release": "2026-11-27 Q3 earnings at IR. 20-F continues to explore another internationally recognized exchange. No issuer-verified HK listing application or listing date surfaced. October Hengr​en action is an investor campaign."
+  },
+  "financials": {
+    "information_cutoff": "2026-12-02 Asia/Shanghai 10:06",
+    "data_unit": "CNY millions unless otherwise indicated; annual raw statement amounts independently located in official filings, quarterly amounts in releases, periods based on November extract rechecked December 2",
+    "annual_periods": {
+      "2021": {
+        "revenue": "173827.382",
+        "cost": "156863.229",
+        "support": "7525.398",
+        "rd": "9414.646",
+        "operating_profit": "-48441.746",
+        "net_profit": "-49334.578",
+        "attributable_parent": "-49343.664",
+        "cfo": "-13413.86",
+        "capex": "6620.191",
+        "cash": "43429.717",
+        "treasury_short": "13172.754",
+        "treasury_long": "3722.64",
+        "gross": "16964.153",
+        "fcf": "-20034.051",
+        "cash_and_treasury": "60325.111",
+        "gross_margin_pct": "9.759194900605475379017098700",
+        "op_margin_pct": "-27.86773029809538292419315157",
+        "stockanalysis_comparable_gross_margin_pct": "5.429958670147836662465525710"
+      },
+      "2022": {
+        "revenue": "140791.683",
+        "cost": "115781.028",
+        "support": "6517.258",
+        "rd": "9555.566",
+        "operating_profit": "-17701.534",
+        "net_profit": "-11742.898",
+        "attributable_parent": "-11720.334",
+        "cfo": "-10218.602",
+        "capex": "2553.788",
+        "cash": "20855.252",
+        "treasury_short": "16965.708",
+        "treasury_long": "10199.802",
+        "gross": "25010.655",
+        "fcf": "-12772.390",
+        "cash_and_treasury": "48020.762",
+        "gross_margin_pct": "17.76429861982685440304027050",
+        "op_margin_pct": "-12.57285488944684324854615169",
+        "stockanalysis_comparable_gross_margin_pct": "13.13529081117668008841118832"
+      },
+      "2023": {
+        "revenue": "192379.918",
+        "cost": "162915.978",
+        "support": "7416.322",
+        "rd": "8933.956",
+        "operating_profit": "-2838.457",
+        "net_profit": "-4752.429",
+        "attributable_parent": "-4793.564",
+        "cfo": "3186.263",
+        "capex": "2340.49",
+        "cash": "27308.098",
+        "treasury_short": "19242.083",
+        "treasury_long": "7892.899",
+        "gross": "29463.940",
+        "fcf": "845.773",
+        "cash_and_treasury": "54443.080",
+        "gross_margin_pct": "15.31549670376717802738641359",
+        "op_margin_pct": "-1.475443502372217457749410206",
+        "stockanalysis_comparable_gross_margin_pct": "11.46045711486372501728584789"
+      },
+      "2024": {
+        "revenue": "206798.631",
+        "cost": "168993.092",
+        "support": "7903.989",
+        "rd": "7753.961",
+        "operating_profit": "1942.439",
+        "net_profit": "1274.788",
+        "attributable_parent": "1258.329",
+        "cfo": "6454.554",
+        "capex": "3607.603",
+        "cash": "12554.843",
+        "treasury_short": "37598.495",
+        "treasury_long": "3430.499",
+        "gross": "37805.539",
+        "fcf": "2846.951",
+        "cash_and_treasury": "53583.837",
+        "gross_margin_pct": "18.28132943491294195269600213",
+        "op_margin_pct": "0.9392900671571660452626497320",
+        "stockanalysis_comparable_gross_margin_pct": "14.45925916211698712841092260"
+      },
+      "2025": {
+        "revenue": "226701.433",
+        "cost": "183196.86",
+        "support": "8420.149",
+        "rd": "8440.101",
+        "operating_profit": "-3629.465",
+        "net_profit": "1005.156",
+        "attributable_parent": "992.647",
+        "cfo": "9816.065",
+        "capex": "3355.749",
+        "cash": "23808.032",
+        "treasury_short": "28207.341",
+        "treasury_long": "3691.387",
+        "gross": "43504.573",
+        "fcf": "6460.316",
+        "cash_and_treasury": "55706.760",
+        "gross_margin_pct": "19.19025055302583817368282802",
+        "op_margin_pct": "-1.600988997718422009268904798",
+        "stockanalysis_comparable_gross_margin_pct": "15.47604862294805167817355614"
+      }
+    },
+    "quarter_periods": {
+      "2025Q4": {
+        "revenue": "58445",
+        "cost": "47246",
+        "support": "2434",
+        "rd": "2470",
+        "operating_profit": "-2656",
+        "net_profit": "-333",
+        "attributable_parent": "-338",
+        "cfo": "1862",
+        "revenue_prior": "52914",
+        "revenue_china": "51717",
+        "revenue_intl": "4422",
+        "revenue_other": "2306",
+        "revenue_china_prior": "47401",
+        "revenue_intl_prior": "3008",
+        "revenue_other_prior": "2505",
+        "adj_ebita_china": "2618",
+        "adj_ebita_intl": "-3443",
+        "adj_ebita_other": "-1290",
+        "adj_ebita_total": "-2115",
+        "orders_china_million": "3578",
+        "orders_intl_million": "1265",
+        "orders_total_million": "4844",
+        "gtv_china": "87170",
+        "gtv_intl": "36590",
+        "gtv_total": "123759",
+        "gross": "11199",
+        "gross_margin_pct": "19.16160492770981264436649842",
+        "op_margin_pct": "-4.544443493883137992984857558",
+        "china_ebita_gtv_pct": "3.003326832625903407135482391",
+        "intl_ebita_gtv_pct": "-9.409674774528559715769335884",
+        "china_ebita_per_order": "0.7316936836221352711011738401",
+        "intl_ebita_per_order": "-2.721739130434782608695652174",
+        "revenue_growth_pct": "10.45281022035756132592508600",
+        "revenue_china_growth_pct": "9.105293137275584903272082900",
+        "revenue_intl_growth_pct": "47.00797872340425531914893620",
+        "revenue_other_growth_pct": "-7.944111776447105788423153690"
+      },
+      "2026Q1": {
+        "revenue": "58743",
+        "cost": "47300",
+        "support": "2224",
+        "rd": "2411",
+        "operating_profit": "-682",
+        "net_profit": "-1219",
+        "attributable_parent": "-1220",
+        "cfo": "-7735",
+        "revenue_prior": "53262",
+        "revenue_china": "52200",
+        "revenue_intl": "4451",
+        "revenue_other": "2092",
+        "revenue_china_prior": "48022",
+        "revenue_intl_prior": "3148",
+        "revenue_other_prior": "2092",
+        "adj_ebita_china": "3967",
+        "adj_ebita_intl": "-2885",
+        "adj_ebita_other": "-905",
+        "adj_ebita_total": "177",
+        "orders_china_million": "3547",
+        "orders_intl_million": "1255",
+        "orders_total_million": "4802",
+        "gtv_china": "85769",
+        "gtv_intl": "37575",
+        "gtv_total": "123344",
+        "gross": "11443",
+        "gross_margin_pct": "19.47976780212110379109000221",
+        "op_margin_pct": "-1.160989394481044549988934852",
+        "china_ebita_gtv_pct": "4.625214238244587205167368163",
+        "intl_ebita_gtv_pct": "-7.677977378576180971390552229",
+        "china_ebita_per_order": "1.118409923879334648999154215",
+        "intl_ebita_per_order": "-2.298804780876494023904382470",
+        "revenue_growth_pct": "10.29063872930043933761405880",
+        "revenue_china_growth_pct": "8.700179084586231310649285700",
+        "revenue_intl_growth_pct": "41.39135959339263024142312580",
+        "revenue_other_growth_pct": "0"
+      },
+      "2026Q2": {
+        "revenue": "62522",
+        "cost": "49910",
+        "support": "2449",
+        "rd": "2376",
+        "operating_profit": "1045",
+        "net_profit": "869",
+        "attributable_parent": "866",
+        "cfo": "-797",
+        "revenue_prior": "56404",
+        "revenue_china": "54778",
+        "revenue_intl": "5127",
+        "revenue_other": "2617",
+        "revenue_china_prior": "50330",
+        "revenue_intl_prior": "3413",
+        "revenue_other_prior": "2661",
+        "adj_ebita_china": "4167",
+        "adj_ebita_intl": "-2885",
+        "adj_ebita_other": "-742",
+        "adj_ebita_total": "540",
+        "orders_china_million": "3648",
+        "orders_intl_million": "1403",
+        "orders_total_million": "5052",
+        "gtv_china": "90350",
+        "gtv_intl": "43586",
+        "gtv_total": "133936",
+        "gross": "12612",
+        "gross_margin_pct": "20.17209942100380666005566041",
+        "op_margin_pct": "1.671411663094590704072166597",
+        "china_ebita_gtv_pct": "4.612064194798007747648035418",
+        "intl_ebita_gtv_pct": "-6.619097875464598724361033359",
+        "china_ebita_per_order": "1.142269736842105263157894737",
+        "intl_ebita_per_order": "-2.056307911617961511047754811",
+        "revenue_growth_pct": "10.84674845755620168782355860",
+        "revenue_china_growth_pct": "8.837671368964832108086628300",
+        "revenue_intl_growth_pct": "50.21974802226779958980369180",
+        "revenue_other_growth_pct": "-1.653513716647876738068395340"
+      },
+      "2026Q3": {
+        "revenue": "65741",
+        "cost": "52396",
+        "support": "2592",
+        "rd": "2764",
+        "operating_profit": "-801",
+        "net_profit": "-789",
+        "attributable_parent": "-792",
+        "cfo": "72",
+        "revenue_prior": "58590",
+        "revenue_china": "56850",
+        "revenue_intl": "6221",
+        "revenue_other": "2670",
+        "revenue_china_prior": "51846",
+        "revenue_intl_prior": "3964",
+        "revenue_other_prior": "2780",
+        "adj_ebita_china": "3674",
+        "adj_ebita_intl": "-2896",
+        "adj_ebita_other": "-769",
+        "adj_ebita_total": "10",
+        "orders_china_million": "3761",
+        "orders_intl_million": "1465",
+        "orders_total_million": "5226",
+        "gtv_china": "94322",
+        "gtv_intl": "46450",
+        "gtv_total": "140772",
+        "gross": "13345",
+        "gross_margin_pct": "20.29935656591776821161832038",
+        "op_margin_pct": "-1.218417730183599275946517394",
+        "china_ebita_gtv_pct": "3.895167617310913678675176523",
+        "intl_ebita_gtv_pct": "-6.234660925726587728740581270",
+        "china_ebita_per_order": "0.9768678542940707258707790481",
+        "intl_ebita_per_order": "-1.976791808873720136518771331",
+        "revenue_growth_pct": "12.20515446321897934801160610",
+        "revenue_china_growth_pct": "9.651660687420437449369286000",
+        "revenue_intl_growth_pct": "56.93743693239152371342078710",
+        "revenue_other_growth_pct": "-3.956834532374100719424460430"
+      }
+    },
+    "FY25_notes": {
+      "revenue_china": "201915.152",
+      "revenue_intl": "14946.690",
+      "revenue_other": "9839.591",
+      "adj_ebita_china": "12350.648",
+      "adj_ebita_intl": "-6050.039",
+      "adj_ebita_other": "-2629.369",
+      "adj_ebita_total": "3671.240",
+      "litigation_provision": "5297.364",
+      "sbc": "1963.506",
+      "end_cash_at_cayman_parent_only": "395",
+      "end_loan_receivable_amortized_cost_gross": "9969.579",
+      "end_loan_receivable_amortized_cost_allowance": "2496.846",
+      "end_FVOCI_loan_receivable_net_of_fairvalue_change": "4599.599",
+      "expected_credit_losses_expense_group": "6055.583"
+    },
+    "Q3_balance": {
+      "cash": 25356,
+      "short_treasury": 19170,
+      "long_treasury": 3311,
+      "unrestricted_cash_and_treasuries": 47837,
+      "short_borrowings": 24359,
+      "long_borrowings": 669,
+      "short_lease": 537,
+      "long_lease": 658,
+      "sub_preferred_liability": 10047,
+      "noncontrolling_equity": 187,
+      "parent_equity": 86691,
+      "goodwill": 46284,
+      "current_restricted_cash": 4525,
+      "noncurrent_restricted_cash": 22,
+      "pp_e": 9863,
+      "end_2025_pp_e": 5688,
+      "total_assets": 160090,
+      "accounts_receivable_and_contract_assets": 5550,
+      "prepayments_receivables_other_current_assets": 23969
+    },
+    "Q3_derived": {
+      "cash_and_short_treasury": 44526,
+      "borrowings": 25028,
+      "net_cash_before_leases": 19498,
+      "net_cash_after_leases": 18303,
+      "net_cash_after_leases_plus_long_treasury": 21614,
+      "capex_cashflow_TTM": null,
+      "FCF_TTM": null,
+      "EBITA_per_order_domestic": "0.9768678542940707258707790481",
+      "EBITA_per_order_international": "-1.976791808873720136518771331",
+      "EBITA_per100_GTV_domestic": "3.895167617310913678675176523",
+      "EBITA_per100_GTV_international": "-6.234660925726587728740581270",
+      "overseas_and_other_loss_as_pct_china_profit": "99.75503538377789874795862820",
+      "yoy_intl_EBITA_loss_per_order_change_pct": "36.48437801017604269963234020",
+      "domestic_GTV_per_order": "25.07896835947886200478596118",
+      "intl_GTV_per_order": "31.70648464163822525597269625",
+      "weighted_avg_ADS_basic": 4494354668
+    },
+    "TTM_Q4_25_plus_9m_26_company_rounded": {
+      "revenue": "245450",
+      "operating_profit": "-3094",
+      "net_profit": "-1472",
+      "attributable_parent": "-1484",
+      "cfo": "-6598",
+      "adj_ebita_china": "14427",
+      "adj_ebita_intl": "-12109",
+      "adj_ebita_other": "-3706",
+      "adj_ebita_total": "-1388",
+      "orders_china_million": "14535",
+      "orders_intl_million": "5388",
+      "gtv_china": "357611",
+      "gtv_intl": "164201",
+      "revenue_china": "215544",
+      "revenue_intl": "20221",
+      "revenue_other": "9685",
+      "FCF_upper_bound": "-6598",
+      "q1_settlement_cash": 5100
+    },
+    "StockAnalysis_annual_descending_TTM_FY25_to21": {
+      "summary": {
+        "Revenue": [
+          "245,450",
+          "226,701",
+          "206,799",
+          "192,380",
+          "140,792",
+          "173,827"
+        ],
+        "Gross Profit": [
+          "38,898",
+          "35,084",
+          "29,902",
+          "22,048",
+          "18,493",
+          "9,439"
+        ],
+        "Gross Margin": [
+          "15.85%",
+          "15.48%",
+          "14.46%",
+          "11.46%",
+          "13.13%",
+          "5.43%"
+        ],
+        "Operating Income": [
+          "-3,095",
+          "-3,629",
+          "1,942",
+          "-2,838",
+          "-17,702",
+          "-45,652"
+        ],
+        "Net Income": [
+          "-1,483",
+          "992.65",
+          "1,258",
+          "-4,794",
+          "-11,720",
+          "-50,031"
+        ],
+        "China Mobility": [
+          "210,541",
+          "201,915",
+          "185,741",
+          "175,034",
+          "125,931",
+          "160,521"
+        ],
+        "International": [
+          "17,964",
+          "14,947",
+          "11,043",
+          "7,842",
+          "5,863",
+          "3,622"
+        ],
+        "Other Initiatives": [
+          "9,796",
+          "9,840",
+          "10,015",
+          "9,504",
+          "8,998",
+          "9,684"
+        ]
+      },
+      "cashflows": {
+        "Net Income": [
+          "-1,483",
+          "992.65",
+          "1,258",
+          "-4,794",
+          "-11,720",
+          "-49,344"
+        ],
+        "Operating Cash Flow": [
+          "-6,598",
+          "9,816",
+          "6,455",
+          "3,186",
+          "-10,219",
+          "-13,414"
+        ],
+        "Capital Expenditures": [
+          "-3,356",
+          "-3,356",
+          "-3,608",
+          "-2,340",
+          "-2,554",
+          "-6,620"
+        ],
+        "Free Cash Flow": [
+          "-9,954",
+          "6,460",
+          "2,847",
+          "845.77",
+          "-12,772",
+          "-20,034"
+        ],
+        "Free Cash Flow After Leases": [
+          "-10,510",
+          "5,904",
+          "2,281",
+          "145.75",
+          "-13,567",
+          "-20,034"
+        ]
+      }
+    },
+    "StockAnalysis_quarter_descending_q3_to_q4": {
+      "income": {
+        "Revenue": [
+          "65,741",
+          "62,522",
+          "58,743",
+          "58,445",
+          "58,590",
+          "56,404",
+          "53,262",
+          "52,914",
+          "53,949",
+          "50,864",
+          "49,072",
+          "49,419",
+          "51,401",
+          "48,848",
+          "42,712",
+          "36,470",
+          "36,470",
+          "32,004",
+          "33,926",
+          "40,777"
+        ],
+        "Gross Profit": [
+          "10,753",
+          "10,163",
+          "9,219",
+          "8,765",
+          "9,046",
+          "9,078",
+          "8,195",
+          "7,542",
+          "8,223",
+          "7,547",
+          "6,595",
+          "5,748",
+          "5,937",
+          "5,713",
+          "4,650",
+          "4,944",
+          "4,923",
+          "4,466",
+          "4,313",
+          "3,148"
+        ],
+        "Gross Margin": [
+          "16.36%",
+          "16.25%",
+          "15.69%",
+          "15.00%",
+          "15.44%",
+          "16.10%",
+          "15.39%",
+          "14.25%",
+          "15.24%",
+          "14.84%",
+          "13.44%",
+          "11.63%",
+          "11.55%",
+          "11.70%",
+          "10.89%",
+          "13.56%",
+          "13.50%",
+          "13.96%",
+          "12.71%",
+          "7.72%"
+        ],
+        "Operating Income": [
+          "-800",
+          "1,045",
+          "-682",
+          "-2,656",
+          "416",
+          "-3,221",
+          "1,832",
+          "-235.56",
+          "914",
+          "893",
+          "406",
+          "247.54",
+          "-357",
+          "-975",
+          "-1,754",
+          "-2,000",
+          "-2,123",
+          "-2,556",
+          "-6,790",
+          "-5,340"
+        ],
+        "Net Income": [
+          "-792",
+          "866",
+          "-1,220",
+          "-337.35",
+          "1,459",
+          "-2,485",
+          "2,356",
+          "-1,341",
+          "929",
+          "3,024",
+          "816",
+          "44.44",
+          "-284",
+          "-3,394",
+          "-1,160",
+          "11,481",
+          "-1,480",
+          "-5,445",
+          "-10,861",
+          "-383.28"
+        ]
+      },
+      "balance": {
+        "Cash & Equivalents": [
+          "25,356",
+          "20,517",
+          "20,648",
+          "23,808",
+          "18,664",
+          "21,165",
+          "13,255",
+          "12,555",
+          "14,153",
+          "19,378",
+          "21,728",
+          "27,308",
+          "-",
+          "18,823",
+          "-",
+          "20,855",
+          "20,855",
+          "-",
+          "-",
+          "43,430"
+        ],
+        "Short-Term Investments": [
+          "19,170",
+          "24,765",
+          "25,438",
+          "24,141",
+          "35,399",
+          "36,939",
+          "38,943",
+          "31,940",
+          "29,418",
+          "27,109",
+          "23,275",
+          "20,339",
+          "-",
+          "20,545",
+          "-",
+          "17,548",
+          "17,548",
+          "-",
+          "-",
+          "13,344"
+        ],
+        "Cash & Short-Term Investments": [
+          "44,526",
+          "45,282",
+          "46,086",
+          "54,841",
+          "54,063",
+          "58,104",
+          "52,198",
+          "51,842",
+          "43,571",
+          "46,487",
+          "45,003",
+          "47,647",
+          "-",
+          "39,368",
+          "38,403",
+          "38,403",
+          "38,403",
+          "-",
+          "56,773",
+          "56,773"
+        ],
+        "Restricted Cash": [
+          "4,525",
+          "4,150",
+          "3,403",
+          "3,610",
+          "3,219",
+          "2,744",
+          "2,087",
+          "1,723",
+          "1,902",
+          "1,335",
+          "1,191",
+          "1,139",
+          "-",
+          "972",
+          "-",
+          "803.96",
+          "803.96",
+          "-",
+          "-",
+          "443.76"
+        ],
+        "Goodwill": [
+          "46,284",
+          "46,284",
+          "46,284",
+          "46,284",
+          "46,284",
+          "46,284",
+          "46,284",
+          "46,284",
+          "46,284",
+          "46,378",
+          "46,378",
+          "46,284",
+          "-",
+          "46,378",
+          "-",
+          "46,284",
+          "46,378",
+          "-",
+          "-",
+          "46,378"
+        ],
+        "Current Portion of Long-Term Debt": [
+          "24,359",
+          "21,233",
+          "15,988",
+          "12,354",
+          "14,587",
+          "18,672",
+          "12,630",
+          "10,755",
+          "9,804",
+          "-",
+          "-",
+          "7,697",
+          "-",
+          "-",
+          "-",
+          "4,940",
+          "-",
+          "-",
+          "-",
+          "-"
+        ],
+        "Current Portion of Leases": [
+          "537",
+          "519",
+          "471",
+          "476.5",
+          "462",
+          "466",
+          "467",
+          "473.35",
+          "535",
+          "405",
+          "435",
+          "472.63",
+          "-",
+          "462",
+          "-",
+          "662.74",
+          "523.02",
+          "-",
+          "-",
+          "516.88"
+        ],
+        "Long-Term Debt": [
+          "669",
+          "283",
+          "322",
+          "230.83",
+          "1,261",
+          "1,417",
+          "1,003",
+          "728.86",
+          "642",
+          "731",
+          "1,017",
+          "1,044",
+          "-",
+          "849",
+          "-",
+          "149.93",
+          "149.93",
+          "-",
+          "-",
+          "1,681"
+        ],
+        "Long-Term Leases": [
+          "658",
+          "618",
+          "651",
+          "703.91",
+          "724",
+          "789",
+          "674",
+          "700.9",
+          "635",
+          "510",
+          "552",
+          "655.85",
+          "-",
+          "641",
+          "-",
+          "805.03",
+          "734.88",
+          "-",
+          "-",
+          "654.88"
+        ],
+        "Total Common Equity": [
+          "86,691",
+          "88,172",
+          "89,067",
+          "98,071",
+          "100,692",
+          "97,801",
+          "102,034",
+          "98,584",
+          "98,652",
+          "96,640",
+          "96,754",
+          "99,300",
+          "-",
+          "96,930",
+          "95,276",
+          "102,156",
+          "95,276",
+          "-",
+          "112,047",
+          "112,047"
+        ],
+        "Minority Interest": [
+          "187",
+          "184",
+          "134",
+          "132.77",
+          "128",
+          "122",
+          "119",
+          "117.76",
+          "113",
+          "15,052",
+          "15,048",
+          "101.3",
+          "-",
+          "14,653",
+          "-",
+          "45.43",
+          "14,149",
+          "-",
+          "-",
+          "13,400"
+        ],
+        "Total Debt": [
+          "26,223",
+          "22,653",
+          "17,432",
+          "13,765",
+          "17,034",
+          "21,344",
+          "14,774",
+          "12,658",
+          "11,616",
+          "10,286",
+          "11,256",
+          "9,870",
+          "-",
+          "6,909",
+          "6,348",
+          "6,558",
+          "6,348",
+          "-",
+          "9,691",
+          "9,691"
+        ],
+        "Net Cash (Debt)": [
+          "18,303",
+          "22,629",
+          "28,654",
+          "41,076",
+          "37,029",
+          "36,760",
+          "37,424",
+          "39,185",
+          "31,955",
+          "36,201",
+          "33,747",
+          "37,777",
+          "-",
+          "32,459",
+          "32,055",
+          "31,845",
+          "32,055",
+          "-",
+          "47,082",
+          "47,082"
+        ]
+      },
+      "cashflows": {
+        "Operating Cash Flow": [
+          "72",
+          "-797",
+          "-7,735",
+          "1,862",
+          "2,754",
+          "3,272",
+          "1,928",
+          "3,322",
+          "1,910",
+          "1,377",
+          "-683",
+          "696.26",
+          "1,450",
+          "707",
+          "333",
+          "-4,156",
+          "-3,492",
+          "1,305",
+          "-1,286",
+          "-1,032"
+        ],
+        "Capital Expenditures": [
+          "-",
+          "-",
+          "-",
+          "-3,356",
+          "-",
+          "-",
+          "-",
+          "-3,608",
+          "-",
+          "-",
+          "-",
+          "-2,340",
+          "-",
+          "-",
+          "-",
+          "-1,277",
+          "-1,277",
+          "-",
+          "-",
+          "-6,620"
+        ],
+        "Free Cash Flow": [
+          "72",
+          "-797",
+          "-7,735",
+          "-1,494",
+          "2,754",
+          "3,272",
+          "1,928",
+          "-286.05",
+          "1,910",
+          "1,377",
+          "-683",
+          "-1,644",
+          "1,450",
+          "707",
+          "333",
+          "-5,433",
+          "-4,769",
+          "1,305",
+          "-1,286",
+          "-7,652"
+        ]
+      }
+    },
+    "notes": [
+      "Issuer quarterly results use the IR release. SEC submissions checked separately, most recent entry on the search date was the 2026-05-01 ownership filing.",
+      "FY2021 U.S. GAAP; FY2022 restated IFRS 2024 20-F; FY2023–25 IFRS 2025 20-F. Gross margin is revenue less reported cost of revenue over revenue, independent of operations and support expense. S&P/StockAnalysis instead includes operations/support in COGS.",
+      "FY2021 S&P overview net loss to common shares includes redeemable NCI accretion but cashflow tab gives parent loss. Some standardized operating profit excludes FY2021 items, use audited data. Net income and income applicable to ordinary FY2021 shares are distinct.",
+      "The quarterly segment breakdown on StockAnalysis dates to 2026Q2, but Q3 balance and P&L are updated. The Q4 2025 segment Other comparison is 2307 vs release 2306; Q4 parent net loss -337.35 vs company -338 (RMB million).",
+      "Q3 cashflow sums: the three 2026 quarters under CapEx show dashes and the entire 2025 annual cash outflow is assigned to Q4 by S&P. Cashflow headline 9/30/26 TTM FCF -9954 is unreliable. Since actual CapEx was positive, actual gross-outflow FCF is more negative than CFO -6598.",
+      "Separate return of capital: Q3 short-term subsidiary preferred shares financial liability 10047. The majority voting control of fintech is expected to remain after up-to-US$120m financing, which includes parent; not all external proceeds.",
+      "Cash and cash equivalents exclude restricted cash. 2025 group FY balance cash and current treasury holdings differ 5.43% from S&P cash/current investments (S&P includes a different asset scope).",
+      "Q3 statement liquidity p5; P&L p8; balance p10; cash flow p11; segment p2/12. FY25 20-F Notes 7, 8, 24–28; management cashflow pp127–129. Q3 release removed Platform Sales, Q2 still reports domestic 21916, international 3256; do not backfill from revenue."
+    ],
+    "urls": {
+      "FY21": "https://www.sec.gov/Archives/edgar/data/1764757/000110465924047255/didi-20231231x20f.htm",
+      "FY22": "https://www.sec.gov/Archives/edgar/data/1764757/000141057825000806/didi-20241231x20f.htm",
+      "FY23-25": "https://www.sec.gov/Archives/edgar/data/1764757/000110465926042350/didi-20251231x20f.htm",
+      "25Q4": "https://ir.didiglobal.com/static-files/893cd576-17a8-4e80-b158-0f2b44e131a2",
+      "26Q1": "https://ir.didiglobal.com/static-files/ecefa64e-9101-4928-a628-89a2eeed2fd0",
+      "26Q2": "https://ir.didiglobal.com/static-files/830e3adc-50e1-4422-808b-21995cf75b75",
+      "26Q3": "https://ir.didiglobal.com/static-files/c5b94840-3bdd-4fd1-bdde-f0a531493da0",
+      "independent_cashflow": "https://stockanalysis.com/quote/otc/DIDIY/financials/cash-flow-statement/",
+      "independent_annual": "https://stockanalysis.com/quote/otc/DIDIY/financials/",
+      "independent_quarters": "https://stockanalysis.com/quote/otc/DIDIY/financials/?p=quarterly",
+      "independent_intl_q3_etc": "https://www.ithome.com/1/033/616.htm",
+      "independent_q3_netprofit_and_revenue": "https://ca.marketscreener.com/news/chinese-ride-hailing-group-didi-swings-to-third-quarter-net-loss-ce7851d9dd8ef327",
+      "independent_q3_EBITA_and_attributable": "https://uk.investing.com/news/stock-market-news/didi-global-q3-revenue-rises-12-but-net-loss-widens-93CH-5006225",
+      "independent_annual_gross": "https://finance.yahoo.com/quote/DIDIY/financials/",
+      "independent_fy21_gross": "https://www.chartmill.com/stock/quote/DIDI/financials/income-statement",
+      "FY21_treasury": "https://www.sec.gov/Archives/edgar/data/1764757/000110465923053304/didi-20221231x20f.htm",
+      "Q3": "https://ir.didiglobal.com/static-files/c5b94840-3bdd-4fd1-bdde-f0a531493da0",
+      "ir_news": "https://ir.didiglobal.com/news-egm/news",
+      "SEC_recent_filings": "https://data.sec.gov/submissions/CIK0001764757.json",
+      "sina_q3": "https://finance.sina.com.cn/roll/2026-11-27/doc-inkaewtz3110499.shtml",
+      "q3_ic": "https://www.investing.com/news/earnings/didi-global-q3-revenue-rises-12-but-net-loss-widens-93CH-5053190",
+      "sa_q_balance": "https://stockanalysis.com/quote/otc/DIDIY/financials/balance-sheet/?p=quarterly",
+      "sa_q_cashflow": "https://stockanalysis.com/quote/otc/DIDIY/financials/cash-flow-statement/?p=quarterly",
+      "sa_y_balance": "https://stockanalysis.com/quote/otc/DIDIY/financials/balance-sheet/",
+      "east_income": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_USF10_FN_INCOME&columns=ALL&pageSize=1000&filter=%28SECURITY_CODE%3D%22DIDIY%22%29",
+      "east_balance": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_USF10_FN_BALANCE&columns=ALL&pageSize=1000&filter=%28SECURITY_CODE%3D%22DIDIY%22%29",
+      "cmb_report_1128": "https://www.nxny.com/report/view_6541660.html",
+      "uob_report_1130": "https://uobkh.com.sg/en/research/company-hk-didi-global-inc-30112026"
+    },
+    "tool_crosschecks": [
+      {
+        "field": "2021收入",
+        "values": {
+          "20-F": 173827.382,
+          "东方财富": 173827.382
+        }
+      },
+      {
+        "field": "2021原报表毛利",
+        "values": {
+          "20-F": 16964.153,
+          "东方财富": 16964.153
+        }
+      },
+      {
+        "field": "2021经营利润",
+        "values": {
+          "20-F": -48441.746,
+          "东方财富": -48441.746
+        }
+      },
+      {
+        "field": "2021归母净利",
+        "values": {
+          "20-F": -49343.664,
+          "东方财富": -49343.664,
+          "StockAnalysis现金流表": -49344.0
+        }
+      },
+      {
+        "field": "2021研发费",
+        "values": {
+          "20-F": 9414.646,
+          "东方财富": 9414.646
+        }
+      },
+      {
+        "field": "2021经营净现金流",
+        "values": {
+          "20-F": -13413.86,
+          "StockAnalysis": -13414.0
+        }
+      },
+      {
+        "field": "2021购建资产支出",
+        "values": {
+          "20-F": 6620.191,
+          "StockAnalysis": 6620.0
+        }
+      },
+      {
+        "field": "2021自由现金流",
+        "values": {
+          "20-F": -20034.051,
+          "StockAnalysis": -20034.0
+        }
+      },
+      {
+        "field": "2021现金及等价物",
+        "values": {
+          "20-F": 43429.717,
+          "东方财富": 43429.717
+        }
+      },
+      {
+        "field": "2022收入",
+        "values": {
+          "20-F": 140791.683,
+          "东方财富": 140791.683
+        }
+      },
+      {
+        "field": "2022原报表毛利",
+        "values": {
+          "20-F": 25010.655,
+          "东方财富": 25010.655
+        }
+      },
+      {
+        "field": "2022经营利润",
+        "values": {
+          "20-F": -17701.534,
+          "东方财富": -17701.534
+        }
+      },
+      {
+        "field": "2022归母净利",
+        "values": {
+          "20-F": -11720.334,
+          "东方财富": -11720.334,
+          "StockAnalysis现金流表": -11720.0
+        }
+      },
+      {
+        "field": "2022研发费",
+        "values": {
+          "20-F": 9555.566,
+          "东方财富": 9555.566
+        }
+      },
+      {
+        "field": "2022经营净现金流",
+        "values": {
+          "20-F": -10218.602,
+          "StockAnalysis": -10219.0
+        }
+      },
+      {
+        "field": "2022购建资产支出",
+        "values": {
+          "20-F": 2553.788,
+          "StockAnalysis": 2554.0
+        }
+      },
+      {
+        "field": "2022自由现金流",
+        "values": {
+          "20-F": -12772.39,
+          "StockAnalysis": -12772.0
+        }
+      },
+      {
+        "field": "2022现金及等价物",
+        "values": {
+          "20-F": 20855.252,
+          "东方财富": 20855.252
+        }
+      },
+      {
+        "field": "2023收入",
+        "values": {
+          "20-F": 192379.918,
+          "东方财富": 192379.918
+        }
+      },
+      {
+        "field": "2023原报表毛利",
+        "values": {
+          "20-F": 29463.94,
+          "东方财富": 29463.94
+        }
+      },
+      {
+        "field": "2023经营利润",
+        "values": {
+          "20-F": -2838.457,
+          "东方财富": -2838.457
+        }
+      },
+      {
+        "field": "2023归母净利",
+        "values": {
+          "20-F": -4793.564,
+          "东方财富": -4793.564,
+          "StockAnalysis现金流表": -4794.0
+        }
+      },
+      {
+        "field": "2023研发费",
+        "values": {
+          "20-F": 8933.956,
+          "东方财富": 8933.956
+        }
+      },
+      {
+        "field": "2023经营净现金流",
+        "values": {
+          "20-F": 3186.263,
+          "StockAnalysis": 3186.0
+        }
+      },
+      {
+        "field": "2023购建资产支出",
+        "values": {
+          "20-F": 2340.49,
+          "StockAnalysis": 2340.0
+        }
+      },
+      {
+        "field": "2023自由现金流",
+        "values": {
+          "20-F": 845.773,
+          "StockAnalysis": 845.77
+        }
+      },
+      {
+        "field": "2023现金及等价物",
+        "values": {
+          "20-F": 27308.098,
+          "东方财富": 27308.098
+        }
+      },
+      {
+        "field": "2024收入",
+        "values": {
+          "20-F": 206798.631,
+          "东方财富": 206798.631
+        }
+      },
+      {
+        "field": "2024原报表毛利",
+        "values": {
+          "20-F": 37805.539,
+          "东方财富": 37805.539
+        }
+      },
+      {
+        "field": "2024经营利润",
+        "values": {
+          "20-F": 1942.439,
+          "东方财富": 1942.439
+        }
+      },
+      {
+        "field": "2024归母净利",
+        "values": {
+          "20-F": 1258.329,
+          "东方财富": 1258.329,
+          "StockAnalysis现金流表": 1258.0
+        }
+      },
+      {
+        "field": "2024研发费",
+        "values": {
+          "20-F": 7753.961,
+          "东方财富": 7753.961
+        }
+      },
+      {
+        "field": "2024经营净现金流",
+        "values": {
+          "20-F": 6454.554,
+          "StockAnalysis": 6455.0
+        }
+      },
+      {
+        "field": "2024购建资产支出",
+        "values": {
+          "20-F": 3607.603,
+          "StockAnalysis": 3608.0
+        }
+      },
+      {
+        "field": "2024自由现金流",
+        "values": {
+          "20-F": 2846.951,
+          "StockAnalysis": 2847.0
+        }
+      },
+      {
+        "field": "2024现金及等价物",
+        "values": {
+          "20-F": 12554.843,
+          "东方财富": 12554.843
+        }
+      },
+      {
+        "field": "2025收入",
+        "values": {
+          "20-F": 226701.433,
+          "东方财富": 226701.433
+        }
+      },
+      {
+        "field": "2025原报表毛利",
+        "values": {
+          "20-F": 43504.573,
+          "东方财富": 43504.573
+        }
+      },
+      {
+        "field": "2025经营利润",
+        "values": {
+          "20-F": -3629.465,
+          "东方财富": -3629.465
+        }
+      },
+      {
+        "field": "2025归母净利",
+        "values": {
+          "20-F": 992.647,
+          "东方财富": 992.647,
+          "StockAnalysis现金流表": 992.65
+        }
+      },
+      {
+        "field": "2025研发费",
+        "values": {
+          "20-F": 8440.101,
+          "东方财富": 8440.101
+        }
+      },
+      {
+        "field": "2025经营净现金流",
+        "values": {
+          "20-F": 9816.065,
+          "StockAnalysis": 9816.0
+        }
+      },
+      {
+        "field": "2025购建资产支出",
+        "values": {
+          "20-F": 3355.749,
+          "StockAnalysis": 3356.0
+        }
+      },
+      {
+        "field": "2025自由现金流",
+        "values": {
+          "20-F": 6460.316,
+          "StockAnalysis": 6460.0
+        }
+      },
+      {
+        "field": "2025现金及等价物",
+        "values": {
+          "20-F": 23808.032,
+          "东方财富": 23808.032
+        }
+      },
+      {
+        "field": "2026Q3 现金及等价物",
+        "values": {
+          "IR季报": 25356.0,
+          "StockAnalysis": 25356.0
+        }
+      },
+      {
+        "field": "2026Q3 短期司库理财",
+        "values": {
+          "IR季报": 19170.0,
+          "StockAnalysis": 19170.0
+        }
+      },
+      {
+        "field": "2026Q3 流动借款",
+        "values": {
+          "IR季报": 24359.0,
+          "StockAnalysis": 24359.0
+        }
+      },
+      {
+        "field": "2026Q3 非流动借款",
+        "values": {
+          "IR季报": 669.0,
+          "StockAnalysis": 669.0
+        }
+      },
+      {
+        "field": "2026Q3 流动租赁",
+        "values": {
+          "IR季报": 537.0,
+          "StockAnalysis": 537.0
+        }
+      },
+      {
+        "field": "2026Q3 非流动租赁",
+        "values": {
+          "IR季报": 658.0,
+          "StockAnalysis": 658.0
+        }
+      },
+      {
+        "field": "2026Q3 归母权益",
+        "values": {
+          "IR季报": 86691.0,
+          "StockAnalysis": 86691.0
+        }
+      },
+      {
+        "field": "2026Q3 非控股权益",
+        "values": {
+          "IR季报": 187.0,
+          "StockAnalysis": 187.0
+        }
+      },
+      {
+        "field": "2026Q3 商誉",
+        "values": {
+          "IR季报": 46284.0,
+          "StockAnalysis": 46284.0
+        }
+      },
+      {
+        "field": "2025严格净现金",
+        "values": {
+          "20-F现金+短期司库理财-借款": 39430.89,
+          "东方财富同口径": 39430.89
+        }
+      },
+      {
+        "field": "2026Q3严格净现金",
+        "values": {
+          "IR": 19498.0,
+          "StockAnalysis现金短期理财-两项借款": 19498.0
+        }
+      },
+      {
+        "field": "2026Q3加租赁后净现金",
+        "values": {
+          "IR": 18303.0,
+          "StockAnalysis": 18303.0
+        }
+      },
+      {
+        "field": "2026Q3收入",
+        "values": {
+          "季度公司公告": 65741.0,
+          "StockAnalysis": 65741.0
+        }
+      },
+      {
+        "field": "2026Q3归母净利",
+        "values": {
+          "季度公司公告": -792.0,
+          "StockAnalysis": -792.0
+        }
+      },
+      {
+        "field": "2026Q3经营现金流",
+        "values": {
+          "季度公司公告": 72.0,
+          "StockAnalysis": 72.0
+        }
+      },
+      {
+        "field": "2026Q2收入",
+        "values": {
+          "季度公司公告": 62522.0,
+          "StockAnalysis": 62522.0
+        }
+      },
+      {
+        "field": "2026Q2归母净利",
+        "values": {
+          "季度公司公告": 866.0,
+          "StockAnalysis": 866.0
+        }
+      },
+      {
+        "field": "2026Q2经营现金流",
+        "values": {
+          "季度公司公告": -797.0,
+          "StockAnalysis": -797.0
+        }
+      },
+      {
+        "field": "2026Q1收入",
+        "values": {
+          "季度公司公告": 58743.0,
+          "StockAnalysis": 58743.0
+        }
+      },
+      {
+        "field": "2026Q1归母净利",
+        "values": {
+          "季度公司公告": -1220.0,
+          "StockAnalysis": -1220.0
+        }
+      },
+      {
+        "field": "2026Q1经营现金流",
+        "values": {
+          "季度公司公告": -7735.0,
+          "StockAnalysis": -7735.0
+        }
+      },
+      {
+        "field": "2025Q4收入",
+        "values": {
+          "季度公司公告": 58445.0,
+          "StockAnalysis": 58445.0
+        }
+      },
+      {
+        "field": "2025Q4归母净利",
+        "values": {
+          "季度公司公告": -338.0,
+          "StockAnalysis": -337.35
+        }
+      },
+      {
+        "field": "2025Q4经营现金流",
+        "values": {
+          "季度公司公告": 1862.0,
+          "StockAnalysis": 1862.0
+        }
+      },
+      {
+        "field": "2026Q3中国出行调整EBITA",
+        "values": {
+          "IR": 3674.0,
+          "上市之家/新浪": 3674.0
+        }
+      },
+      {
+        "field": "2026Q3国际调整EBITA",
+        "values": {
+          "IR": -2896.0,
+          "招商证券": -2896.0,
+          "上市之家/新浪约值": -2900.0
+        }
+      },
+      {
+        "field": "2026Q3其他调整EBITA",
+        "values": {
+          "IR": -769.0,
+          "招商证券": -769.0
+        }
+      },
+      {
+        "field": "2026Q3毛利率",
+        "values": {
+          "IR毛利除收入": 20.299356565917765,
+          "大华继显": 20.3
+        }
+      },
+      {
+        "field": "2026Q3合并净亏损",
+        "values": {
+          "IR": -789.0,
+          "路透": -789.0
+        }
+      },
+      {
+        "field": "2026Q3滚动经营现金流",
+        "values": {
+          "4Q25+9M26": -6598.0,
+          "StockAnalysis": -6598.0
+        }
+      }
+    ]
+  }
+}
