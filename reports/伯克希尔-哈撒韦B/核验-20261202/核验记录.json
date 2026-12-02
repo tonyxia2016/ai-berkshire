@@ -1,0 +1,4704 @@
+{
+  "research_cutoff": "2026-12-02 北京时间下午；NYSE 2026-12-02常规盘开盘前",
+  "regular_close_date": "2026-12-01 America/New_York",
+  "balance_sheet_date": "2026-09-30",
+  "units": "报告与模型用十亿美元，每股美元及比例除外。source_observations 使用逐行标注单位。",
+  "sources": {
+    "reuters": "https://au.investing.com/news/stock-market-news/berkshire-hathaway-speeds-up-stock-buybacks-though-profit-falls-4753716",
+    "q3": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+    "k23": "https://www.sec.gov/Archives/edgar/data/1067983/000095017024019719/brka-20231231.htm",
+    "k25": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+    "ar25": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+    "q1": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+    "q2": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+    "rel25": "https://www.berkshirehathaway.com/news/feb2826.pdf",
+    "rel3": "https://www.berkshirehathaway.com/news/nov0726.pdf",
+    "ratios": "https://stockanalysis.com/stocks/brk.b/financials/ratios/",
+    "pricehistory": "https://chartexchange.com/symbol/nyse-brk.b/historical",
+    "sa": "https://stockanalysis.com/stocks/brk.b/financials/",
+    "saq": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+    "balance": "https://stockanalysis.com/stocks/brk.b/financials/balance-sheet/?p=quarterly",
+    "cashflow": "https://stockanalysis.com/stocks/brk.b/financials/cash-flow-statement/",
+    "cnbc": "https://link.cnbc.com/public/48314953",
+    "sysco": "https://www.sec.gov/Archives/edgar/data/96021/000009602126000046/syy2027q1pressrelease.htm",
+    "naic": "https://content.naic.org/sites/default/files/publication-msr-pb-property-casualty.pdf#page=405",
+    "unp": "https://www.sec.gov/Archives/edgar/data/100885/000010088526000321/unp-20260930.htm",
+    "bhepres": "https://www.berkshirehathaway.com/bhenergy/BHE2026InvestPresent.pdf",
+    "pacific": "https://www.sec.gov/Archives/edgar/data/1098296/000108131626000026/bhe-20260930.htm",
+    "ar20": "https://www.berkshirehathaway.com/2020ar/2020ar.pdf",
+    "treasury": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv",
+    "chair": "https://www.berkshirehathaway.com/news/sep1826.pdf",
+    "proxy": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526106253/d882687ddef14a.htm",
+    "pay": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526004727/d32284d8ka.htm",
+    "form4": "https://www.sec.gov/Archives/edgar/data/1646348/000119312526092556/xslF345X05/ownership.xml",
+    "gift": "https://www.berkshirehathaway.com/news/nov1626.pdf",
+    "13d": "https://www.sec.gov/Archives/edgar/data/315090/000119312526465884/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "news": "https://www.berkshirehathaway.com/news/2026news.html",
+    "eia": "https://www.eia.gov/outlooks/steo/archives/Nov26.pdf",
+    "stb": "https://www.stb.gov/resources/major-railroad-mergers/",
+    "chubb": "https://stockanalysis.com/stocks/cb/financials/ratios/",
+    "markel": "https://stockanalysis.com/stocks/mkl/financials/ratios/",
+    "unpmult": "https://stockanalysis.com/stocks/unp/financials/ratios/",
+    "13f": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/xslForm13F_X02/60471.xml",
+    "aapl": "https://stockanalysis.com/stocks/aapl/history/",
+    "googl": "https://stockanalysis.com/stocks/googl/history/",
+    "munger": "https://www.berkshirehathaway.com/2014ar/2014ar.pdf#page=42",
+    "duan": "https://xueqiu.com/1247347556/345537741",
+    "lilu": "https://cdn.prod.website-files.com/5ef3c7300432b40ed865991a/67a4f75703627bd3a927077e_Global%20Value%20Investing%20in%20Our%20Era%20%282024-12-07%29.pdf#page=25",
+    "macrorev": "https://www.macrotrends.net/stocks/charts/BRK.B/berkshire-hathaway/revenue",
+    "macronet": "https://www.macrotrends.net/stocks/charts/BRK.B/berkshire-hathaway/net-income",
+    "q325": "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf",
+    "rel23": "https://www.berkshirehathaway.com/news/feb2424.pdf",
+    "rel1": "https://www.berkshirehathaway.com/news/may0226.pdf",
+    "rel2": "https://www.berkshirehathaway.com/news/aug0826.pdf",
+    "sw": "https://www.schwab.wallst.com/Research/Public/stocks/summary/?symbol=BRK.B",
+    "yahoo": "https://finance.yahoo.com/quote/BRK-B/history/",
+    "bsfy": "https://stockanalysis.com/stocks/brk.b/financials/balance-sheet/",
+    "bhei": "https://www.sec.gov/Archives/edgar/data/1603291/000108131626000026/bhe-20260930.htm",
+    "AP": "https://apnews.com/article/815275690be3053d772802d97415ff26",
+    "NAIC crosscheck": "https://statranker.org/economy/u-s-auto-insurance-market-share-2025-top-100-companies-groups/",
+    "stock_facts": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json",
+    "MT_CFO": "https://www.macrotrends.net/stocks/charts/BRK.B/berkshire-hathaway/cash-flow-from-operating-activities",
+    "report_model": "估值复算.py",
+    "passing": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+    "close": "https://stockanalysis.com/stocks/brk.b/history/",
+    "closea": "https://stockanalysis.com/stocks/brk.a/history/",
+    "ap": "https://apnews.com/article/1a64d4af96f4dba9240cffb351b6af8c",
+    "macro": "https://www.macrotrends.net/stocks/charts/BRK.B/berkshire-hathaway/financial-statements",
+    "levin": "https://research.levincap.com/brk/brk-3q26-recap.pdf",
+    "pgr": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000379/pgr-20260930.htm",
+    "bhe": "https://www.berkshirehathaway.com/bhenergy/BHE2026InvestPresent.pdf#page=10",
+    "pilotcase": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation/",
+    "appilot": "https://apnews.com/article/0fef3c36aa313ea2babf15330ce5c713",
+    "org": "https://www.berkshirehathaway.com/news/dec0825.pdf",
+    "plan": "https://www.berkshirehathaway.com/news/jul1426.pdf",
+    "taylor": "https://www.berkshirehathaway.com/news/jul2426.pdf",
+    "yen": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526468549/d197844d8k.htm",
+    "spoons": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000024/bsp-20261029x6k.htm",
+    "duan2": "https://finance.sina.com.cn/roll/2025-08-07/doc-infkayzk0286845.shtml",
+    "sharesa": "https://stockanalysis.com/stocks/brk.a/statistics/",
+    "sharesb": "https://www.schwab.wallst.com/Research/Public/stocks/summary/?symbol=brkb",
+    "giftreport": "https://philanthropynews.org/foundations/buffett-berkshire-shares-four-foundations-november-2026/",
+    "operating_history_and_float": "https://businessfundies.com/financials.html?company=berkshire&metrics=all",
+    "independent_float_insurance": "https://www.insurancebusinessmag.com/us/news/breaking-news/berkshire-posts-steepest-q3-underwriting-decline-among-us-carriers-596597.aspx"
+  },
+  "source_observations": [
+    {
+      "field": "revenue.premium",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "22005",
+      "second_value": "22005",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.investment",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "3307",
+      "second_value": "3307",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.BNSF",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "5994",
+      "second_value": "5994",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.BHE",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "6661",
+      "second_value": "6661",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.manufacturing",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "20672",
+      "second_value": "20672",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.service_retail",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "10989",
+      "second_value": "10989",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.McLane",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "11936",
+      "second_value": "11936",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.Pilot",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "11245",
+      "second_value": "11245",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.other",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "866",
+      "second_value": "866",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.revenue",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "93675",
+      "second_value": "93675",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "direct_margin.manufacturing",
+      "period": "2026Q1",
+      "unit": "%",
+      "primary_value": "31.93208204334365325077399381",
+      "second_value": "31.93208204334365325077399381",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526202243/brka-20260331.htm",
+        "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 20672,
+          "cost_sales_services": 13787,
+          "cost_leasing": 284
+        },
+        "sec_html": {
+          "revenue": 20672,
+          "cost_sales_services": 13787,
+          "cost_leasing": 284
+        },
+        "stockanalysis_revenue": "20672"
+      }
+    },
+    {
+      "field": "cost_sales_services.manufacturing",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "13787",
+      "second_value": "13787",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526202243/brka-20260331.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.manufacturing",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "284",
+      "second_value": "284",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526202243/brka-20260331.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "direct_margin.service_retail",
+      "period": "2026Q1",
+      "unit": "%",
+      "primary_value": "24.59732459732459732459732460",
+      "second_value": "24.59732459732459732459732460",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526202243/brka-20260331.htm",
+        "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 10989,
+          "cost_sales_services": 6520,
+          "cost_leasing": 1766
+        },
+        "sec_html": {
+          "revenue": 10989,
+          "cost_sales_services": 6520,
+          "cost_leasing": 1766
+        },
+        "stockanalysis_revenue": "10989"
+      }
+    },
+    {
+      "field": "cost_sales_services.service_retail",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "6520",
+      "second_value": "6520",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526202243/brka-20260331.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.service_retail",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "1766",
+      "second_value": "1766",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526202243/brka-20260331.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "direct_margin.McLane",
+      "period": "2026Q1",
+      "unit": "%",
+      "primary_value": "8.830428954423592493297587131",
+      "second_value": "8.830428954423592493297587131",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526202243/brka-20260331.htm",
+        "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 11936,
+          "cost_sales_services": 10882,
+          "cost_leasing": 0
+        },
+        "sec_html": {
+          "revenue": 11936,
+          "cost_sales_services": 10882,
+          "cost_leasing": 0
+        },
+        "stockanalysis_revenue": "11936"
+      }
+    },
+    {
+      "field": "cost_sales_services.McLane",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "10882",
+      "second_value": "10882",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526202243/brka-20260331.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.McLane",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "0",
+      "second_value": "0",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526202243/brka-20260331.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "direct_margin.Pilot",
+      "period": "2026Q1",
+      "unit": "%",
+      "primary_value": "8.723877278790573588261449533",
+      "second_value": "8.723877278790573588261449533",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526202243/brka-20260331.htm",
+        "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 11245,
+          "cost_sales_services": 10264,
+          "cost_leasing": 0
+        },
+        "sec_html": {
+          "revenue": 11245,
+          "cost_sales_services": 10264,
+          "cost_leasing": 0
+        },
+        "stockanalysis_revenue": "11245"
+      }
+    },
+    {
+      "field": "cost_sales_services.Pilot",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "10264",
+      "second_value": "10264",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526202243/brka-20260331.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.Pilot",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "0",
+      "second_value": "0",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526202243/brka-20260331.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "revenue.premium",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "22475",
+      "second_value": "22475",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.investment",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "3701",
+      "second_value": "3701",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.BNSF",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "6601",
+      "second_value": "6601",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.BHE",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "6735",
+      "second_value": "6735",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.manufacturing",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "22568",
+      "second_value": "22568",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.service_retail",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "11884",
+      "second_value": "11884",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.McLane",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "12118",
+      "second_value": "12118",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.Pilot",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "14932",
+      "second_value": "14932",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.other",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "794",
+      "second_value": "794",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.revenue",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "101808",
+      "second_value": "101808",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "direct_margin.manufacturing",
+      "period": "2026Q2",
+      "unit": "%",
+      "primary_value": "34.27862460120524636653668912",
+      "second_value": "34.27862460120524636653668912",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526341032/brka-20260630.htm",
+        "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 22568,
+          "cost_sales_services": 14540,
+          "cost_leasing": 292
+        },
+        "sec_html": {
+          "revenue": 22568,
+          "cost_sales_services": 14540,
+          "cost_leasing": 292
+        },
+        "stockanalysis_revenue": "22568"
+      }
+    },
+    {
+      "field": "cost_sales_services.manufacturing",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "14540",
+      "second_value": "14540",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526341032/brka-20260630.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.manufacturing",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "292",
+      "second_value": "292",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526341032/brka-20260630.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "direct_margin.service_retail",
+      "period": "2026Q2",
+      "unit": "%",
+      "primary_value": "24.57926624032312352743184113",
+      "second_value": "24.57926624032312352743184113",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526341032/brka-20260630.htm",
+        "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 11884,
+          "cost_sales_services": 7083,
+          "cost_leasing": 1880
+        },
+        "sec_html": {
+          "revenue": 11884,
+          "cost_sales_services": 7083,
+          "cost_leasing": 1880
+        },
+        "stockanalysis_revenue": "11884"
+      }
+    },
+    {
+      "field": "cost_sales_services.service_retail",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "7083",
+      "second_value": "7083",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526341032/brka-20260630.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.service_retail",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "1880",
+      "second_value": "1880",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526341032/brka-20260630.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "direct_margin.McLane",
+      "period": "2026Q2",
+      "unit": "%",
+      "primary_value": "8.904109589041095890410958904",
+      "second_value": "8.904109589041095890410958904",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526341032/brka-20260630.htm",
+        "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 12118,
+          "cost_sales_services": 11039,
+          "cost_leasing": 0
+        },
+        "sec_html": {
+          "revenue": 12118,
+          "cost_sales_services": 11039,
+          "cost_leasing": 0
+        },
+        "stockanalysis_revenue": "12118"
+      }
+    },
+    {
+      "field": "cost_sales_services.McLane",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "11039",
+      "second_value": "11039",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526341032/brka-20260630.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.McLane",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "0",
+      "second_value": "0",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526341032/brka-20260630.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "direct_margin.Pilot",
+      "period": "2026Q2",
+      "unit": "%",
+      "primary_value": "9.020894722743102062684168229",
+      "second_value": "9.020894722743102062684168229",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526341032/brka-20260630.htm",
+        "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 14932,
+          "cost_sales_services": 13585,
+          "cost_leasing": 0
+        },
+        "sec_html": {
+          "revenue": 14932,
+          "cost_sales_services": 13585,
+          "cost_leasing": 0
+        },
+        "stockanalysis_revenue": "14932"
+      }
+    },
+    {
+      "field": "cost_sales_services.Pilot",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "13585",
+      "second_value": "13585",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526341032/brka-20260630.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.Pilot",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "0",
+      "second_value": "0",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526341032/brka-20260630.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "revenue.premium",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "22435",
+      "second_value": "22435",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.investment",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "3325",
+      "second_value": "3325",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.BNSF",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "6917",
+      "second_value": "6917",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.BHE",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "7770",
+      "second_value": "7770",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.manufacturing",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "24001",
+      "second_value": "24001",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.service_retail",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "11979",
+      "second_value": "11979",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.McLane",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "12327",
+      "second_value": "12327",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.Pilot",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "16145",
+      "second_value": "16145",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.other",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "748",
+      "second_value": "748",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.revenue",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "105647",
+      "second_value": "105647",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "direct_margin.manufacturing",
+      "period": "2026Q3",
+      "unit": "%",
+      "primary_value": "32.15282696554310237073455273",
+      "second_value": "32.15282696554310237073455273",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+        "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 24001,
+          "cost_sales_services": 15989,
+          "cost_leasing": 295
+        },
+        "sec_html": {
+          "revenue": 24001,
+          "cost_sales_services": 15989,
+          "cost_leasing": 295
+        },
+        "stockanalysis_revenue": "24001"
+      }
+    },
+    {
+      "field": "cost_sales_services.manufacturing",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "15989",
+      "second_value": "15989",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.manufacturing",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "295",
+      "second_value": "295",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "direct_margin.service_retail",
+      "period": "2026Q3",
+      "unit": "%",
+      "primary_value": "23.84172301527673428499874781",
+      "second_value": "23.84172301527673428499874781",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+        "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 11979,
+          "cost_sales_services": 7203,
+          "cost_leasing": 1920
+        },
+        "sec_html": {
+          "revenue": 11979,
+          "cost_sales_services": 7203,
+          "cost_leasing": 1920
+        },
+        "stockanalysis_revenue": "11979"
+      }
+    },
+    {
+      "field": "cost_sales_services.service_retail",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "7203",
+      "second_value": "7203",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.service_retail",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "1920",
+      "second_value": "1920",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "direct_margin.McLane",
+      "period": "2026Q3",
+      "unit": "%",
+      "primary_value": "8.615234850328547091749817474",
+      "second_value": "8.615234850328547091749817474",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+        "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 12327,
+          "cost_sales_services": 11265,
+          "cost_leasing": 0
+        },
+        "sec_html": {
+          "revenue": 12327,
+          "cost_sales_services": 11265,
+          "cost_leasing": 0
+        },
+        "stockanalysis_revenue": "12327"
+      }
+    },
+    {
+      "field": "cost_sales_services.McLane",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "11265",
+      "second_value": "11265",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.McLane",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "0",
+      "second_value": "0",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "direct_margin.Pilot",
+      "period": "2026Q3",
+      "unit": "%",
+      "primary_value": "8.467017652524001238773614122",
+      "second_value": "8.467017652524001238773614122",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+        "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 16145,
+          "cost_sales_services": 14778,
+          "cost_leasing": 0
+        },
+        "sec_html": {
+          "revenue": 16145,
+          "cost_sales_services": 14778,
+          "cost_leasing": 0
+        },
+        "stockanalysis_revenue": "16145"
+      }
+    },
+    {
+      "field": "cost_sales_services.Pilot",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "14778",
+      "second_value": "14778",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.Pilot",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "0",
+      "second_value": "0",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "revenue.premium",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "22458",
+      "second_value": "22458",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.investment",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "3950",
+      "second_value": "3950",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.BNSF",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "6005",
+      "second_value": "6005",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.BHE",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "6219",
+      "second_value": "6219",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.manufacturing",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "19705",
+      "second_value": "19705",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.service_retail",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "11229",
+      "second_value": "11229",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.McLane",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "13031",
+      "second_value": "13031",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.Pilot",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "10777",
+      "second_value": "10777",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.other",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "858",
+      "second_value": "858",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.revenue",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "94232",
+      "second_value": "94232",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "direct_margin.manufacturing",
+      "period": "2025Q4",
+      "unit": "%",
+      "primary_value": "33.68688150215681299162649074",
+      "second_value": "33.68688150215681299162649074",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": [
+        [
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+        ],
+        "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 19705,
+          "cost_sales_services": 12780,
+          "cost_leasing": 287
+        },
+        "sec_html": {
+          "revenue": 19705,
+          "cost_sales_services": 12780,
+          "cost_leasing": 287
+        },
+        "stockanalysis_revenue": "19705"
+      }
+    },
+    {
+      "field": "cost_sales_services.manufacturing",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "12780",
+      "second_value": "12780",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+      ],
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.manufacturing",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "287",
+      "second_value": "287",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+      ],
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "direct_margin.service_retail",
+      "period": "2025Q4",
+      "unit": "%",
+      "primary_value": "24.98886810935969365036957877",
+      "second_value": "24.98886810935969365036957877",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": [
+        [
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+        ],
+        "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 11229,
+          "cost_sales_services": 6733,
+          "cost_leasing": 1690
+        },
+        "sec_html": {
+          "revenue": 11229,
+          "cost_sales_services": 6733,
+          "cost_leasing": 1690
+        },
+        "stockanalysis_revenue": "11229"
+      }
+    },
+    {
+      "field": "cost_sales_services.service_retail",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "6733",
+      "second_value": "6733",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+      ],
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.service_retail",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "1690",
+      "second_value": "1690",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+      ],
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "direct_margin.McLane",
+      "period": "2025Q4",
+      "unit": "%",
+      "primary_value": "8.587215102448008594889110582",
+      "second_value": "8.587215102448008594889110582",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": [
+        [
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+        ],
+        "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 13031,
+          "cost_sales_services": 11912,
+          "cost_leasing": 0
+        },
+        "sec_html": {
+          "revenue": 13031,
+          "cost_sales_services": 11912,
+          "cost_leasing": 0
+        },
+        "stockanalysis_revenue": "13031"
+      }
+    },
+    {
+      "field": "cost_sales_services.McLane",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "11912",
+      "second_value": "11912",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+      ],
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.McLane",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "0",
+      "second_value": "0",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+      ],
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "direct_margin.Pilot",
+      "period": "2025Q4",
+      "unit": "%",
+      "primary_value": "8.805790108564535585042219542",
+      "second_value": "8.805790108564535585042219542",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": [
+        [
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+        ],
+        "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 10777,
+          "cost_sales_services": 9828,
+          "cost_leasing": 0
+        },
+        "sec_html": {
+          "revenue": 10777,
+          "cost_sales_services": 9828,
+          "cost_leasing": 0
+        },
+        "stockanalysis_revenue": "10777"
+      }
+    },
+    {
+      "field": "cost_sales_services.Pilot",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "9828",
+      "second_value": "9828",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+      ],
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.Pilot",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "0",
+      "second_value": "0",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+      ],
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+      ],
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "revenue.premium",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "88902",
+      "second_value": "88902",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.investment",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "15310",
+      "second_value": "15310",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.BNSF",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "23533",
+      "second_value": "23533",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.BHE",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "26297",
+      "second_value": "26297",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.manufacturing",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "78487",
+      "second_value": "78487",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.service_retail",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "42647",
+      "second_value": "42647",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.McLane",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "50998",
+      "second_value": "50998",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.Pilot",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "42198",
+      "second_value": "42198",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.other",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "3072",
+      "second_value": "3072",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "revenue.revenue",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "371444",
+      "second_value": "371444",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+    },
+    {
+      "field": "direct_margin.manufacturing",
+      "period": "FY2025",
+      "unit": "%",
+      "primary_value": "33.60556525284442009504758750",
+      "second_value": "33.60556525284442009504758750",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+        "https://stockanalysis.com/stocks/brk.b/financials/"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 78487,
+          "cost_sales_services": 50937,
+          "cost_leasing": 1174
+        },
+        "sec_html": {
+          "revenue": 78487,
+          "cost_sales_services": 50937,
+          "cost_leasing": 1174
+        },
+        "stockanalysis_revenue": "78487"
+      }
+    },
+    {
+      "field": "cost_sales_services.manufacturing",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "50937",
+      "second_value": "50937",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.manufacturing",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "1174",
+      "second_value": "1174",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "direct_margin.service_retail",
+      "period": "FY2025",
+      "unit": "%",
+      "primary_value": "24.89037915914366778436935775",
+      "second_value": "24.89037915914366778436935775",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+        "https://stockanalysis.com/stocks/brk.b/financials/"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 42647,
+          "cost_sales_services": 25579,
+          "cost_leasing": 6453
+        },
+        "sec_html": {
+          "revenue": 42647,
+          "cost_sales_services": 25579,
+          "cost_leasing": 6453
+        },
+        "stockanalysis_revenue": "42647"
+      }
+    },
+    {
+      "field": "cost_sales_services.service_retail",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "25579",
+      "second_value": "25579",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.service_retail",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "6453",
+      "second_value": "6453",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "direct_margin.McLane",
+      "period": "FY2025",
+      "unit": "%",
+      "primary_value": "8.678771716537903447194007608",
+      "second_value": "8.678771716537903447194007608",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+        "https://stockanalysis.com/stocks/brk.b/financials/"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 50998,
+          "cost_sales_services": 46572,
+          "cost_leasing": 0
+        },
+        "sec_html": {
+          "revenue": 50998,
+          "cost_sales_services": 46572,
+          "cost_leasing": 0
+        },
+        "stockanalysis_revenue": "50998"
+      }
+    },
+    {
+      "field": "cost_sales_services.McLane",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "46572",
+      "second_value": "46572",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.McLane",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "0",
+      "second_value": "0",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "direct_margin.Pilot",
+      "period": "FY2025",
+      "unit": "%",
+      "primary_value": "9.941229442153656571401488222",
+      "second_value": "9.941229442153656571401488222",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": [
+        "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+        "https://stockanalysis.com/stocks/brk.b/financials/"
+      ],
+      "scope": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。",
+      "inputs": {
+        "company_pdf": {
+          "revenue": 42198,
+          "cost_sales_services": 38003,
+          "cost_leasing": 0
+        },
+        "sec_html": {
+          "revenue": 42198,
+          "cost_sales_services": 38003,
+          "cost_leasing": 0
+        },
+        "stockanalysis_revenue": "42198"
+      }
+    },
+    {
+      "field": "cost_sales_services.Pilot",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "38003",
+      "second_value": "38003",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "cost_leasing.Pilot",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "0",
+      "second_value": "0",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+      "scope": "同一发行人不同载体与累计/单季路径。未单列租赁成本时取0，不代表没有任何租赁相关经济成本。"
+    },
+    {
+      "field": "ope.insurance_underwriting",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "1717",
+      "second_value": "1717",
+      "primary_url": "https://www.berkshirehathaway.com/news/may0226.pdf",
+      "second_url": "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q1/brk-b-2026-q1-recap",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.insurance_investment",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "2679",
+      "second_value": "2679",
+      "primary_url": "https://www.berkshirehathaway.com/news/may0226.pdf",
+      "second_url": "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q1/brk-b-2026-q1-recap",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.BNSF",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "1377",
+      "second_value": "1377",
+      "primary_url": "https://www.berkshirehathaway.com/news/may0226.pdf",
+      "second_url": "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q1/brk-b-2026-q1-recap",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.BHE",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "1114",
+      "second_value": "1114",
+      "primary_url": "https://www.berkshirehathaway.com/news/may0226.pdf",
+      "second_url": "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q1/brk-b-2026-q1-recap",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.manufacturing_service_retail",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "3199",
+      "second_value": "3199",
+      "primary_url": "https://www.berkshirehathaway.com/news/may0226.pdf",
+      "second_url": "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q1/brk-b-2026-q1-recap",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.other",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "1260",
+      "second_value": "1260",
+      "primary_url": "https://www.berkshirehathaway.com/news/may0226.pdf",
+      "second_url": "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q1/brk-b-2026-q1-recap",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.operating_total",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "11346",
+      "second_value": "11346",
+      "primary_url": "https://www.berkshirehathaway.com/news/may0226.pdf",
+      "second_url": "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q1/brk-b-2026-q1-recap",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.insurance_underwriting",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "1731",
+      "second_value": "1731",
+      "primary_url": "https://www.berkshirehathaway.com/news/aug0826.pdf",
+      "second_url": "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q2/brk-b-2026-q2-recap",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.insurance_investment",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "3059",
+      "second_value": "3059",
+      "primary_url": "https://www.berkshirehathaway.com/news/aug0826.pdf",
+      "second_url": "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q2/brk-b-2026-q2-recap",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.BNSF",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "1558",
+      "second_value": "1558",
+      "primary_url": "https://www.berkshirehathaway.com/news/aug0826.pdf",
+      "second_url": "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q2/brk-b-2026-q2-recap",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.BHE",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "891",
+      "second_value": "891",
+      "primary_url": "https://www.berkshirehathaway.com/news/aug0826.pdf",
+      "second_url": "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q2/brk-b-2026-q2-recap",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.manufacturing_service_retail",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "4470",
+      "second_value": "4470",
+      "primary_url": "https://www.berkshirehathaway.com/news/aug0826.pdf",
+      "second_url": "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q2/brk-b-2026-q2-recap",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.other",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "1274",
+      "second_value": "1274",
+      "primary_url": "https://www.berkshirehathaway.com/news/aug0826.pdf",
+      "second_url": "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q2/brk-b-2026-q2-recap",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.operating_total",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "12983",
+      "second_value": "12983",
+      "primary_url": "https://www.berkshirehathaway.com/news/aug0826.pdf",
+      "second_url": "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q2/brk-b-2026-q2-recap",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.insurance_underwriting",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "1352",
+      "second_value": "1352",
+      "primary_url": "https://www.berkshirehathaway.com/news/nov0726.pdf",
+      "second_url": "https://research.levincap.com/brk/brk-3q26-recap.pdf#page=2",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.insurance_investment",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "2734",
+      "second_value": "2734",
+      "primary_url": "https://www.berkshirehathaway.com/news/nov0726.pdf",
+      "second_url": "https://research.levincap.com/brk/brk-3q26-recap.pdf#page=2",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.BNSF",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "1729",
+      "second_value": "1729",
+      "primary_url": "https://www.berkshirehathaway.com/news/nov0726.pdf",
+      "second_url": "https://research.levincap.com/brk/brk-3q26-recap.pdf#page=2",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.BHE",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "1612",
+      "second_value": "1612",
+      "primary_url": "https://www.berkshirehathaway.com/news/nov0726.pdf",
+      "second_url": "https://research.levincap.com/brk/brk-3q26-recap.pdf#page=2",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.manufacturing_service_retail",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "4042",
+      "second_value": "4042",
+      "primary_url": "https://www.berkshirehathaway.com/news/nov0726.pdf",
+      "second_url": "https://research.levincap.com/brk/brk-3q26-recap.pdf#page=2",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.other",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "1236",
+      "second_value": "1236",
+      "primary_url": "https://www.berkshirehathaway.com/news/nov0726.pdf",
+      "second_url": "https://research.levincap.com/brk/brk-3q26-recap.pdf#page=2",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.operating_total",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "12705",
+      "second_value": "12705",
+      "primary_url": "https://www.berkshirehathaway.com/news/nov0726.pdf",
+      "second_url": "https://research.levincap.com/brk/brk-3q26-recap.pdf#page=2",
+      "scope": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+    },
+    {
+      "field": "ope.insurance_underwriting",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "1561",
+      "second_value": "1561",
+      "primary_url": "https://www.berkshirehathaway.com/news/feb2826.pdf",
+      "second_url": "https://www.benzinga.com/markets/earnings/26/02/50951965/berkshire-hathaway-misses-projections-as-abel-takes-the-helm-operating-earnings-down-nearly-25",
+      "scope": "Benzinga独立编辑报道逐项五个业务数字和集团合计（数据最初来自公司）。其他利润159由合计减五个业务复算。",
+      "secondary_extra_url": "https://www.nasdaq.com/press-release/berkshire-hathaway-inc-news-release-2026-02-28"
+    },
+    {
+      "field": "ope.insurance_investment",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "3072",
+      "second_value": "3072",
+      "primary_url": "https://www.berkshirehathaway.com/news/feb2826.pdf",
+      "second_url": "https://www.benzinga.com/markets/earnings/26/02/50951965/berkshire-hathaway-misses-projections-as-abel-takes-the-helm-operating-earnings-down-nearly-25",
+      "scope": "Benzinga独立编辑报道逐项五个业务数字和集团合计（数据最初来自公司）。其他利润159由合计减五个业务复算。",
+      "secondary_extra_url": "https://www.nasdaq.com/press-release/berkshire-hathaway-inc-news-release-2026-02-28"
+    },
+    {
+      "field": "ope.BNSF",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "1347",
+      "second_value": "1347",
+      "primary_url": "https://www.berkshirehathaway.com/news/feb2826.pdf",
+      "second_url": "https://www.benzinga.com/markets/earnings/26/02/50951965/berkshire-hathaway-misses-projections-as-abel-takes-the-helm-operating-earnings-down-nearly-25",
+      "scope": "Benzinga独立编辑报道逐项五个业务数字和集团合计（数据最初来自公司）。其他利润159由合计减五个业务复算。",
+      "secondary_extra_url": "https://www.nasdaq.com/press-release/berkshire-hathaway-inc-news-release-2026-02-28"
+    },
+    {
+      "field": "ope.BHE",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "691",
+      "second_value": "691",
+      "primary_url": "https://www.berkshirehathaway.com/news/feb2826.pdf",
+      "second_url": "https://www.benzinga.com/markets/earnings/26/02/50951965/berkshire-hathaway-misses-projections-as-abel-takes-the-helm-operating-earnings-down-nearly-25",
+      "scope": "Benzinga独立编辑报道逐项五个业务数字和集团合计（数据最初来自公司）。其他利润159由合计减五个业务复算。",
+      "secondary_extra_url": "https://www.nasdaq.com/press-release/berkshire-hathaway-inc-news-release-2026-02-28"
+    },
+    {
+      "field": "ope.manufacturing_service_retail",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "3370",
+      "second_value": "3370",
+      "primary_url": "https://www.berkshirehathaway.com/news/feb2826.pdf",
+      "second_url": "https://www.benzinga.com/markets/earnings/26/02/50951965/berkshire-hathaway-misses-projections-as-abel-takes-the-helm-operating-earnings-down-nearly-25",
+      "scope": "Benzinga独立编辑报道逐项五个业务数字和集团合计（数据最初来自公司）。其他利润159由合计减五个业务复算。",
+      "secondary_extra_url": "https://www.nasdaq.com/press-release/berkshire-hathaway-inc-news-release-2026-02-28"
+    },
+    {
+      "field": "ope.other",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "159",
+      "second_value": "159",
+      "primary_url": "https://www.berkshirehathaway.com/news/feb2826.pdf",
+      "second_url": "https://www.benzinga.com/markets/earnings/26/02/50951965/berkshire-hathaway-misses-projections-as-abel-takes-the-helm-operating-earnings-down-nearly-25",
+      "scope": "Benzinga独立编辑报道逐项五个业务数字和集团合计（数据最初来自公司）。其他利润159由合计减五个业务复算。",
+      "secondary_extra_url": "https://www.nasdaq.com/press-release/berkshire-hathaway-inc-news-release-2026-02-28"
+    },
+    {
+      "field": "ope.operating_total",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "10200",
+      "second_value": "10200",
+      "primary_url": "https://www.berkshirehathaway.com/news/feb2826.pdf",
+      "second_url": "https://www.benzinga.com/markets/earnings/26/02/50951965/berkshire-hathaway-misses-projections-as-abel-takes-the-helm-operating-earnings-down-nearly-25",
+      "scope": "Benzinga独立编辑报道逐项五个业务数字和集团合计（数据最初来自公司）。其他利润159由合计减五个业务复算。",
+      "secondary_extra_url": "https://apnews.com/article/a193b0118ca4643bdc691e7e18dd9dbb"
+    },
+    {
+      "field": "group.revenue",
+      "period": "TTM2026Q3",
+      "unit": "USD million",
+      "primary_value": "395362",
+      "second_value": "395362",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.revenue",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "371444",
+      "second_value": "371444",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.revenue",
+      "period": "FY2024",
+      "unit": "USD million",
+      "primary_value": "371433",
+      "second_value": "371433",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.revenue",
+      "period": "FY2023",
+      "unit": "USD million",
+      "primary_value": "364482",
+      "second_value": "364482",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.revenue",
+      "period": "FY2022",
+      "unit": "USD million",
+      "primary_value": "302020",
+      "second_value": "302020",
+      "primary_url": "https://www.berkshirehathaway.com/2023ar/2023ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.revenue",
+      "period": "FY2021",
+      "unit": "USD million",
+      "primary_value": "276185",
+      "second_value": "276185",
+      "primary_url": "https://www.berkshirehathaway.com/2023ar/2023ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.net_income",
+      "period": "TTM2026Q3",
+      "unit": "USD million",
+      "primary_value": "77084",
+      "second_value": "77084",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.net_income",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "66968",
+      "second_value": "66968",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.net_income",
+      "period": "FY2024",
+      "unit": "USD million",
+      "primary_value": "88995",
+      "second_value": "88995",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.net_income",
+      "period": "FY2023",
+      "unit": "USD million",
+      "primary_value": "96223",
+      "second_value": "96223",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.net_income",
+      "period": "FY2022",
+      "unit": "USD million",
+      "primary_value": "-22759",
+      "second_value": "-22759",
+      "primary_url": "https://www.berkshirehathaway.com/2023ar/2023ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.net_income",
+      "period": "FY2021",
+      "unit": "USD million",
+      "primary_value": "89937",
+      "second_value": "89937",
+      "primary_url": "https://www.berkshirehathaway.com/2023ar/2023ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.cash_operations",
+      "period": "TTM2026Q3",
+      "unit": "USD million",
+      "primary_value": "45106",
+      "second_value": "45106",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.cash_operations",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "45969",
+      "second_value": "45969",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.cash_operations",
+      "period": "FY2024",
+      "unit": "USD million",
+      "primary_value": "30592",
+      "second_value": "30592",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.cash_operations",
+      "period": "FY2023",
+      "unit": "USD million",
+      "primary_value": "49196",
+      "second_value": "49196",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.cash_operations",
+      "period": "FY2022",
+      "unit": "USD million",
+      "primary_value": "37350",
+      "second_value": "37350",
+      "primary_url": "https://www.berkshirehathaway.com/2023ar/2023ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.cash_operations",
+      "period": "FY2021",
+      "unit": "USD million",
+      "primary_value": "39427",
+      "second_value": "39427",
+      "primary_url": "https://www.berkshirehathaway.com/2023ar/2023ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.capex",
+      "period": "TTM2026Q3",
+      "unit": "USD million",
+      "primary_value": "22339",
+      "second_value": "22339",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.capex",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "20927",
+      "second_value": "20927",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.capex",
+      "period": "FY2024",
+      "unit": "USD million",
+      "primary_value": "18976",
+      "second_value": "18976",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.capex",
+      "period": "FY2023",
+      "unit": "USD million",
+      "primary_value": "19409",
+      "second_value": "19409",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.capex",
+      "period": "FY2022",
+      "unit": "USD million",
+      "primary_value": "15464",
+      "second_value": "15464",
+      "primary_url": "https://www.berkshirehathaway.com/2023ar/2023ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.capex",
+      "period": "FY2021",
+      "unit": "USD million",
+      "primary_value": "13276",
+      "second_value": "13276",
+      "primary_url": "https://www.berkshirehathaway.com/2023ar/2023ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.cash_tbills_gross",
+      "period": "TTM2026Q3",
+      "unit": "USD million",
+      "primary_value": "377435",
+      "second_value": "377435",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.cash_tbills_gross",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "373311",
+      "second_value": "373311",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.cash_tbills_gross",
+      "period": "FY2024",
+      "unit": "USD million",
+      "primary_value": "334201",
+      "second_value": "334201",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.cash_tbills_gross",
+      "period": "FY2023",
+      "unit": "USD million",
+      "primary_value": "167641",
+      "second_value": "167641",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+        "https://www.berkshirehathaway.com/2023ar/2023ar.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.cash_tbills_gross",
+      "period": "FY2022",
+      "unit": "USD million",
+      "primary_value": "128585",
+      "second_value": "128585",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2023ar/2023ar.pdf",
+        "https://www.berkshirehathaway.com/2022ar/2022ar.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.cash_tbills_gross",
+      "period": "FY2021",
+      "unit": "USD million",
+      "primary_value": "146719",
+      "second_value": "146719",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/2023ar/2023ar.pdf",
+        "https://www.berkshirehathaway.com/2022ar/2022ar.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.fcf",
+      "period": "TTM2026Q3",
+      "unit": "USD million",
+      "primary_value": "22767",
+      "second_value": "22767",
+      "primary_url": [
+        "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+        "https://www.berkshirehathaway.com/2025ar/2025ar.pdf"
+      ],
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.fcf",
+      "period": "FY2025",
+      "unit": "USD million",
+      "primary_value": "25042",
+      "second_value": "25042",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.fcf",
+      "period": "FY2024",
+      "unit": "USD million",
+      "primary_value": "11616",
+      "second_value": "11616",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.fcf",
+      "period": "FY2023",
+      "unit": "USD million",
+      "primary_value": "29787",
+      "second_value": "29787",
+      "primary_url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.fcf",
+      "period": "FY2022",
+      "unit": "USD million",
+      "primary_value": "21886",
+      "second_value": "21886",
+      "primary_url": "https://www.berkshirehathaway.com/2023ar/2023ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.fcf",
+      "period": "FY2021",
+      "unit": "USD million",
+      "primary_value": "26151",
+      "second_value": "26151",
+      "primary_url": "https://www.berkshirehathaway.com/2023ar/2023ar.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/",
+      "scope": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+    },
+    {
+      "field": "group.net_income",
+      "period": "2026Q3",
+      "unit": "USD million",
+      "primary_value": "22112",
+      "second_value": "22112",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "归属于伯克希尔股东的净利润。"
+    },
+    {
+      "field": "group.net_income",
+      "period": "2026Q2",
+      "unit": "USD million",
+      "primary_value": "25667",
+      "second_value": "25667",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "归属于伯克希尔股东的净利润。"
+    },
+    {
+      "field": "group.net_income",
+      "period": "2026Q1",
+      "unit": "USD million",
+      "primary_value": "10106",
+      "second_value": "10106",
+      "primary_url": "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "归属于伯克希尔股东的净利润。"
+    },
+    {
+      "field": "group.net_income",
+      "period": "2025Q4",
+      "unit": "USD million",
+      "primary_value": "19199",
+      "second_value": "19199",
+      "primary_url": "https://www.berkshirehathaway.com/news/feb2826.pdf",
+      "second_url": "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly",
+      "scope": "归属于伯克希尔股东的净利润。"
+    }
+  ],
+  "stockanalysis_snapshot": {
+    "annual": {
+      "Revenue Revenue Growth": [
+        "395362",
+        "371444",
+        "371433",
+        "364482",
+        "302020",
+        "276185"
+      ],
+      "Revenue Growth": [
+        "6.24%",
+        "0.00%",
+        "1.91%",
+        "20.68%",
+        "9.35%",
+        "12.46%"
+      ],
+      "Gross Profit Gross Profit Growth": [
+        "105175",
+        "97118",
+        "113735",
+        "123196",
+        "-28011",
+        "115147"
+      ],
+      "Operating Income Operating Income Growth": [
+        "105175",
+        "97118",
+        "113735",
+        "123196",
+        "-28011",
+        "115147"
+      ],
+      "Net Income Net Income Growth": [
+        "77084",
+        "66968",
+        "88995",
+        "96223",
+        "-22759",
+        "89937"
+      ],
+      "Earnings Per Share EPS Growth": [
+        "35.82",
+        "31.04",
+        "41.27",
+        "44.27",
+        "-10.33",
+        "39.70"
+      ],
+      "EPS Growth": [
+        "14.53%",
+        "-24.78%",
+        "-6.79%",
+        "-",
+        "-",
+        "123.32%"
+      ],
+      "GEICO Insurance GEICO Insurance Growth": [
+        "45283",
+        "44481",
+        "42252",
+        "39264",
+        "38984",
+        "37706"
+      ],
+      "Berkshire Hathaway Primary Group Berkshire Hathaway Primary Group Growth": [
+        "18634",
+        "18713",
+        "18733",
+        "17129",
+        "13746",
+        "11575"
+      ],
+      "Berkshire Hathaway Reinsurance Group Berkshire Hathaway Reinsurance Group Growth": [
+        "25456",
+        "25708",
+        "27272",
+        "27010",
+        "21846",
+        "20179"
+      ],
+      "Investment Income Investment Income Growth": [
+        "14283",
+        "15310",
+        "16812",
+        "11619",
+        "7734",
+        "5662"
+      ],
+      "BNSF BNSF Growth": [
+        "25517",
+        "23533",
+        "23572",
+        "23876",
+        "25888",
+        "23282"
+      ],
+      "BHE BHE Growth": [
+        "27385",
+        "26297",
+        "26348",
+        "26008",
+        "26393",
+        "25096"
+      ],
+      "Pilot Travel Centers Pilot Travel Centers Growth": [
+        "53099",
+        "42198",
+        "46891",
+        "51739",
+        "-",
+        "-"
+      ],
+      "Manufacturing Manufacturing Growth": [
+        "86946",
+        "78487",
+        "77231",
+        "75405",
+        "75781",
+        "68730"
+      ],
+      "McLane McLane Growth": [
+        "49412",
+        "50998",
+        "51907",
+        "52607",
+        "53209",
+        "49450"
+      ],
+      "Service and Retailing Service and Retailing Growth": [
+        "46081",
+        "42647",
+        "39874",
+        "39996",
+        "38303",
+        "34832"
+      ],
+      "Other Other Growth": [
+        "3266",
+        "3072",
+        "541",
+        "-",
+        "136",
+        "-"
+      ],
+      "Revenue (Total) Revenue (Total) Growth": [
+        "395362",
+        "371444",
+        "371433",
+        "364482",
+        "302020",
+        "276185"
+      ],
+      "Cash & Investments Cash & Investments Growth": [
+        "377435",
+        "373311",
+        "334201",
+        "167641",
+        "128585",
+        "146719"
+      ],
+      "Total Debt Total Debt Growth": [
+        "130783",
+        "135371",
+        "130758",
+        "133570",
+        "127683",
+        "119253"
+      ],
+      "Net Cash (Debt) Net Cash Growth": [
+        "246652",
+        "237940",
+        "203443",
+        "34071",
+        "902",
+        "27466"
+      ],
+      "Net Cash Growth": [
+        "-3.06%",
+        "16.96%",
+        "497.11%",
+        "3677.27%",
+        "-96.72%",
+        "72.46%"
+      ],
+      "Net Cash Per Share Net Cash Per Share Growth": [
+        "114.61",
+        "110.29",
+        "94.34",
+        "15.68",
+        "0.41",
+        "12.12"
+      ],
+      "Operating Cash Flow Operating Cash Flow Growth": [
+        "45106",
+        "45969",
+        "30592",
+        "49196",
+        "37350",
+        "39427"
+      ],
+      "Capital Expenditures CapEx Growth": [
+        "-22339",
+        "-20927",
+        "-18976",
+        "-19409",
+        "-15464",
+        "-13276"
+      ],
+      "Free Cash Flow Free Cash Flow Growth": [
+        "22767",
+        "25042",
+        "11616",
+        "29787",
+        "21886",
+        "26151"
+      ],
+      "Free Cash Flow Growth": [
+        "17.80%",
+        "115.58%",
+        "-61.00%",
+        "36.10%",
+        "-16.31%",
+        "-2.28%"
+      ],
+      "Gross Margin": [
+        "26.60%",
+        "26.15%",
+        "30.62%",
+        "33.80%",
+        "-9.27%",
+        "41.69%"
+      ],
+      "Operating Margin": [
+        "26.60%",
+        "26.15%",
+        "30.62%",
+        "33.80%",
+        "-9.28%",
+        "41.69%"
+      ],
+      "Pretax Margin": [
+        "24.28%",
+        "22.20%",
+        "29.72%",
+        "32.97%",
+        "-10.10%",
+        "40.50%"
+      ],
+      "Profit Margin": [
+        "19.50%",
+        "18.03%",
+        "23.96%",
+        "26.40%",
+        "-7.54%",
+        "32.56%"
+      ],
+      "FCF Margin": [
+        "5.76%",
+        "6.74%",
+        "3.13%",
+        "8.17%",
+        "7.25%",
+        "9.47%"
+      ],
+      "PE Ratio": [
+        "16.00",
+        "16.20",
+        "10.99",
+        "8.07",
+        "-",
+        "7.44"
+      ],
+      "P/FCF Ratio": [
+        "53.52",
+        "43.32",
+        "84.20",
+        "26.08",
+        "31.16",
+        "25.59"
+      ],
+      "PS Ratio": [
+        "3.08",
+        "2.92",
+        "2.63",
+        "2.13",
+        "2.26",
+        "2.42"
+      ],
+      "Operating Revenue": [
+        "52787",
+        "49723",
+        "49790",
+        "49751",
+        "52149",
+        "48229"
+      ],
+      "Other Revenue": [
+        "342575",
+        "321721",
+        "321643",
+        "314731",
+        "249871",
+        "227956"
+      ],
+      "【56†Revenue】": [
+        "395362",
+        "371444",
+        "371433",
+        "364482",
+        "302020",
+        "276185"
+      ],
+      "Cost of Revenue": [
+        "38098",
+        "36480",
+        "37292",
+        "38879",
+        "38162",
+        "34051"
+      ],
+      "Gross Profit": [
+        "105175",
+        "97118",
+        "113735",
+        "123196",
+        "-28011",
+        "115147"
+      ],
+      "Operating Income": [
+        "105175",
+        "97118",
+        "113735",
+        "123196",
+        "-28011",
+        "115147"
+      ],
+      "Interest Expense": [
+        "-5293",
+        "-5069",
+        "-5200",
+        "-5003",
+        "-4352",
+        "-4172"
+      ],
+      "Earnings From Equity Investments": [
+        "-3898",
+        "-9590",
+        "1841",
+        "1973",
+        "1863",
+        "886"
+      ],
+      "EBT Excluding Unusual Items": [
+        "95984",
+        "82459",
+        "110376",
+        "120166",
+        "-30500",
+        "111861"
+      ],
+      "Pretax Income": [
+        "95984",
+        "82459",
+        "110376",
+        "120166",
+        "-30500",
+        "111861"
+      ],
+      "Income Tax Expense": [
+        "18580",
+        "15199",
+        "20815",
+        "23019",
+        "-8502",
+        "20912"
+      ],
+      "Earnings From Continuing Operations": [
+        "77404",
+        "67260",
+        "89561",
+        "97147",
+        "-21998",
+        "90949"
+      ],
+      "Minority Interest in Earnings": [
+        "-320",
+        "-292",
+        "-566",
+        "-924",
+        "-761",
+        "-1012"
+      ],
+      "Net Income": [
+        "77084",
+        "66968",
+        "88995",
+        "96223",
+        "-22759",
+        "89937"
+      ],
+      "Net Income to Common": [
+        "77084",
+        "66968",
+        "88995",
+        "96223",
+        "-22759",
+        "89937"
+      ],
+      "Net Income Growth": [
+        "14.26%",
+        "-24.75%",
+        "-7.51%",
+        "-",
+        "-",
+        "111.51%"
+      ],
+      "Shares Outstanding (Basic)": [
+        "2152",
+        "2157",
+        "2157",
+        "2173",
+        "2203",
+        "2265"
+      ],
+      "Shares Outstanding (Diluted)": [
+        "2152",
+        "2157",
+        "2157",
+        "2173",
+        "2203",
+        "2265"
+      ],
+      "Shares Change": [
+        "-0.24%",
+        "0.03%",
+        "-0.77%",
+        "-1.36%",
+        "-2.73%",
+        "-5.29%"
+      ],
+      "EPS (Basic)": [
+        "35.82",
+        "31.04",
+        "41.27",
+        "44.27",
+        "-10.33",
+        "39.70"
+      ],
+      "EPS (Diluted)": [
+        "35.82",
+        "31.04",
+        "41.27",
+        "44.27",
+        "-10.33",
+        "39.70"
+      ],
+      "Free Cash Flow": [
+        "22767",
+        "25042",
+        "11616",
+        "29787",
+        "21886",
+        "26151"
+      ],
+      "Free Cash Flow Per Share": [
+        "10.58",
+        "11.61",
+        "5.39",
+        "13.71",
+        "9.93",
+        "11.54"
+      ],
+      "Free Cash Flow Margin": [
+        "5.76%",
+        "6.74%",
+        "3.13%",
+        "8.17%",
+        "7.25%",
+        "9.47%"
+      ],
+      "EBITDA": [
+        "119417",
+        "110594",
+        "126590",
+        "135682",
+        "-17112",
+        "125865"
+      ],
+      "EBITDA Margin": [
+        "30.20%",
+        "29.77%",
+        "34.08%",
+        "37.23%",
+        "-5.67%",
+        "45.57%"
+      ],
+      "D&A For EBITDA": [
+        "14242",
+        "13476",
+        "12855",
+        "12486",
+        "10899",
+        "10718"
+      ],
+      "EBIT": [
+        "105175",
+        "97118",
+        "113735",
+        "123196",
+        "-28011",
+        "115147"
+      ],
+      "EBIT Margin": [
+        "26.60%",
+        "26.15%",
+        "30.62%",
+        "33.80%",
+        "-9.27%",
+        "41.69%"
+      ],
+      "Effective Tax Rate": [
+        "19.36%",
+        "18.43%",
+        "18.86%",
+        "19.16%",
+        "-",
+        "18.70%"
+      ],
+      "Revenue as Reported": [
+        "395362",
+        "371444",
+        "371433",
+        "364482",
+        "302020",
+        "276185"
+      ]
+    },
+    "market_ratios": {
+      "brkb": {
+        "Period Ending": [
+          "Dec '26 Dec 1, 2026",
+          "Dec '25 Dec 31, 2025",
+          "Dec '24 Dec 31, 2024",
+          "Dec '23 Dec 31, 2023",
+          "Dec '22 Dec 31, 2022",
+          "Dec '21 Dec 31, 2021"
+        ],
+        "Market Capitalization": [
+          "1,218,505",
+          "1,084,816",
+          "978,009",
+          "776,880",
+          "681,921",
+          "669,122"
+        ],
+        "Enterprise Value": [
+          "974,113",
+          "832,672",
+          "780,041",
+          "753,817",
+          "697,776",
+          "643,484"
+        ],
+        "Last Close Price": [
+          "573.72",
+          "502.65",
+          "453.28",
+          "356.66",
+          "308.90",
+          "299.00"
+        ],
+        "PE Ratio": [
+          "16.00",
+          "16.20",
+          "10.99",
+          "8.07",
+          "-",
+          "7.44"
+        ],
+        "PS Ratio": [
+          "3.08",
+          "2.92",
+          "2.63",
+          "2.13",
+          "2.26",
+          "2.42"
+        ],
+        "PB Ratio": [
+          "1.60",
+          "1.51",
+          "1.50",
+          "1.36",
+          "1.42",
+          "1.30"
+        ],
+        "EV/Sales Ratio": [
+          "2.46",
+          "2.24",
+          "2.10",
+          "2.07",
+          "2.31",
+          "2.33"
+        ]
+      },
+      "cb": {
+        "Period Ending": [
+          "Dec '26 Dec 1, 2026",
+          "Dec '25 Dec 31, 2025",
+          "Dec '24 Dec 31, 2024",
+          "Dec '23 Dec 31, 2023",
+          "Dec '22 Dec 31, 2022",
+          "Dec '21 Dec 31, 2021"
+        ],
+        "Market Capitalization": [
+          "142,772",
+          "122,835",
+          "111,376",
+          "92,206",
+          "91,560",
+          "83,267"
+        ],
+        "Enterprise Value": [
+          "165,878",
+          "150,639",
+          "135,446",
+          "114,158",
+          "109,788",
+          "101,024"
+        ],
+        "PE Ratio": [
+          "13.08",
+          "11.91",
+          "12.01",
+          "10.21",
+          "17.45",
+          "9.77"
+        ],
+        "PS Ratio": [
+          "2.31",
+          "2.06",
+          "1.99",
+          "1.85",
+          "2.14",
+          "2.05"
+        ],
+        "PB Ratio": [
+          "1.95",
+          "1.54",
+          "1.63",
+          "1.45",
+          "1.81",
+          "1.39"
+        ],
+        "EV/Sales Ratio": [
+          "2.68",
+          "2.53",
+          "2.42",
+          "2.29",
+          "2.57",
+          "2.49"
+        ]
+      },
+      "mkl": {
+        "Period Ending": [
+          "Dec '26 Dec 1, 2026",
+          "Dec '25 Dec 31, 2025",
+          "Dec '24 Dec 31, 2024",
+          "Dec '23 Dec 31, 2023",
+          "Dec '22 Dec 31, 2022",
+          "Dec '21 Dec 31, 2021"
+        ],
+        "Market Capitalization": [
+          "23,661",
+          "27,108",
+          "22,203",
+          "18,769",
+          "17,721",
+          "16,867"
+        ],
+        "Enterprise Value": [
+          "24,419",
+          "27,898",
+          "23,927",
+          "19,299",
+          "19,481",
+          "18,044"
+        ],
+        "PE Ratio": [
+          "13.77",
+          "12.67",
+          "8.54",
+          "9.55",
+          "-",
+          "6.93"
+        ],
+        "PS Ratio": [
+          "1.47",
+          "1.63",
+          "1.34",
+          "1.19",
+          "1.52",
+          "1.31"
+        ],
+        "PB Ratio": [
+          "1.28",
+          "1.42",
+          "1.27",
+          "1.21",
+          "1.29",
+          "1.11"
+        ],
+        "EV/Sales Ratio": [
+          "1.52",
+          "1.68",
+          "1.44",
+          "1.22",
+          "1.67",
+          "1.41"
+        ]
+      },
+      "unp": {
+        "Period Ending": [
+          "Dec '26 Dec 1, 2026",
+          "Dec '25 Dec 31, 2025",
+          "Dec '24 Dec 31, 2024",
+          "Dec '23 Dec 31, 2023",
+          "Dec '22 Dec 31, 2022",
+          "Dec '21 Dec 31, 2021"
+        ],
+        "Market Capitalization": [
+          "179,862",
+          "137,210",
+          "138,251",
+          "149,729",
+          "133,120",
+          "161,960"
+        ],
+        "Enterprise Value": [
+          "207,888",
+          "169,230",
+          "169,980",
+          "183,446",
+          "166,858",
+          "191,683"
+        ],
+        "Last Close Price": [
+          "302.67",
+          "227.87",
+          "219.40",
+          "231.20",
+          "190.12",
+          "226.15"
+        ],
+        "PE Ratio": [
+          "23.61",
+          "19.22",
+          "20.49",
+          "23.47",
+          "19.02",
+          "24.83"
+        ],
+        "PS Ratio": [
+          "6.82",
+          "5.60",
+          "5.70",
+          "6.21",
+          "5.35",
+          "7.43"
+        ],
+        "PB Ratio": [
+          "8.17",
+          "7.43",
+          "8.19",
+          "10.13",
+          "10.95",
+          "11.44"
+        ],
+        "EV/Sales Ratio": [
+          "7.89",
+          "6.91",
+          "7.01",
+          "7.61",
+          "6.71",
+          "8.79"
+        ]
+      }
+    },
+    "market_cap_usd_millions": 1218505
+  },
+  "cutoff_observations": {
+    "12月1日美东16时": {
+      "B股常规收盘": 573.72,
+      "来源": [
+        "https://stockanalysis.com/stocks/brk.b/history/",
+        "https://finance.yahoo.com/quote/BRK-B/history/"
+      ]
+    },
+    "12月1日美东19时58分": {
+      "B股盘后盘中报价": 567.57,
+      "来源": "https://stockanalysis.com/stocks/brk.b/financials/ratios/",
+      "限定": "报价随时间变化；全文估值使用常规收盘"
+    },
+    "母公司2025年末_百万美元": {
+      "现金": 14627,
+      "美国短券": 112811,
+      "全年获得子公司股息与分配": 43665,
+      "2024年该项": 72607,
+      "原始位置": "10-K Schedule I",
+      "来源": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm"
+    },
+    "估值参数显示": "terminal_value 原始日志的4.70%是内置美元护栏基准，表头ROIC为整数位显示；本次传入的实际十年美债利率为5.06%，增量回报为11.5%。"
+  },
+  "market": {
+    "date": "2026-12-01 EST close",
+    "BRK.B price": 573.72,
+    "BRK.A price": 859800,
+    "reported full company market cap USDm": 1218505,
+    "actual shares Oct 28 A": 480476,
+    "actual shares Oct 28 B": 1403805594,
+    "B equivalent outstanding Oct 28": 2124519594,
+    "dual-class cap based on Oct 28 before any conversion USD": "1218504610189.68",
+    "equivalent via B USD": "1218879381469.68",
+    "Q3 cash billion": {
+      "insurance other cash": 36.034,
+      "rail energy cash": 4.666,
+      "bills": 336.735,
+      "gross consolidated": 377.435,
+      "unsettled purchases": 20.489,
+      "net of settlement consolidated": 356.946,
+      "net of settlement insurance and other": 352.28,
+      "group debt": 130.783,
+      "net of settlement and group debt": 226.163,
+      "equity securities (FMV)": 335.515,
+      "fixed income securities (FMV)": 17.082,
+      "equity method book": 20.65,
+      "float approx": 178.5
+    },
+    "U.S. Treasury": {
+      "schema_version": 1,
+      "render_mode": "rate_type",
+      "source": "s3://daily-interest-rates-intake-prod",
+      "complete": true,
+      "rate_type": "par_yield_curve",
+      "legacy_type": "daily_treasury_yield_curve",
+      "slug": "par-yield-curve",
+      "title": "Daily Treasury Par Yield Curve CMT Rates",
+      "published_at": "2026-12-01T20:46:43.083Z",
+      "effective_date": "2026-12-01",
+      "current": {
+        "Date": "12/01/2026",
+        "1 Mo": "4.30",
+        "1.5 Month": "4.32",
+        "2 Mo": "4.30",
+        "3 Mo": "4.32",
+        "4 Mo": "4.41",
+        "6 Mo": "4.52",
+        "1 Yr": "4.69",
+        "2 Yr": "4.84",
+        "3 Yr": "4.85",
+        "5 Yr": "4.89",
+        "7 Yr": "4.96",
+        "10 Yr": "5.06",
+        "20 Yr": "5.46",
+        "30 Yr": "5.41"
+      },
+      "source_files": [
+        "interest-rates/current-month/par-yield-curve/csv/current-month.csv",
+        "interest-rates/current-month/par-yield-curve/xml/current-month.xml",
+        "interest-rates/current-month/par-yield-curve/view-xml/current-month.xml"
+      ]
+    },
+    "Sept portfolio repricing fixed quantities (12/1, no post-September trades)": [
+      {
+        "ticker": "AAPL",
+        "shares": 227917808,
+        "09-30 close": "333.02",
+        "12-01 close": "351.19",
+        "holding change USD": "4141266571.36"
+      },
+      {
+        "ticker": "AXP",
+        "shares": 151610700,
+        "09-30 close": "304.10",
+        "12-01 close": "314.51",
+        "holding change USD": "1578267387.00"
+      },
+      {
+        "ticker": "GOOGL",
+        "shares": 78791167,
+        "09-30 close": "344.08",
+        "12-01 close": "299.975",
+        "holding change USD": "-3475084420.535"
+      },
+      {
+        "ticker": "GOOG",
+        "shares": 27188433,
+        "09-30 close": "340.74",
+        "12-01 close": "296.6",
+        "holding change USD": "-1200097432.62"
+      },
+      {
+        "ticker": "BAC",
+        "shares": 455860908,
+        "09-30 close": "54.43",
+        "12-01 close": "48.7",
+        "holding change USD": "-2612083002.84"
+      },
+      {
+        "ticker": "KO",
+        "shares": 400000000,
+        "09-30 close": "86.08",
+        "12-01 close": "93.98",
+        "holding change USD": "3160000000.00"
+      }
+    ],
+    "pre-tax aggregate change": "1592269102.365",
+    "per B (9/30 share count) after 21% haircut": "0.5910177255117376663643471896"
+  },
+  "fixed_holdings_sources": {
+    "AAPL": {
+      "daily": "https://stockanalysis.com/stocks/aapl/history/",
+      "crosscheck": "https://finance.yahoo.com/quote/AAPL/history/",
+      "shares": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/xslForm13F_X02/60471.xml"
+    },
+    "AXP": {
+      "daily": "https://stockanalysis.com/stocks/axp/history/",
+      "crosscheck": "https://finance.yahoo.com/quote/AXP/history/",
+      "shares": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/xslForm13F_X02/60471.xml"
+    },
+    "GOOG": {
+      "daily": "https://stockanalysis.com/stocks/goog/history/",
+      "crosscheck": "https://finance.yahoo.com/quote/GOOG/history/",
+      "shares": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/xslForm13F_X02/60471.xml"
+    },
+    "GOOGL": {
+      "daily": "https://stockanalysis.com/stocks/googl/history/",
+      "crosscheck": "https://finance.yahoo.com/quote/GOOGL/history/",
+      "shares": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/xslForm13F_X02/60471.xml"
+    },
+    "BAC": {
+      "daily": "https://stockanalysis.com/stocks/bac/history/",
+      "crosscheck": "https://finance.yahoo.com/quote/BAC/history/",
+      "shares": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/xslForm13F_X02/60471.xml"
+    },
+    "KO": {
+      "daily": "https://stockanalysis.com/stocks/ko/history/",
+      "crosscheck": "https://finance.yahoo.com/quote/KO/history/",
+      "shares": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/xslForm13F_X02/60471.xml"
+    }
+  },
+  "operating_bridge": {
+    "inputs": {
+      "Q32026_Q32025_operating_m": [
+        12705,
+        13485
+      ],
+      "non_USD_debt_FX_aftertax_Q3_m": [
+        -343,
+        331
+      ],
+      "9M2026_9M2025_operating_m": [
+        37034,
+        34286
+      ],
+      "non_USD_debt_FX_aftertax_9M_m": [
+        232,
+        -1259
+      ],
+      "9M_underwriting_pretax_m": [
+        6128,
+        7419
+      ],
+      "9M_favorable_prior_year_loss_reserve_release_m": [
+        2301,
+        1182
+      ],
+      "GEICO_Q3_ratio_NowPrior": {
+        "combined": [
+          91.4,
+          84.3
+        ],
+        "loss_ratio": [
+          76.6,
+          71.5
+        ],
+        "expense_ratio": [
+          14.8,
+          12.8
+        ]
+      },
+      "source": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+      "sec_page_numbers_printed": "16–17/34–35/48",
+      "independent_source_for_Q3": "https://research.levincap.com/brk/brk-3q26-recap.pdf#page=2",
+      "scope": "储备释放明细来自10-Q。"
+    },
+    "outputs": {
+      "Q3 operating YoY %": "-5.784204671857619577308120130",
+      "ex debt FX Q3 operating YoY %": "-0.8058385282043484871521970500",
+      "ex debt FX 9M operating YoY %": "3.536362357574905049936700000",
+      "9M pretax underwriting less favorable reserve development %": "-38.64037197370530703864037197",
+      "Q3 noninsurance railroad energy and industrial YoY %": "12.64876411351846200793408610",
+      "Q3 underwriting YoY %": "-42.92950612072604474461798227"
+    }
+  },
+  "model_inputs": {
+    "悲观": {
+      "equity_change": "-0.15",
+      "underwriting": "4",
+      "underwriting_pe": "10",
+      "rail_pe": "17",
+      "energy_pe": "14",
+      "industrial_pe": "14",
+      "funding_years": "8",
+      "eps_growth": "0.01",
+      "exit_multiple_3y": "20",
+      "core_growth": "0.01",
+      "financial_return": "0.025",
+      "float_growth": "0",
+      "perpetual_growth": "0.015",
+      "probability": "0.25"
+    },
+    "基准": {
+      "equity_change": "0",
+      "underwriting": "6",
+      "underwriting_pe": "13",
+      "rail_pe": "20",
+      "energy_pe": "17",
+      "industrial_pe": "17",
+      "funding_years": "15",
+      "eps_growth": "0.07",
+      "exit_multiple_3y": "24",
+      "core_growth": "0.05",
+      "financial_return": "0.05",
+      "float_growth": "0.02",
+      "perpetual_growth": "0.025",
+      "probability": "0.50"
+    },
+    "乐观": {
+      "equity_change": "0.10",
+      "underwriting": "7.5",
+      "underwriting_pe": "15",
+      "rail_pe": "23",
+      "energy_pe": "19",
+      "industrial_pe": "20",
+      "funding_years": "20",
+      "eps_growth": "0.11",
+      "exit_multiple_3y": "27",
+      "core_growth": "0.08",
+      "financial_return": "0.08",
+      "float_growth": "0.03",
+      "perpetual_growth": "0.035",
+      "probability": "0.25"
+    }
+  },
+  "model": {
+    "报价日": "2026-12-01",
+    "报表日": "2026-09-30",
+    "美元折现率": "0.10",
+    "美债十年收益率": "0.0506",
+    "稳态经营增量回报": "0.115",
+    "浮存金融资节省率": "0.03",
+    "假设": {
+      "悲观": {
+        "equity_change": "-0.15",
+        "underwriting": "4",
+        "underwriting_pe": "10",
+        "rail_pe": "17",
+        "energy_pe": "14",
+        "industrial_pe": "14",
+        "funding_years": "8",
+        "eps_growth": "0.01",
+        "exit_multiple_3y": "20",
+        "core_growth": "0.01",
+        "financial_return": "0.025",
+        "float_growth": "0",
+        "perpetual_growth": "0.015",
+        "probability": "0.25"
+      },
+      "基准": {
+        "equity_change": "0",
+        "underwriting": "6",
+        "underwriting_pe": "13",
+        "rail_pe": "20",
+        "energy_pe": "17",
+        "industrial_pe": "17",
+        "funding_years": "15",
+        "eps_growth": "0.07",
+        "exit_multiple_3y": "24",
+        "core_growth": "0.05",
+        "financial_return": "0.05",
+        "float_growth": "0.02",
+        "perpetual_growth": "0.025",
+        "probability": "0.50"
+      },
+      "乐观": {
+        "equity_change": "0.10",
+        "underwriting": "7.5",
+        "underwriting_pe": "15",
+        "rail_pe": "23",
+        "energy_pe": "19",
+        "industrial_pe": "20",
+        "funding_years": "20",
+        "eps_growth": "0.11",
+        "exit_multiple_3y": "27",
+        "core_growth": "0.08",
+        "financial_return": "0.08",
+        "float_growth": "0.03",
+        "perpetual_growth": "0.035",
+        "probability": "0.25"
+      }
+    },
+    "资本与估值": {
+      "9月等值B股_十亿": "2.128350025",
+      "10月等值B股_十亿": "2.124519594",
+      "两类市值": "1218.50461018968",
+      "只修正11月已知转换的两类市值": "1218.50940718968",
+      "B等值市值": "1218.87938146968",
+      "9月BVPS": "357.72687342628240859959113163258942805",
+      "经营EPS": "22.232790948785196282826092871516251123",
+      "GAAP_PE": "16.016750418760469011725293132328308208",
+      "经营PE": "25.805127269968243214633526696870898082",
+      "PB": "1.6037934039032373306994777820974876801",
+      "PS": "3.0829452033065393234554661297747380881",
+      "FCF收益率": "0.018678632476782392874282976909925077652",
+      "GAAP_ROE": "0.10562903085460112653243559710946658600",
+      "经营ROE": "0.064725256128200788887876381530130049338",
+      "现价较分部基准": "0.1469885472316311571472790839947256131",
+      "三年反推每股经营增长": "0.1269144291880859397918033962579591341",
+      "十年所需金融池回报": "0.15636034707725119232423576435593518510",
+      "十年所需终值": "3167.1592005913623214143000000000000",
+      "存量资本代理": "297.42213",
+      "存量回报代理": "0.10347246185077082192908779181966049399",
+      "BNSF反推增量回报": "0.12723048327137546468401486988847583643",
+      "税后组合变动10%每股影响": "12.453630600539965224939915604342382546",
+      "浮存金价值变动面额10%每股影响": "8.3867783918671929914347617704470391330",
+      "再投1000亿美元多赚4个百分点的每股增厚": "1.8827785873553115368443149317454588748",
+      "回购成交均价": "502.69182866511935326976309658069517997",
+      "现价较回购均价": "0.1412956552794850125769668254470280630"
+    },
+    "分部": {
+      "悲观": {
+        "净金融资产": "426.0523425",
+        "浮存金融资价值": "42.840",
+        "正常化承保": "40",
+        "BNSF": "102.187",
+        "BHE": "60.312",
+        "制造服务零售": "211.134",
+        "总部费用": "-9.375",
+        "权益合计": "873.1503425",
+        "每股价值": "410.24753083083690616161690791438311469"
+      },
+      "基准": {
+        "净金融资产": "465.81087",
+        "浮存金融资价值": "80.325",
+        "正常化承保": "78",
+        "BNSF": "120.220",
+        "BHE": "73.236",
+        "制造服务零售": "256.377",
+        "总部费用": "-9.375",
+        "权益合计": "1064.59387",
+        "每股价值": "500.19679916135974861559719247777395074"
+      },
+      "乐观": {
+        "净金融资产": "492.3165550",
+        "浮存金融资价值": "107.100",
+        "正常化承保": "112.5",
+        "BNSF": "138.253",
+        "BHE": "81.852",
+        "制造服务零售": "301.620",
+        "总部费用": "-9.375",
+        "权益合计": "1224.2665550",
+        "每股价值": "575.21861565040271042823419047343963078"
+      }
+    },
+    "三年": {
+      "悲观": {
+        "期末经营EPS": "22.906466747324336515392006311616065048",
+        "期末价格": "458.12933494648673030784012623232130096",
+        "年化回报": "-0.07225340184873383781544285091685193820",
+        "要求回报折现价": "344.19935007249190857087913315726619156"
+      },
+      "基准": {
+        "期末经营EPS": "27.236124922272663209902125289600882824",
+        "期末价格": "653.66699813454391703765100695042118778",
+        "年化回报": "0.0444448748854866283253799130305832676",
+        "要求回报折现价": "491.10969055938686479162359650670262042"
+      },
+      "乐观": {
+        "期末经营EPS": "30.406254118078046777477732219964642040",
+        "期末价格": "820.96886118810726299189876993904533508",
+        "年化回报": "0.1268745355298296618740159306432421918",
+        "要求回报折现价": "616.80605648993783846123123211047733665"
+      }
+    },
+    "十年": {
+      "悲观": {
+        "金融池": "966.67090788414917723080596733026919160",
+        "次年经营盈利": "32.26228418358802092217081625",
+        "经营前瞻倍数": "10.230179028132992327365728900255754476",
+        "经营终值": "330.04894305460890968972702046035805628",
+        "融资终值": "53.55",
+        "权益合计": "1350.2698509387580869205329877906272479",
+        "每股终值": "634.42095288755809182304634680126322168",
+        "年化回报": "0.0101078653459862848346082807451277069"
+      },
+      "基准": {
+        "金融池": "1115.2631483256191474373247418478260870",
+        "次年经营盈利": "51.38246294255265325927734375",
+        "经营前瞻倍数": "10.434782608695652173913043478260869565",
+        "经营终值": "536.16483070489725140115489130434782608",
+        "融资终值": "65.277151190719244324352",
+        "权益合计": "1716.7051302212356431628316331521739131",
+        "每股终值": "806.58966338078514278347220314580253927",
+        "年化回报": "0.0346542981648161010507069595849128030"
+      },
+      "乐观": {
+        "金融池": "1305.0056020544810642329190427130434783",
+        "次年经营盈利": "72.11807993702346235969536000",
+        "经营前瞻倍数": "10.702341137123745819397993311036789298",
+        "经营终值": "771.83229364038488144155569230769230772",
+        "融资终值": "71.9667221138777288422395",
+        "权益合计": "2148.8046178087436745167142350207357860",
+        "每股终值": "1009.6105398869923543317148855817246442",
+        "年化回报": "0.0581454981875811218085428273823349492"
+      }
+    },
+    "折现敏感性": {
+      "0.08": {
+        "悲观": "0.0183937116560134444298831668992224160",
+        "基准": "0.0467338070611304450481479324281369918",
+        "乐观": "0.0747072436206906417970287857642460477",
+        "加权": "0.046642142349741244080801954379935611825"
+      },
+      "0.09": {
+        "悲观": "0.0137842065167676073760552685358901607",
+        "基准": "0.0399397318278247740372465261903885617",
+        "乐观": "0.0652323080770301443544498999291818584",
+        "加权": "0.039723994562361824951249555211462285625"
+      },
+      "0.10": {
+        "悲观": "0.0101078653459862848346082807451277069",
+        "基准": "0.0346542981648161010507069595849128030",
+        "乐观": "0.0581454981875811218085428273823349492",
+        "加权": "0.034390489965799902186141256824322065525"
+      },
+      "0.11": {
+        "悲观": "0.0071048548083339843374773838571575385",
+        "基准": "0.0304177129006171934475509505204112053",
+        "乐观": "0.0526279521342229299122732899561329363",
+        "加权": "0.030142058185947825286213143713528221350"
+      },
+      "0.12": {
+        "悲观": "0.0046043046572421788522797115979668045",
+        "基准": "0.0269419086277964087225516667559267801",
+        "乐观": "0.0482017286413693453413245857507976103",
+        "加权": "0.026672462638551085409676907715154493750"
+      }
+    },
+    "工具输出": {
+      "估值输入审计": "========================================================================\n估值口径准出检查   币种=USD   r=10.00%   ROIC=12%   g=1.5%/2.5%/3.5%\n========================================================================\n\n【C1】币种一致性 — r 与 g 必须用同一个币种\n     USD 口径基准：美国10年期国债 4.70% + 中国总ERP 5.18%（含1.01%国别溢价）\n     r 合理区间 [9.0%, 11.5%]   g 上限 4.0%   Rf 4.70%\n     → ✓ 通过\n\n【C2】分母宽度 — r-g 至少 5 个百分点\n     悲观  g= 1.5%  r-g= 8.5pct  PE=     10.2x  g+0.5pct → 10.3x (+1%)  \n     基准  g= 2.5%  r-g= 7.5pct  PE=     10.4x  g+0.5pct → 10.6x (+1%)  \n     乐观  g= 3.5%  r-g= 6.5pct  PE=     10.7x  g+0.5pct → 10.9x (+2%)  \n     → ✓ 通过\n\n【C3】离散风险归属 — 退市/VIE/地缘/监管必须归情景，不得进 r 或 β\n     ✓ 保险竞争与巨灾 → 情景\n     ✓ 再投资与接班执行 → 情景\n     ✓ 能源监管 → 情景\n     ⚠ 多地巨灾与野火终审同时恶化 → 未建模\n     ⚠ 加州Pilot案件赔付 → 未建模\n     β = 1.0（默认值，无需理由）\n     → ✓ 通过\n\n========================================================================\n⚠ C3: 「多地巨灾与野火终审同时恶化」未建模，必须写进报告的「限制」章节\n⚠ C3: 「加州Pilot案件赔付」未建模，必须写进报告的「限制」章节\n\n【准出】三条硬约束全部通过，可以把估值写进报告。\n       但上述 2 条警告必须在报告里显式写出。",
+      "市值": "============================================================\n市值验算 (Market Cap Verification)\n============================================================\n  股价 (Price):       573.72 USD\n  总股本 (Shares):    2.12B\n  计算市值:           1.22T USD\n  报告市值:           1.22T USD\n  偏差:               0.03%\n\n  ✅ 验证通过, 偏差仅 0.03%",
+      "估值": "============================================================\n估值指标验算 (Valuation Verification)\n============================================================\n  当前股价: 573.72\n\n  PE (TTM):  573.72 / 35.82 = 16.02x\n  盈利收益率: 6.24%\n  PB:        573.72 / 357.7268734262824 = 1.60x\n  ROE:       35.82 / 357.7268734262824 = 10.01%\n  P/FCF:     573.72 / 10.716305024579594 = 53.54x\n  FCF Yield: 1.87%\n  股息率:    0.0 / 573.72 = 0.00%\n  PS:        573.72 / 186.09477696349268 = 3.08x\n\n  ✅ 以上指标均使用精确十进制计算, 无浮点误差",
+      "三年情景": "============================================================\n三情景估值模型 (Three-Scenario Valuation)\n============================================================\n  当前股价: 573.72 USD\n  当前EPS:  22.232790948785198\n  预测期:   3年\n\n  情景                年增速     目标PE      目标EPS       目标股价      涨跌幅\n  ------------ -------- -------- ---------- ---------- --------\n  乐观 (Bull)         11%      27x      30.41     821.0   +43.1%\n  中性 (Base)          7%      24x      27.24     653.7   +13.9%\n  悲观 (Bear)          1%      20x      22.91     458.1   -20.1%\n\n  ✅ 所有计算使用精确十进制, 结果可审计复现",
+      "经营终值倍数悲观": "PE(终值) = (1 - g/ROIC) / (r - g)\n\n  ROIC = 11.5%   g = 1.50%   r = 10.00%\n\n  留存率 g/ROIC   = 0.0150 / 0.12 = 0.1304  (13.0%)\n  分子 1 - 留存率 = 0.8696                    （即派息率 87.0%）\n  分母 r - g      = 0.1000 - 0.0150 = 0.0850  (8.5pct)\n\n  退出 PE = 0.8696 / 0.0850 = 10.2x",
+      "经营终值年化悲观": "IRR = (2036市值 / 今日市值)^(1/10) - 1 + 股息率 - 稀释率\n\n  2036 市值 = 32 x 10.2x = 330\n  今日市值 = 675\n  总倍数   = 0.4890\n  几何年化 = -6.90%\n  股息-稀释 = +0.00%\n\n  IRR = -6.90%",
+      "整股年化悲观": "IRR = (2036市值 / 今日市值)^(1/10) - 1 + 股息率 - 稀释率\n\n  2036 市值 = 1,350 x 1.0x = 1,350\n  今日市值 = 1,221\n  总倍数   = 1.1058\n  几何年化 = +1.01%\n  股息-稀释 = +0.00%\n\n  IRR = +1.01%",
+      "经营终值倍数基准": "PE(终值) = (1 - g/ROIC) / (r - g)\n\n  ROIC = 11.5%   g = 2.50%   r = 10.00%\n\n  留存率 g/ROIC   = 0.0250 / 0.12 = 0.2174  (21.7%)\n  分子 1 - 留存率 = 0.7826                    （即派息率 78.3%）\n  分母 r - g      = 0.1000 - 0.0250 = 0.0750  (7.5pct)\n\n  退出 PE = 0.7826 / 0.0750 = 10.4x",
+      "经营终值年化基准": "IRR = (2036市值 / 今日市值)^(1/10) - 1 + 股息率 - 稀释率\n\n  2036 市值 = 51 x 10.4x = 536\n  今日市值 = 675\n  总倍数   = 0.7944\n  几何年化 = -2.28%\n  股息-稀释 = +0.00%\n\n  IRR = -2.28%",
+      "整股年化基准": "IRR = (2036市值 / 今日市值)^(1/10) - 1 + 股息率 - 稀释率\n\n  2036 市值 = 1,717 x 1.0x = 1,717\n  今日市值 = 1,221\n  总倍数   = 1.4059\n  几何年化 = +3.47%\n  股息-稀释 = +0.00%\n\n  IRR = +3.47%",
+      "经营终值倍数乐观": "PE(终值) = (1 - g/ROIC) / (r - g)\n\n  ROIC = 11.5%   g = 3.50%   r = 10.00%\n\n  留存率 g/ROIC   = 0.0350 / 0.12 = 0.3043  (30.4%)\n  分子 1 - 留存率 = 0.6957                    （即派息率 69.6%）\n  分母 r - g      = 0.1000 - 0.0350 = 0.0650  (6.5pct)\n\n  退出 PE = 0.6957 / 0.0650 = 10.7x",
+      "经营终值年化乐观": "IRR = (2036市值 / 今日市值)^(1/10) - 1 + 股息率 - 稀释率\n\n  2036 市值 = 72 x 10.7x = 772\n  今日市值 = 675\n  总倍数   = 1.1436\n  几何年化 = +1.35%\n  股息-稀释 = +0.00%\n\n  IRR = +1.35%",
+      "整股年化乐观": "IRR = (2036市值 / 今日市值)^(1/10) - 1 + 股息率 - 稀释率\n\n  2036 市值 = 2,149 x 1.0x = 2,149\n  今日市值 = 1,221\n  总倍数   = 1.7598\n  几何年化 = +5.81%\n  股息-稀释 = +0.00%\n\n  IRR = +5.81%",
+      "经营终值折现敏感性.02": "伯克希尔经营终值  |  基准 r = 10.00%   Δr = ±2pp   币种 USD   g平移 +0.0%   Rf = 5.06%   持有期 10 年\n币种合理区间：r ∈ [9.0%, 11.5%]（同 audit C1）；区间外档位仅供参考，不参与翻转判定。\n判定规则：期望 IRR ≥ r → 通过仓位压力测试；否则未通过。\n角色：十年模型 = 仓位压力测试，不是买入/持有/回避的唯一否决票。\n\n档位               r       期望IRR        相对 r      压力测试\n------------------------------------------------------\nr−2pp        8.00%      +0.59%     -7.41pp  未通过（区间外，仅供参考）\n基准 r        10.00%      -2.53%    -12.53pp  未通过\nr+2pp       12.00%      -4.82%    -16.82pp  未通过（区间外，仅供参考）\n------------------------------------------------------\n\n【稳定】Δr±2pp 区间内压力测试始终未通过——相对折现率扰动更稳健。\n        注意：两侧档位都在区间外，区间内只有基准一档参与判定；可用更小的 --delta 在区间内复核。\n        未通过仍只约束仓位，不自动等于回避；须与其他五个维度并列决策。\n\n提醒：禁止为迎合买入结论而把 r 调出币种合理区间；敏感性是为了一致性审计，不是为了「调低 r 去买」。",
+      "经营终值折现敏感性.01": "伯克希尔经营终值  |  基准 r = 10.00%   Δr = ±1pp   币种 USD   g平移 +0.0%   Rf = 5.06%   持有期 10 年\n币种合理区间：r ∈ [9.0%, 11.5%]（同 audit C1）；区间外档位仅供参考，不参与翻转判定。\n判定规则：期望 IRR ≥ r → 通过仓位压力测试；否则未通过。\n角色：十年模型 = 仓位压力测试，不是买入/持有/回避的唯一否决票。\n\n档位               r       期望IRR        相对 r      压力测试\n------------------------------------------------------\nr−1pp        9.00%      -1.10%    -10.10pp  未通过\n基准 r        10.00%      -2.53%    -12.53pp  未通过\nr+1pp       11.00%      -3.75%    -14.75pp  未通过\n------------------------------------------------------\n\n【稳定】Δr±1pp 区间内压力测试始终未通过——相对折现率扰动更稳健。\n        未通过仍只约束仓位，不自动等于回避；须与其他五个维度并列决策。\n\n提醒：禁止为迎合买入结论而把 r 调出币种合理区间；敏感性是为了一致性审计，不是为了「调低 r 去买」。",
+      "定稿参数复检": "========================================================================\n估值口径准出检查   币种=USD   r=10.00%   ROIC=12%   g=1.5%/2.5%/3.5%\n========================================================================\n\n【C1】币种一致性 — r 与 g 必须用同一个币种\n     USD 口径基准：美国10年期国债 4.70% + 中国总ERP 5.18%（含1.01%国别溢价）\n     r 合理区间 [9.0%, 11.5%]   g 上限 4.0%   Rf 4.70%\n     → ✓ 通过\n\n【C2】分母宽度 — r-g 至少 5 个百分点\n     悲观  g= 1.5%  r-g= 8.5pct  PE=     10.2x  g+0.5pct → 10.3x (+1%)  \n     基准  g= 2.5%  r-g= 7.5pct  PE=     10.4x  g+0.5pct → 10.6x (+1%)  \n     乐观  g= 3.5%  r-g= 6.5pct  PE=     10.7x  g+0.5pct → 10.9x (+2%)  \n     → ✓ 通过\n\n【C3】离散风险归属 — 退市/VIE/地缘/监管必须归情景，不得进 r 或 β\n     ✓ 保险竞争与巨灾 → 情景\n     ✓ 再投资与接班执行 → 情景\n     ✓ 能源监管 → 情景\n     ⚠ 多地巨灾与野火终审同时恶化 → 未建模\n     ⚠ 加州Pilot案件赔付 → 未建模\n     β = 1.0（默认值，无需理由）\n     → ✓ 通过\n\n========================================================================\n⚠ C3: 「多地巨灾与野火终审同时恶化」未建模，必须写进报告的「限制」章节\n⚠ C3: 「加州Pilot案件赔付」未建模，必须写进报告的「限制」章节\n\n【准出】三条硬约束全部通过，可以把估值写进报告。\n       但上述 2 条警告必须在报告里显式写出。"
+    }
+  },
+  "independent_calculations": {
+    "description": "将十期留存可分配盈利和融资节省分别滚存至第十年，直接加总；核对递推模型。下表为各档整股年化回报的小数。",
+    "ten_year_irr": {
+      "0.08": {
+        "悲观": "0.018393711656013444429883167",
+        "基准": "0.046733807061130445048147932",
+        "乐观": "0.074707243620690641797028786"
+      },
+      "0.09": {
+        "悲观": "0.013784206516767607376055269",
+        "基准": "0.039939731827824774037246526",
+        "乐观": "0.065232308077030144354449900"
+      },
+      "0.10": {
+        "悲观": "0.010107865345986284834608281",
+        "基准": "0.034654298164816101050706959",
+        "乐观": "0.058145498187581121808542827"
+      },
+      "0.11": {
+        "悲观": "0.007104854808333984337477384",
+        "基准": "0.030417712900617193447550950",
+        "乐观": "0.052627952134222929912273290"
+      },
+      "0.12": {
+        "悲观": "0.004604304657242178852279712",
+        "基准": "0.026941908627796408722551667",
+        "乐观": "0.048201728641369345341324586"
+      }
+    }
+  },
+  "key_financial_rigor_checks": {
+    "B股常规收盘美元": {
+      "data": {
+        "StockAnalysis": 573.72,
+        "Yahoo Finance": 573.72
+      },
+      "tool": "============================================================\n交叉验证: B股常规收盘美元 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 573.72 \n\n  ✅ StockAnalysis       : 573.72   (偏差 0.00%)\n  ✅ Yahoo Finance       : 573.72   (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 573.72"
+    },
+    "A股常规收盘美元": {
+      "data": {
+        "StockAnalysis": 859800,
+        "Yahoo Finance": 859800
+      },
+      "tool": "============================================================\n交叉验证: A股常规收盘美元 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 859,800.00 \n\n  ✅ StockAnalysis       : 859,800.00   (偏差 0.00%)\n  ✅ Yahoo Finance       : 859,800.00   (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 859,800.00"
+    },
+    "两类分别计价市值_百万美元": {
+      "data": {
+        "行情与10-Q": 1218504.61018968,
+        "StockAnalysis": 1218505
+      },
+      "tool": "============================================================\n交叉验证: 两类分别计价市值_百万美元 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 1.22M \n\n  ✅ 行情与10-Q             : 1.22M   (偏差 0.00%)\n  ✅ StockAnalysis       : 1.22M   (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 1.22M"
+    },
+    "等值B股_十亿": {
+      "data": {
+        "10-Q": 2.124519594,
+        "外部A股及Schwab舍入B股": 2.124714
+      },
+      "tool": "============================================================\n交叉验证: 等值B股_十亿 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 2.12 \n\n  ✅ 10-Q                : 2.12   (偏差 0.00%)\n  ✅ 外部A股及Schwab舍入B股     : 2.12   (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 2.12"
+    },
+    "10月A股_股": {
+      "data": {
+        "10-Q": 480476,
+        "StockAnalysis": 480476
+      },
+      "tool": "============================================================\n交叉验证: 10月A股_股 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 480,476.00 \n\n  ✅ 10-Q                : 480,476.00   (偏差 0.00%)\n  ✅ StockAnalysis       : 480,476.00   (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 480,476.00"
+    },
+    "10月B股_百万股": {
+      "data": {
+        "10-Q": 1403.805594,
+        "Schwab": 1404
+      },
+      "tool": "============================================================\n交叉验证: 10月B股_百万股 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 1,403.90 \n\n  ✅ 10-Q                : 1,403.81   (偏差 0.01%)\n  ✅ Schwab              : 1,404.00   (偏差 0.01%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 1,403.90"
+    },
+    "TTM营收_百万美元": {
+      "data": {
+        "季度加总": 395362,
+        "StockAnalysis": 395362
+      },
+      "tool": "============================================================\n交叉验证: TTM营收_百万美元 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 395,362.00 \n\n  ✅ 季度加总                : 395,362.00   (偏差 0.00%)\n  ✅ StockAnalysis       : 395,362.00   (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 395,362.00"
+    },
+    "TTM归母_百万美元": {
+      "data": {
+        "季度加总": 77084,
+        "StockAnalysis": 77084
+      },
+      "tool": "============================================================\n交叉验证: TTM归母_百万美元 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 77,084.00 \n\n  ✅ 季度加总                : 77,084.00   (偏差 0.00%)\n  ✅ StockAnalysis       : 77,084.00   (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 77,084.00"
+    },
+    "TTM自由现金流_百万美元": {
+      "data": {
+        "公司历次报表": 22767,
+        "StockAnalysis": 22767
+      },
+      "tool": "============================================================\n交叉验证: TTM自由现金流_百万美元 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 22,767.00 \n\n  ✅ 公司历次报表              : 22,767.00   (偏差 0.00%)\n  ✅ StockAnalysis       : 22,767.00   (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 22,767.00"
+    },
+    "Q3税后经营利润_百万美元": {
+      "data": {
+        "10-Q及公告": 12705,
+        "Levin": 12705,
+        "Reuters舍入": 12710
+      },
+      "tool": "============================================================\n交叉验证: Q3税后经营利润_百万美元 (Cross-Validation)\n============================================================\n  数据来源数: 3\n  参考中位数: 12,705.00 \n\n  ✅ 10-Q及公告             : 12,705.00   (偏差 0.00%)\n  ✅ Levin               : 12,705.00   (偏差 0.00%)\n  ✅ Reuters舍入           : 12,710.00   (偏差 0.04%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 12,705.00"
+    },
+    "2025收入_百万美元": {
+      "data": {
+        "年报": 371444,
+        "Macrotrends": 371444,
+        "StockAnalysis": 371444
+      },
+      "tool": "============================================================\n交叉验证: 2025收入_百万美元 (Cross-Validation)\n============================================================\n  数据来源数: 3\n  参考中位数: 371,444.00 \n\n  ✅ 年报                  : 371,444.00   (偏差 0.00%)\n  ✅ Macrotrends         : 371,444.00   (偏差 0.00%)\n  ✅ StockAnalysis       : 371,444.00   (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 371,444.00"
+    },
+    "2025归母净利_百万美元": {
+      "data": {
+        "年报": 66968,
+        "Macrotrends": 66968,
+        "StockAnalysis": 66968
+      },
+      "tool": "============================================================\n交叉验证: 2025归母净利_百万美元 (Cross-Validation)\n============================================================\n  数据来源数: 3\n  参考中位数: 66,968.00 \n\n  ✅ 年报                  : 66,968.00   (偏差 0.00%)\n  ✅ Macrotrends         : 66,968.00   (偏差 0.00%)\n  ✅ StockAnalysis       : 66,968.00   (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 66,968.00"
+    },
+    "Q3现金毛额_百万美元": {
+      "data": {
+        "10-Q": 377435,
+        "StockAnalysis": 377435,
+        "CNBC舍入": 377400
+      },
+      "tool": "============================================================\n交叉验证: Q3现金毛额_百万美元 (Cross-Validation)\n============================================================\n  数据来源数: 3\n  参考中位数: 377,435.00 \n\n  ✅ 10-Q                : 377,435.00   (偏差 0.00%)\n  ✅ StockAnalysis       : 377,435.00   (偏差 0.00%)\n  ✅ CNBC舍入              : 377,400.00   (偏差 0.01%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 377,435.00"
+    },
+    "Q3保险及其他结算后流动性_百万美元": {
+      "data": {
+        "10-Q": 352280,
+        "Levin": 352300,
+        "CNBC": 352300
+      },
+      "tool": "============================================================\n交叉验证: Q3保险及其他结算后流动性_百万美元 (Cross-Validation)\n============================================================\n  数据来源数: 3\n  参考中位数: 352,300.00 \n\n  ✅ 10-Q                : 352,280.00   (偏差 0.01%)\n  ✅ Levin               : 352,300.00   (偏差 0.00%)\n  ✅ CNBC                : 352,300.00   (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 352,300.00"
+    },
+    "Q3总借款_百万美元": {
+      "data": {
+        "10-Q": 130783,
+        "StockAnalysis": 130783
+      },
+      "tool": "============================================================\n交叉验证: Q3总借款_百万美元 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 130,783.00 \n\n  ✅ 10-Q                : 130,783.00   (偏差 0.00%)\n  ✅ StockAnalysis       : 130,783.00   (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 130,783.00"
+    },
+    "Q3结算后净现金_百万美元": {
+      "data": {
+        "原始报表": 226163,
+        "StockAnalysis净现金减发行人交割款": 226163
+      },
+      "tool": "============================================================\n交叉验证: Q3结算后净现金_百万美元 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 226,163.00 \n\n  ✅ 原始报表                : 226,163.00   (偏差 0.00%)\n  ✅ StockAnalysis净现金减发行人交割款: 226,163.00   (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 226,163.00"
+    },
+    "11月16日巴菲特经济权益百分比": {
+      "data": {
+        "13D/A及外部报道": 12.9,
+        "股数与权利复算": 12.85990314100158
+      },
+      "tool": "============================================================\n交叉验证: 11月16日巴菲特经济权益百分比 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 12.88 \n\n  ✅ 13D/A及外部报道          : 12.90   (偏差 0.16%)\n  ✅ 股数与权利复算             : 12.86   (偏差 0.16%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 12.88"
+    },
+    "11月16日巴菲特表决权百分比": {
+      "data": {
+        "13D/A及外部报道": 29.6,
+        "转换修正后复算": 29.586016679835762
+      },
+      "tool": "============================================================\n交叉验证: 11月16日巴菲特表决权百分比 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 29.59 \n\n  ✅ 13D/A及外部报道          : 29.60   (偏差 0.02%)\n  ✅ 转换修正后复算             : 29.59   (偏差 0.02%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 29.59"
+    },
+    "12月1日美债十年收益率百分比": {
+      "data": {
+        "Treasury日表": 5.06,
+        "AP收盘观察": 5.06
+      },
+      "tool": "============================================================\n交叉验证: 12月1日美债十年收益率百分比 (Cross-Validation)\n============================================================\n  数据来源数: 2\n  参考中位数: 5.06 \n\n  ✅ Treasury日表          : 5.06   (偏差 0.00%)\n  ✅ AP收盘观察              : 5.06   (偏差 0.00%)\n\n  ✅ 所有来源偏差 ≤ 1.0%, 数据一致\n\n  共识值 (加权中位数): 5.06"
+    }
+  },
+  "audit": {
+    "population": 305,
+    "selected": 46,
+    "base_ratio": 0.15,
+    "first_seed": 20261202,
+    "first_n": 30,
+    "remaining_seed": 20261203,
+    "remaining_n": 16,
+    "method": "共享工具抽样；达到单次上限后从余下样本固定种子无放回随机补足。",
+    "subjective_assumptions_warning": "模型核验验证复算或假设一致，不是第三方验证的预测。",
+    "items": [
+      {
+        "id": 5,
+        "label": "营业收入 · 2025",
+        "reported_value": 371.444,
+        "unit": "",
+        "line_number": 25,
+        "raw_text": "| 营业收入 | 276.185 | 302.020 | 364.482 | 371.433 | 371.444 | 395.362 |",
+        "fetched_value": 371.444,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "fetched_value2": 371.444,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/2025ar/2025ar.pdf"
+        ],
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/"
+        ],
+        "verification": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+      },
+      {
+        "id": 6,
+        "label": "营业收入 · 近十二月",
+        "reported_value": 395.362,
+        "unit": "",
+        "line_number": 25,
+        "raw_text": "| 营业收入 | 276.185 | 302.020 | 364.482 | 371.433 | 371.444 | 395.362 |",
+        "fetched_value": 395.362,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "fetched_value2": 395.362,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf",
+          "https://www.berkshirehathaway.com/2025ar/2025ar.pdf"
+        ],
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/"
+        ],
+        "verification": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+      },
+      {
+        "id": 19,
+        "label": "经营利润率 · 2021",
+        "reported_value": 9.99,
+        "unit": "%",
+        "line_number": 28,
+        "raw_text": "| 经营利润率 | 9.99% | 10.22% | 10.25% | 12.77% | 11.98% | 11.95% |",
+        "fetched_value": 9.992215362890816,
+        "fetched_source": "2023年报追溯归母利润减投资和衍生品收益，再除收入",
+        "fetched_value2": 9.992215362890816,
+        "fetched_source2": "Business Fundies 的经营盈利及 StockAnalysis 收入",
+        "source_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1067983/000095017024019719/brka-20231231.htm"
+        ],
+        "source_urls2": [
+          "https://businessfundies.com/financials.html?company=berkshire&metrics=all",
+          "https://stockanalysis.com/stocks/brk.b/financials/"
+        ],
+        "verification": "已披露事实或由披露重算"
+      },
+      {
+        "id": 26,
+        "label": "数据商标准化综合毛利率 · 2022",
+        "reported_value": -9.27,
+        "unit": "%",
+        "raw_text": "| 数据商标准化综合毛利率 | 41.69% | −9.27% | 33.80% | 30.62% | 26.15% | 26.60% |",
+        "line_number": 29,
+        "fetched_value": -9.27,
+        "fetched_source": "StockAnalysis 披露的标准化毛利率",
+        "source_urls": [
+          "https://stockanalysis.com/stocks/brk.b/financials/"
+        ],
+        "fetched_value2": -9.274551354214953,
+        "fetched_source2": "相同数据商的毛利分子及年报收入重算",
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/",
+          "https://www.sec.gov/Archives/edgar/data/1067983/000095017024019719/brka-20231231.htm"
+        ],
+        "verification": "标准化口径由数据商定义；按其原始分子与已核收入复算"
+      },
+      {
+        "id": 35,
+        "label": "经营现金流 · 2025",
+        "reported_value": 45.969,
+        "unit": "",
+        "line_number": 30,
+        "raw_text": "| 经营现金流 | 39.427 | 37.350 | 49.196 | 30.592 | 45.969 | 45.106 |",
+        "fetched_value": 45.969,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "fetched_value2": 45.969,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/2025ar/2025ar.pdf"
+        ],
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/"
+        ],
+        "verification": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+      },
+      {
+        "id": 39,
+        "label": "资本开支 · 2023",
+        "reported_value": 19.409,
+        "unit": "",
+        "line_number": 31,
+        "raw_text": "| 资本开支 | 13.276 | 15.464 | 19.409 | 18.976 | 20.927 | 22.339 |",
+        "fetched_value": 19.409,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "fetched_value2": 19.409,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/2025ar/2025ar.pdf"
+        ],
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/"
+        ],
+        "verification": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+      },
+      {
+        "id": 49,
+        "label": "期末合并现金及短券毛额 · 2021",
+        "reported_value": 146.719,
+        "unit": "",
+        "raw_text": "| 期末合并现金及短券毛额 | 146.719 | 128.585 | 167.641 | 334.201 | 373.311 | 377.435 |",
+        "line_number": 33,
+        "fetched_value": 146.719,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/2023ar/2023ar.pdf",
+          "https://www.berkshirehathaway.com/2022ar/2022ar.pdf"
+        ],
+        "fetched_value2": 146.719,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/"
+        ],
+        "verification": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+      },
+      {
+        "id": 53,
+        "label": "期末合并现金及短券毛额 · 2025",
+        "reported_value": 373.311,
+        "unit": "",
+        "raw_text": "| 期末合并现金及短券毛额 | 146.719 | 128.585 | 167.641 | 334.201 | 373.311 | 377.435 |",
+        "line_number": 33,
+        "fetched_value": 373.311,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/2025ar/2025ar.pdf"
+        ],
+        "fetched_value2": 373.311,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/"
+        ],
+        "verification": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+      },
+      {
+        "id": 58,
+        "label": "期末保险浮存金，约 · 2024",
+        "reported_value": 171.0,
+        "unit": "",
+        "line_number": 34,
+        "raw_text": "| 期末保险浮存金，约 | 147.0 | 164.0 | 169.0 | 171.0 | 176.4 | 178.5 |",
+        "fetched_value": 171.0,
+        "fetched_source": "2024与2025年报",
+        "fetched_value2": 171.0,
+        "fetched_source2": "Business Fundies 年度表",
+        "source_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+          "https://www.berkshirehathaway.com/2024ar/2024ar.pdf"
+        ],
+        "source_urls2": [
+          "https://businessfundies.com/financials.html?company=berkshire&metrics=all"
+        ],
+        "verification": "已披露事实或由披露重算"
+      },
+      {
+        "id": 68,
+        "label": "保险投资收入 · 2026Q1",
+        "reported_value": 3.307,
+        "unit": "",
+        "line_number": 45,
+        "raw_text": "| 保险投资收入 | 15.310（−8.9%） | 3.950（−20.4%） | 3.307（−7.4%） | 3.701（−8.7%） | 3.325（−11.0%） |",
+        "fetched_value": 3.307,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "fetched_value2": 3.307,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf"
+        ],
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+        ],
+        "verification": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+      },
+      {
+        "id": 72,
+        "label": "BNSF 铁路 · 2025Q4",
+        "reported_value": 6.005,
+        "unit": "",
+        "raw_text": "| BNSF 铁路 | 23.533（−0.2%） | 6.005（−2.6%） | 5.994（+4.8%） | 6.601（+14.4%） | 6.917（+14.5%） |",
+        "line_number": 46,
+        "fetched_value": 6.005,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+          "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+        ],
+        "fetched_value2": 6.005,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+        ],
+        "verification": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+      },
+      {
+        "id": 74,
+        "label": "BNSF 铁路 · 2026Q2",
+        "reported_value": 6.601,
+        "unit": "",
+        "raw_text": "| BNSF 铁路 | 23.533（−0.2%） | 6.005（−2.6%） | 5.994（+4.8%） | 6.601（+14.4%） | 6.917（+14.5%） |",
+        "line_number": 46,
+        "fetched_value": 6.601,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/qtrly/2ndqtr26.pdf"
+        ],
+        "fetched_value2": 6.601,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+        ],
+        "verification": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+      },
+      {
+        "id": 78,
+        "label": "BHE 能源 · 2026Q1",
+        "reported_value": 6.661,
+        "unit": "",
+        "line_number": 47,
+        "raw_text": "| BHE 能源 | 26.297（−0.2%） | 6.219（−0.4%） | 6.661（+4.8%） | 6.735（+4.9%） | 7.770（+6.4%） |",
+        "fetched_value": 6.661,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "fetched_value2": 6.661,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf"
+        ],
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+        ],
+        "verification": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+      },
+      {
+        "id": 80,
+        "label": "BHE 能源 · 2026Q3",
+        "reported_value": 7.77,
+        "unit": "",
+        "line_number": 47,
+        "raw_text": "| BHE 能源 | 26.297（−0.2%） | 6.219（−0.4%） | 6.661（+4.8%） | 6.735（+4.9%） | 7.770（+6.4%） |",
+        "fetched_value": 7.77,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "fetched_value2": 7.77,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf"
+        ],
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+        ],
+        "verification": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+      },
+      {
+        "id": 86,
+        "label": "服务及零售 · 2025 财年",
+        "reported_value": 42.647,
+        "unit": "",
+        "line_number": 49,
+        "raw_text": "| 服务及零售 | 42.647（+7.0%） | 11.229（+8.2%） | 10.989（+8.4%） | 11.884（+11.2%） | 11.979（+13.1%） |",
+        "fetched_value": 42.647,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "fetched_value2": 42.647,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/2025ar/2025ar.pdf"
+        ],
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/"
+        ],
+        "verification": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+      },
+      {
+        "id": 88,
+        "label": "服务及零售 · 2026Q1",
+        "reported_value": 10.989,
+        "unit": "",
+        "raw_text": "| 服务及零售 | 42.647（+7.0%） | 11.229（+8.2%） | 10.989（+8.4%） | 11.884（+11.2%） | 11.979（+13.1%） |",
+        "line_number": 49,
+        "fetched_value": 10.989,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/qtrly/1stqtr26.pdf"
+        ],
+        "fetched_value2": 10.989,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+        ],
+        "verification": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+      },
+      {
+        "id": 100,
+        "label": "Pilot 旅行中心 · 2026Q3",
+        "reported_value": 16.145,
+        "unit": "",
+        "raw_text": "| Pilot 旅行中心 | 42.198（−10.0%） | 10.777（+0.2%） | 11.245（+7.8%） | 14.932（+47.7%） | 16.145（+48.4%） |",
+        "line_number": 51,
+        "fetched_value": 16.145,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf"
+        ],
+        "fetched_value2": 16.145,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+        ],
+        "verification": "StockAnalysis独立数据服务标准化分部系列；原始经营事实来自发行人。集团分部收入为含分部间交易的管理口径，总部行含抵销。"
+      },
+      {
+        "id": 115,
+        "label": "制造业 · 2026Q3",
+        "reported_value": 32.15,
+        "unit": "%",
+        "line_number": 57,
+        "raw_text": "| 制造业 | 33.61% | 33.69% | 31.93% | 34.28% | 32.15% |",
+        "fetched_value": 32.1528269655431,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "fetched_value2": 32.1528269655431,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf"
+        ],
+        "source_urls2": [
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+          "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+        ],
+        "verification": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。"
+      },
+      {
+        "id": 121,
+        "label": "McLane 分销 · 2025 财年",
+        "reported_value": 8.68,
+        "unit": "%",
+        "line_number": 59,
+        "raw_text": "| McLane 分销 | 8.68% | 8.59% | 8.83% | 8.90% | 8.62% |",
+        "fetched_value": 8.678771716537904,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "fetched_value2": 8.678771716537904,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/2025ar/2025ar.pdf"
+        ],
+        "source_urls2": [
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+          "https://stockanalysis.com/stocks/brk.b/financials/"
+        ],
+        "verification": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。"
+      },
+      {
+        "id": 122,
+        "label": "McLane 分销 · 2025Q4",
+        "reported_value": 8.59,
+        "unit": "%",
+        "line_number": 59,
+        "raw_text": "| McLane 分销 | 8.68% | 8.59% | 8.83% | 8.90% | 8.62% |",
+        "fetched_value": 8.587215102448008,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "fetched_value2": 8.587215102448008,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/2025ar/2025ar.pdf",
+          "https://www.berkshirehathaway.com/qtrly/3rdqtr25.pdf"
+        ],
+        "source_urls2": [
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+          "https://stockanalysis.com/stocks/brk.b/financials/?p=quarterly"
+        ],
+        "verification": "分母有StockAnalysis独立数据服务。直接成本无独立出版物同口径历史全序列，SEC原始分部表二次抽取，成本和公司PDF均源自发行人。25Q4主来源为FY25减2025Q3累计，复算用FY25减2026Q3中重列同期累计。"
+      },
+      {
+        "id": 149,
+        "label": "BHE 能源 · 2026Q3",
+        "reported_value": 1.612,
+        "unit": "",
+        "line_number": 69,
+        "raw_text": "| BHE 能源 | 0.691 | 1.114 | 0.891 | 1.612 | 4.308 |",
+        "fetched_value": 1.612,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "fetched_value2": 1.612,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/news/nov0726.pdf"
+        ],
+        "source_urls2": [
+          "https://research.levincap.com/brk/brk-3q26-recap.pdf#page=2"
+        ],
+        "verification": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+      },
+      {
+        "id": 152,
+        "label": "制造、服务及零售 · 2026Q1",
+        "reported_value": 3.199,
+        "unit": "",
+        "raw_text": "| 制造、服务及零售 | 3.370 | 3.199 | 4.470 | 4.042 | 15.081 |",
+        "line_number": 70,
+        "fetched_value": 3.199,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/news/may0226.pdf"
+        ],
+        "fetched_value2": 3.199,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls2": [
+          "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q1/brk-b-2026-q1-recap"
+        ],
+        "verification": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+      },
+      {
+        "id": 153,
+        "label": "制造、服务及零售 · 2026Q2",
+        "reported_value": 4.47,
+        "unit": "",
+        "raw_text": "| 制造、服务及零售 | 3.370 | 3.199 | 4.470 | 4.042 | 15.081 |",
+        "line_number": 70,
+        "fetched_value": 4.47,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/news/aug0826.pdf"
+        ],
+        "fetched_value2": 4.47,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls2": [
+          "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q2/brk-b-2026-q2-recap"
+        ],
+        "verification": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+      },
+      {
+        "id": 155,
+        "label": "制造、服务及零售 · 近十二月",
+        "reported_value": 15.081,
+        "unit": "",
+        "line_number": 70,
+        "raw_text": "| 制造、服务及零售 | 3.370 | 3.199 | 4.470 | 4.042 | 15.081 |",
+        "fetched_value": 15.081,
+        "fetched_source": "四份公司公告逐季相加",
+        "fetched_value2": 15.081,
+        "fetched_source2": "四期外部研报的同口径逐季加总",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/news/feb2826.pdf",
+          "https://www.berkshirehathaway.com/news/may0226.pdf",
+          "https://www.berkshirehathaway.com/news/aug0826.pdf",
+          "https://www.berkshirehathaway.com/news/nov0726.pdf"
+        ],
+        "source_urls2": [
+          "https://www.benzinga.com/markets/earnings/26/02/50951965/berkshire-hathaway-misses-projections-as-abel-takes-the-helm-operating-earnings-down-nearly-25",
+          "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q1/brk-b-2026-q1-recap",
+          "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q2/brk-b-2026-q2-recap",
+          "https://research.levincap.com/brk/brk-3q26-recap.pdf#page=2"
+        ],
+        "verification": "已披露事实或由披露重算"
+      },
+      {
+        "id": 159,
+        "label": "其他 · 2026Q3",
+        "reported_value": 1.236,
+        "unit": "",
+        "line_number": 71,
+        "raw_text": "| 其他 | 0.159 | 1.260 | 1.274 | 1.236 | 3.929 |",
+        "fetched_value": 1.236,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "fetched_value2": 1.236,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/news/nov0726.pdf"
+        ],
+        "source_urls2": [
+          "https://research.levincap.com/brk/brk-3q26-recap.pdf#page=2"
+        ],
+        "verification": "外部研究机构另行整列分析发行人自定义经营盈利；原始财务事实最终来自伯克希尔。"
+      },
+      {
+        "id": 160,
+        "label": "其他 · 近十二月",
+        "reported_value": 3.929,
+        "unit": "",
+        "line_number": 71,
+        "raw_text": "| 其他 | 0.159 | 1.260 | 1.274 | 1.236 | 3.929 |",
+        "fetched_value": 3.929,
+        "fetched_source": "四份公司公告逐季相加",
+        "fetched_value2": 3.929,
+        "fetched_source2": "四期外部研报的同口径逐季加总",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/news/feb2826.pdf",
+          "https://www.berkshirehathaway.com/news/may0226.pdf",
+          "https://www.berkshirehathaway.com/news/aug0826.pdf",
+          "https://www.berkshirehathaway.com/news/nov0726.pdf"
+        ],
+        "source_urls2": [
+          "https://www.benzinga.com/markets/earnings/26/02/50951965/berkshire-hathaway-misses-projections-as-abel-takes-the-helm-operating-earnings-down-nearly-25",
+          "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q1/brk-b-2026-q1-recap",
+          "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q2/brk-b-2026-q2-recap",
+          "https://research.levincap.com/brk/brk-3q26-recap.pdf#page=2"
+        ],
+        "verification": "已披露事实或由披露重算"
+      },
+      {
+        "id": 171,
+        "label": "集团结算后现金及短券 · 金额",
+        "reported_value": 356.946,
+        "unit": "",
+        "line_number": 89,
+        "raw_text": "| 集团结算后现金及短券 | 356.946 | 扣除交割款后，仍含各子公司运营资金 |",
+        "fetched_value": 356.946,
+        "fetched_source": "季报原始现金、票据及应付款",
+        "fetched_value2": 356.946,
+        "fetched_source2": "独立资产汇总减同一份交割额",
+        "source_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+        ],
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/balance-sheet/?p=quarterly",
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+        ],
+        "verification": "交割应付款来自同一发行人"
+      },
+      {
+        "id": 176,
+        "label": "结算后现金及短券减借款 · 金额",
+        "reported_value": 226.163,
+        "unit": "",
+        "raw_text": "| 结算后现金及短券减借款 | 226.163 | 合并算术净额。保险浮存金另列，保单债权人对保险资产有权利 |",
+        "line_number": 92,
+        "fetched_value": 226.163,
+        "fetched_source": "季报合并资产与两组借款",
+        "source_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+        ],
+        "fetched_value2": 226.163,
+        "fetched_source2": "StockAnalysis净现金减原始应付款",
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/balance-sheet/?p=quarterly",
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+        ],
+        "verification": "交割应付款来自同一发行人"
+      },
+      {
+        "id": 177,
+        "label": "保险浮存金 · 金额",
+        "reported_value": 178.5,
+        "unit": "",
+        "raw_text": "| 保险浮存金 | 178.5 | 来自净保单义务，延付持续多久、承保赚多少决定其融资价值 |",
+        "line_number": 93,
+        "fetched_value": 178.5,
+        "fetched_source": "10-Q",
+        "source_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+        ],
+        "fetched_value2": 178.5,
+        "fetched_source2": "Insurance Business 季度报道",
+        "source_urls2": [
+          "https://www.insurancebusinessmag.com/us/news/breaking-news/berkshire-posts-steepest-q3-underwriting-decline-among-us-carriers-596597.aspx"
+        ],
+        "verification": "已披露事实或由披露重算"
+      },
+      {
+        "id": 191,
+        "label": "B 类等值股本，十亿股 · 12 月 1 日",
+        "reported_value": 2.12452,
+        "unit": "",
+        "line_number": 178,
+        "raw_text": "| B 类等值股本，十亿股 | 2.124520 | 10 月 28 日完整股数为 480,476 股 A 和 1,403,805,594 股 B |",
+        "fetched_value": 2.124519594,
+        "fetched_source": "季报封面及转换比例",
+        "fetched_value2": 2.124714,
+        "fetched_source2": "外部两类股数分别换算，B类取舍入值",
+        "source_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+        ],
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.a/statistics/",
+          "https://www.schwab.wallst.com/Research/Public/stocks/summary/?symbol=brkb"
+        ],
+        "verification": "已披露事实或由披露重算"
+      },
+      {
+        "id": 197,
+        "label": "税后经营利润倍数 · 12 月 1 日",
+        "reported_value": 25.81,
+        "unit": "",
+        "line_number": 181,
+        "raw_text": "| 税后经营利润倍数 | 25.81 | TTM 经营利润 47.234 除以 10 月等值股数，每股约 22.23 美元 |",
+        "fetched_value": 25.805127269968242,
+        "fetched_source": "季报四季经营利与最新完整股数",
+        "fetched_value2": 25.805127269968242,
+        "fetched_source2": "独立四季盈利汇总及收盘价",
+        "source_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+        ],
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/history/",
+          "https://www.benzinga.com/markets/earnings/26/02/50951965/berkshire-hathaway-misses-projections-as-abel-takes-the-helm-operating-earnings-down-nearly-25",
+          "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q1/brk-b-2026-q1-recap",
+          "https://research.aardvarklabs.co/research/brk-b/earnings/2026-q2/brk-b-2026-q2-recap",
+          "https://research.levincap.com/brk/brk-3q26-recap.pdf#page=2"
+        ],
+        "verification": "已披露事实或由披露重算"
+      },
+      {
+        "id": 207,
+        "label": "净金融资产，已扣浮存金本金 · 乐观",
+        "reported_value": 492.32,
+        "unit": "",
+        "raw_text": "| 净金融资产，已扣浮存金本金 | 426.05 | 465.81 | 492.32 |",
+        "line_number": 195,
+        "fetched_value": 492.316555,
+        "fetched_source": "逐年十进制估值模型",
+        "source_urls": [
+          "估值复算.py"
+        ],
+        "fetched_value2": 492.316555,
+        "fetched_source2": "基准净资产加股票升值的税后额",
+        "source_urls2": [
+          "核验记录.json → independent_calculations"
+        ],
+        "verification": "模型算术复算；估值假设没有独立观测值"
+      },
+      {
+        "id": 212,
+        "label": "正常化承保盈利价值 · 基准",
+        "reported_value": 78.0,
+        "unit": "",
+        "line_number": 197,
+        "raw_text": "| 正常化承保盈利价值 | 40.00 | 78.00 | 112.50 |",
+        "fetched_value": 78.0,
+        "fetched_source": "逐年十进制估值模型",
+        "fetched_value2": 78.0,
+        "fetched_source2": "正常化盈利乘倍数",
+        "source_urls": [
+          "估值复算.py"
+        ],
+        "source_urls2": [
+          "核验记录.json → independent_calculations"
+        ],
+        "verification": "模型算术复算；估值假设没有独立观测值"
+      },
+      {
+        "id": 219,
+        "label": "BHE 能源 · 乐观",
+        "reported_value": 81.85,
+        "unit": "",
+        "line_number": 199,
+        "raw_text": "| BHE 能源 | 60.31 | 73.24 | 81.85 |",
+        "fetched_value": 81.852,
+        "fetched_source": "逐年十进制估值模型",
+        "fetched_value2": 81.852,
+        "fetched_source2": "外部逐季能源盈利总和乘十九倍",
+        "source_urls": [
+          "估值复算.py"
+        ],
+        "source_urls2": [
+          "核验记录.json → independent_calculations"
+        ],
+        "verification": "模型算术复算；估值假设没有独立观测值"
+      },
+      {
+        "id": 227,
+        "label": "合计权益价值 · 基准",
+        "reported_value": 1064.59,
+        "unit": "",
+        "line_number": 202,
+        "raw_text": "| 合计权益价值 | 873.15 | 1,064.59 | 1,224.27 |",
+        "fetched_value": 1064.59387,
+        "fetched_source": "逐年十进制估值模型",
+        "fetched_value2": 1064.59387,
+        "fetched_source2": "由原始净金资产与六个估值项另行加总",
+        "source_urls": [
+          "估值复算.py"
+        ],
+        "source_urls2": [
+          "核验记录.json → independent_calculations"
+        ],
+        "verification": "模型算术复算；估值假设没有独立观测值"
+      },
+      {
+        "id": 240,
+        "label": "三年末股价（美元） · 乐观",
+        "reported_value": 820.97,
+        "unit": "",
+        "raw_text": "| 三年末股价（美元） | 458.13 | 653.67 | 820.97 |",
+        "line_number": 219,
+        "fetched_value": 820.9688611881072,
+        "fetched_source": "逐年十进制估值模型",
+        "source_urls": [
+          "估值复算.py"
+        ],
+        "fetched_value2": 820.9688611881072,
+        "fetched_source2": "逐季经营EPS × 增长三次 × 倍数",
+        "source_urls2": [
+          "核验记录.json → independent_calculations"
+        ],
+        "verification": "模型算术复算；估值假设没有独立观测值"
+      },
+      {
+        "id": 241,
+        "label": "从 573.72 美元起算的年化回报 · 悲观",
+        "reported_value": -7.23,
+        "unit": "%",
+        "raw_text": "| 从 573.72 美元起算的年化回报 | −7.23% | +4.44% | +12.69% |",
+        "line_number": 220,
+        "fetched_value": -7.225340184873383,
+        "fetched_source": "逐年十进制估值模型",
+        "source_urls": [
+          "估值复算.py"
+        ],
+        "fetched_value2": -7.225340184873383,
+        "fetched_source2": "独立终值及根式复算",
+        "source_urls2": [
+          "核验记录.json → independent_calculations"
+        ],
+        "verification": "模型算术复算；估值假设没有独立观测值"
+      },
+      {
+        "id": 243,
+        "label": "从 573.72 美元起算的年化回报 · 乐观",
+        "reported_value": 12.69,
+        "unit": "%",
+        "line_number": 220,
+        "raw_text": "| 从 573.72 美元起算的年化回报 | −7.23% | +4.44% | +12.69% |",
+        "fetched_value": 12.687453552982966,
+        "fetched_source": "逐年十进制估值模型",
+        "fetched_value2": 12.687453552982966,
+        "fetched_source2": "独立终值及根式复算",
+        "source_urls": [
+          "估值复算.py"
+        ],
+        "source_urls2": [
+          "核验记录.json → independent_calculations"
+        ],
+        "verification": "模型算术复算；估值假设没有独立观测值"
+      },
+      {
+        "id": 250,
+        "label": "金融资产池税后年化收益 · 悲观",
+        "reported_value": 2.5,
+        "unit": "%",
+        "raw_text": "| 金融资产池税后年化收益 | +2.5% | +5% | +8% |",
+        "line_number": 230,
+        "fetched_value": 2.5,
+        "fetched_source": "原始模型输入表",
+        "source_urls": [
+          "估值复算.py"
+        ],
+        "fetched_value2": 2.5,
+        "fetched_source2": "对照固定情景：悲观金融回报、基准经营永续增速均为2.5%",
+        "source_urls2": [
+          "核验记录.json → model_inputs"
+        ],
+        "verification": "研究假设一致性检查；不存在市场实际值"
+      },
+      {
+        "id": 256,
+        "label": "第十一年起经营盈利永续增长 · 基准",
+        "reported_value": 2.5,
+        "unit": "%",
+        "line_number": 232,
+        "raw_text": "| 第十一年起经营盈利永续增长 | +1.5% | +2.5% | +3.5% |",
+        "fetched_value": 2.5,
+        "fetched_source": "原始模型输入表",
+        "fetched_value2": 2.5,
+        "fetched_source2": "对照固定情景：悲观金融回报、基准经营永续增速均为2.5%",
+        "source_urls": [
+          "估值复算.py"
+        ],
+        "source_urls2": [
+          "核验记录.json → model_inputs"
+        ],
+        "verification": "研究假设一致性检查；不存在市场实际值"
+      },
+      {
+        "id": 260,
+        "label": "经营业务终值倍数 · 乐观",
+        "reported_value": 10.7,
+        "unit": "",
+        "line_number": 233,
+        "raw_text": "| 经营业务终值倍数 | 10.23 | 10.43 | 10.70 |",
+        "fetched_value": 10.702341137123746,
+        "fetched_source": "逐年十进制估值模型",
+        "fetched_value2": 10.702341137123746,
+        "fetched_source2": "保留利润比率的等价格式",
+        "source_urls": [
+          "估值复算.py"
+        ],
+        "source_urls2": [
+          "核验记录.json → independent_calculations"
+        ],
+        "verification": "模型算术复算；估值假设没有独立观测值"
+      },
+      {
+        "id": 273,
+        "label": "从现价起算的十年年化回报 · 悲观",
+        "reported_value": 1.01,
+        "unit": "%",
+        "line_number": 238,
+        "raw_text": "| 从现价起算的十年年化回报 | +1.01% | +3.47% | +5.81% |",
+        "fetched_value": 1.0107865345986284,
+        "fetched_source": "逐年十进制估值模型",
+        "fetched_value2": 1.0107865345986284,
+        "fetched_source2": "逐项终期复利加总的独立计算",
+        "source_urls": [
+          "估值复算.py"
+        ],
+        "source_urls2": [
+          "核验记录.json → independent_calculations"
+        ],
+        "verification": "模型算术复算；估值假设没有独立观测值"
+      },
+      {
+        "id": 280,
+        "label": "12 月 1 日常规收盘价（美元） · 财报或复算值",
+        "reported_value": 573.72,
+        "unit": "",
+        "line_number": 288,
+        "raw_text": "| 12 月 1 日常规收盘价（美元） | 573.72 | 573.72（StockAnalysis、Yahoo Finance） |",
+        "fetched_value": 573.72,
+        "fetched_source": "Yahoo Finance 收盘",
+        "fetched_value2": 573.72,
+        "fetched_source2": "StockAnalysis 常规收盘",
+        "source_urls": [
+          "https://finance.yahoo.com/quote/BRK-B/history/"
+        ],
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/history/"
+        ],
+        "verification": "已披露事实或由披露重算"
+      },
+      {
+        "id": 286,
+        "label": "两类分别计价的集团市值 · 财报或复算值",
+        "reported_value": 1218.505,
+        "unit": "",
+        "line_number": 291,
+        "raw_text": "| 两类分别计价的集团市值 | 1,218.505 | 1,218.505（StockAnalysis） |",
+        "fetched_value": 1218.50461018968,
+        "fetched_source": "两股价格与类别股数复算",
+        "fetched_value2": 1218.505,
+        "fetched_source2": "StockAnalysis 当日市值",
+        "source_urls": [
+          "https://stockanalysis.com/stocks/brk.b/history/",
+          "https://stockanalysis.com/stocks/brk.a/history/",
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm"
+        ],
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/ratios/"
+        ],
+        "verification": "已披露事实或由披露重算"
+      },
+      {
+        "id": 288,
+        "label": "2025 财年收入 · 财报或复算值",
+        "reported_value": 371.444,
+        "unit": "",
+        "line_number": 292,
+        "raw_text": "| 2025 财年收入 | 371.444 | 371.444（StockAnalysis、Macrotrends） |",
+        "fetched_value": 371.444,
+        "fetched_source": "发行人披露或原始分部明细推算",
+        "fetched_value2": 371.444,
+        "fetched_source2": "外部数据或同口径独立抽取",
+        "source_urls": [
+          "https://www.berkshirehathaway.com/2025ar/2025ar.pdf"
+        ],
+        "source_urls2": [
+          "https://stockanalysis.com/stocks/brk.b/financials/"
+        ],
+        "verification": "公司合并报表 + 独立编表的StockAnalysis。现金取截至期末数，TTM其他字段采用年度加两组前三季的差。资本开支采用流出正数。"
+      },
+      {
+        "id": 305,
+        "label": "11 月 16 日生前表决权 · 外部同口径值",
+        "reported_value": 29.59,
+        "unit": "%",
+        "raw_text": "| 11 月 16 日生前表决权 | 29.6% | 29.59%（最近股本按已知转换修正后复算） |",
+        "line_number": 300,
+        "fetched_value": 29.586016679835762,
+        "fetched_source": "10月股数与11月已知转换、每类票权复算",
+        "source_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+          "https://www.berkshirehathaway.com/news/nov1626.pdf"
+        ],
+        "fetched_value2": 29.6,
+        "fetched_source2": "13D/A 披露并经独立报道检查",
+        "source_urls2": [
+          "https://www.sec.gov/Archives/edgar/data/315090/000119312526465884/xslSCHEDULE_13D_X02/primary_doc.xml",
+          "https://philanthropynews.org/foundations/buffett-berkshire-shares-four-foundations-november-2026/"
+        ],
+        "verification": "已披露事实或由披露重算"
+      }
+    ],
+    "verdict": {
+      "verdict": "PASS",
+      "pass_count": 46,
+      "warn_count": 0,
+      "fail_count": 0,
+      "total": 46,
+      "fail_items": [],
+      "warn_items": []
+    },
+    "raw_verdict": "======================================================================\n报告数据抽检 — 准出/打回判决\n报告：伯克希尔-哈撒韦B研究报告-20261202.md\n======================================================================\n\n  ✅ 通过 [ 5] 营业收入 · 2025                          报告:       371.44 \n                                                    发行人披露或原始分部明细推算: 371.44 (偏差 0.00%)  |  外部数据或同口径独立抽取: 371.44 (偏差 0.00%)\n  ✅ 通过 [ 6] 营业收入 · 近十二月                          报告:       395.36 \n                                                    发行人披露或原始分部明细推算: 395.36 (偏差 0.00%)  |  外部数据或同口径独立抽取: 395.36 (偏差 0.00%)\n  ✅ 通过 [19] 经营利润率 · 2021                         报告:         9.99 %\n                                                    2023年报追溯归母利润减投资和衍生品收益，再除收入: 9.99 (偏差 0.02%)  |  Business Fundies 的经营盈利及 StockAnalysis 收入: 9.99 (偏差 0.02%)\n  ✅ 通过 [26] 数据商标准化综合毛利率 · 2022                   报告:        -9.27 %\n                                                    StockAnalysis 披露的标准化毛利率: -9.27 (偏差 0.00%)  |  相同数据商的毛利分子及年报收入重算: -9.27 (偏差 0.05%)\n  ✅ 通过 [35] 经营现金流 · 2025                         报告:        45.97 \n                                                    发行人披露或原始分部明细推算: 45.97 (偏差 0.00%)  |  外部数据或同口径独立抽取: 45.97 (偏差 0.00%)\n  ✅ 通过 [39] 资本开支 · 2023                          报告:        19.41 \n                                                    发行人披露或原始分部明细推算: 19.41 (偏差 0.00%)  |  外部数据或同口径独立抽取: 19.41 (偏差 0.00%)\n  ✅ 通过 [49] 期末合并现金及短券毛额 · 2021                   报告:       146.72 \n                                                    发行人披露或原始分部明细推算: 146.72 (偏差 0.00%)  |  外部数据或同口径独立抽取: 146.72 (偏差 0.00%)\n  ✅ 通过 [53] 期末合并现金及短券毛额 · 2025                   报告:       373.31 \n                                                    发行人披露或原始分部明细推算: 373.31 (偏差 0.00%)  |  外部数据或同口径独立抽取: 373.31 (偏差 0.00%)\n  ✅ 通过 [58] 期末保险浮存金，约 · 2024                     报告:       171.00 \n                                                    2024与2025年报: 171.00 (偏差 0.00%)  |  Business Fundies 年度表: 171.00 (偏差 0.00%)\n  ✅ 通过 [68] 保险投资收入 · 2026Q1                      报告:         3.31 \n                                                    发行人披露或原始分部明细推算: 3.31 (偏差 0.00%)  |  外部数据或同口径独立抽取: 3.31 (偏差 0.00%)\n  ✅ 通过 [72] BNSF 铁路 · 2025Q4                     报告:         6.00 \n                                                    发行人披露或原始分部明细推算: 6.00 (偏差 0.00%)  |  外部数据或同口径独立抽取: 6.00 (偏差 0.00%)\n  ✅ 通过 [74] BNSF 铁路 · 2026Q2                     报告:         6.60 \n                                                    发行人披露或原始分部明细推算: 6.60 (偏差 0.00%)  |  外部数据或同口径独立抽取: 6.60 (偏差 0.00%)\n  ✅ 通过 [78] BHE 能源 · 2026Q1                      报告:         6.66 \n                                                    发行人披露或原始分部明细推算: 6.66 (偏差 0.00%)  |  外部数据或同口径独立抽取: 6.66 (偏差 0.00%)\n  ✅ 通过 [80] BHE 能源 · 2026Q3                      报告:         7.77 \n                                                    发行人披露或原始分部明细推算: 7.77 (偏差 0.00%)  |  外部数据或同口径独立抽取: 7.77 (偏差 0.00%)\n  ✅ 通过 [86] 服务及零售 · 2025 财年                      报告:        42.65 \n                                                    发行人披露或原始分部明细推算: 42.65 (偏差 0.00%)  |  外部数据或同口径独立抽取: 42.65 (偏差 0.00%)\n  ✅ 通过 [88] 服务及零售 · 2026Q1                       报告:        10.99 \n                                                    发行人披露或原始分部明细推算: 10.99 (偏差 0.00%)  |  外部数据或同口径独立抽取: 10.99 (偏差 0.00%)\n  ✅ 通过 [100] Pilot 旅行中心 · 2026Q3                  报告:        16.14 \n                                                    发行人披露或原始分部明细推算: 16.14 (偏差 0.00%)  |  外部数据或同口径独立抽取: 16.14 (偏差 0.00%)\n  ✅ 通过 [115] 制造业 · 2026Q3                         报告:        32.15 %\n                                                    发行人披露或原始分部明细推算: 32.15 (偏差 0.01%)  |  外部数据或同口径独立抽取: 32.15 (偏差 0.01%)\n  ✅ 通过 [121] McLane 分销 · 2025 财年                  报告:         8.68 %\n                                                    发行人披露或原始分部明细推算: 8.68 (偏差 0.01%)  |  外部数据或同口径独立抽取: 8.68 (偏差 0.01%)\n  ✅ 通过 [122] McLane 分销 · 2025Q4                   报告:         8.59 %\n                                                    发行人披露或原始分部明细推算: 8.59 (偏差 0.03%)  |  外部数据或同口径独立抽取: 8.59 (偏差 0.03%)\n  ✅ 通过 [149] BHE 能源 · 2026Q3                      报告:         1.61 \n                                                    发行人披露或原始分部明细推算: 1.61 (偏差 0.00%)  |  外部数据或同口径独立抽取: 1.61 (偏差 0.00%)\n  ✅ 通过 [152] 制造、服务及零售 · 2026Q1                    报告:         3.20 \n                                                    发行人披露或原始分部明细推算: 3.20 (偏差 0.00%)  |  外部数据或同口径独立抽取: 3.20 (偏差 0.00%)\n  ✅ 通过 [153] 制造、服务及零售 · 2026Q2                    报告:         4.47 \n                                                    发行人披露或原始分部明细推算: 4.47 (偏差 0.00%)  |  外部数据或同口径独立抽取: 4.47 (偏差 0.00%)\n  ✅ 通过 [155] 制造、服务及零售 · 近十二月                      报告:        15.08 \n                                                    四份公司公告逐季相加: 15.08 (偏差 0.00%)  |  四期外部研报的同口径逐季加总: 15.08 (偏差 0.00%)\n  ✅ 通过 [159] 其他 · 2026Q3                          报告:         1.24 \n                                                    发行人披露或原始分部明细推算: 1.24 (偏差 0.00%)  |  外部数据或同口径独立抽取: 1.24 (偏差 0.00%)\n  ✅ 通过 [160] 其他 · 近十二月                            报告:         3.93 \n                                                    四份公司公告逐季相加: 3.93 (偏差 0.00%)  |  四期外部研报的同口径逐季加总: 3.93 (偏差 0.00%)\n  ✅ 通过 [171] 集团结算后现金及短券 · 金额                      报告:       356.95 \n                                                    季报原始现金、票据及应付款: 356.95 (偏差 0.00%)  |  独立资产汇总减同一份交割额: 356.95 (偏差 0.00%)\n  ✅ 通过 [176] 结算后现金及短券减借款 · 金额                     报告:       226.16 \n                                                    季报合并资产与两组借款: 226.16 (偏差 0.00%)  |  StockAnalysis净现金减原始应付款: 226.16 (偏差 0.00%)\n  ✅ 通过 [177] 保险浮存金 · 金额                           报告:       178.50 \n                                                    10-Q: 178.50 (偏差 0.00%)  |  Insurance Business 季度报道: 178.50 (偏差 0.00%)\n  ✅ 通过 [191] B 类等值股本，十亿股 · 12 月 1 日               报告:         2.12 \n                                                    季报封面及转换比例: 2.12 (偏差 0.00%)  |  外部两类股数分别换算，B类取舍入值: 2.12 (偏差 0.01%)\n  ✅ 通过 [197] 税后经营利润倍数 · 12 月 1 日                  报告:        25.81 \n                                                    季报四季经营利与最新完整股数: 25.81 (偏差 0.02%)  |  独立四季盈利汇总及收盘价: 25.81 (偏差 0.02%)\n  ✅ 通过 [207] 净金融资产，已扣浮存金本金 · 乐观                   报告:       492.32 \n                                                    逐年十进制估值模型: 492.32 (偏差 0.00%)  |  基准净资产加股票升值的税后额: 492.32 (偏差 0.00%)\n  ✅ 通过 [212] 正常化承保盈利价值 · 基准                       报告:        78.00 \n                                                    逐年十进制估值模型: 78.00 (偏差 0.00%)  |  正常化盈利乘倍数: 78.00 (偏差 0.00%)\n  ✅ 通过 [219] BHE 能源 · 乐观                          报告:        81.85 \n                                                    逐年十进制估值模型: 81.85 (偏差 0.00%)  |  外部逐季能源盈利总和乘十九倍: 81.85 (偏差 0.00%)\n  ✅ 通过 [227] 合计权益价值 · 基准                          报告:      1064.59 \n                                                    逐年十进制估值模型: 1064.59 (偏差 0.00%)  |  由原始净金资产与六个估值项另行加总: 1064.59 (偏差 0.00%)\n  ✅ 通过 [240] 三年末股价（美元） · 乐观                       报告:       820.97 \n                                                    逐年十进制估值模型: 820.97 (偏差 0.00%)  |  逐季经营EPS × 增长三次 × 倍数: 820.97 (偏差 0.00%)\n  ✅ 通过 [241] 从 573.72 美元起算的年化回报 · 悲观              报告:        -7.23 %\n                                                    逐年十进制估值模型: -7.23 (偏差 0.06%)  |  独立终值及根式复算: -7.23 (偏差 0.06%)\n  ✅ 通过 [243] 从 573.72 美元起算的年化回报 · 乐观              报告:        12.69 %\n                                                    逐年十进制估值模型: 12.69 (偏差 0.02%)  |  独立终值及根式复算: 12.69 (偏差 0.02%)\n  ✅ 通过 [250] 金融资产池税后年化收益 · 悲观                     报告:         2.50 %\n                                                    原始模型输入表: 2.50 (偏差 0.00%)  |  对照固定情景：悲观金融回报、基准经营永续增速均为2.5%: 2.50 (偏差 0.00%)\n  ✅ 通过 [256] 第十一年起经营盈利永续增长 · 基准                   报告:         2.50 %\n                                                    原始模型输入表: 2.50 (偏差 0.00%)  |  对照固定情景：悲观金融回报、基准经营永续增速均为2.5%: 2.50 (偏差 0.00%)\n  ✅ 通过 [260] 经营业务终值倍数 · 乐观                        报告:        10.70 \n                                                    逐年十进制估值模型: 10.70 (偏差 0.02%)  |  保留利润比率的等价格式: 10.70 (偏差 0.02%)\n  ✅ 通过 [273] 从现价起算的十年年化回报 · 悲观                    报告:         1.01 %\n                                                    逐年十进制估值模型: 1.01 (偏差 0.08%)  |  逐项终期复利加总的独立计算: 1.01 (偏差 0.08%)\n  ✅ 通过 [280] 12 月 1 日常规收盘价（美元） · 财报或复算值           报告:       573.72 \n                                                    Yahoo Finance 收盘: 573.72 (偏差 0.00%)  |  StockAnalysis 常规收盘: 573.72 (偏差 0.00%)\n  ✅ 通过 [286] 两类分别计价的集团市值 · 财报或复算值                 报告:      1218.51 \n                                                    两股价格与类别股数复算: 1218.50 (偏差 0.00%)  |  StockAnalysis 当日市值: 1218.51 (偏差 0.00%)\n  ✅ 通过 [288] 2025 财年收入 · 财报或复算值                   报告:       371.44 \n                                                    发行人披露或原始分部明细推算: 371.44 (偏差 0.00%)  |  外部数据或同口径独立抽取: 371.44 (偏差 0.00%)\n  ✅ 通过 [305] 11 月 16 日生前表决权 · 外部同口径值              报告:        29.59 %\n                                                    10月股数与11月已知转换、每类票权复算: 29.59 (偏差 0.01%)  |  13D/A 披露并经独立报道检查: 29.60 (偏差 0.03%)\n\n----------------------------------------------------------------------\n  抽检总数: 46  |  通过: 46  |  警告: 0  |  不通过: 0\n\n【准出】所有抽检数据通过，报告可发布。\n======================================================================\n{\n  \"verdict\": \"PASS\",\n  \"pass_count\": 46,\n  \"warn_count\": 0,\n  \"fail_count\": 0,\n  \"total\": 46,\n  \"fail_items\": [],\n  \"warn_items\": []\n}\n"
+  },
+  "report_sha256": "cb440c660ad4e28aeea5cff324c622c6347e92043bb8d59f2a78cae699ef7280"
+}
